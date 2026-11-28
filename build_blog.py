@@ -496,7 +496,7 @@ mh+=f'''<main><article class="art"><p class="crumbs"><a href="/">UNNIVAI</a> / {
 <h2 id="foto">Photos</h2><p>Photographs are real images under free licences (Wikimedia Commons), with author and licence in the caption. We do not publish AI-generated images presented as photos of places.</p>
 <h2 id="ai">The role of artificial intelligence</h2><p>UNNIVAI builds products with artificial intelligence and we say so: research and first drafts of the guides are assisted by AI tools, and every article passes an automated check (length, sources from several domains, FAQ, internal links) before publication. AI can be wrong, which is why the data rests on verifiable sources and not on a model's memory alone.</p>
 <h2 id="errori">Found a mistake?</h2><p>Write to <a href="mailto:sciretta.clienti@gmail.com">sciretta.clienti@gmail.com</a> with the page and the detail: we check it, correct it and update the article's verification date.</p>
-<h2 id="app">What about the app?</h2><p>The blog guides are independent of the UNNIVAI app. In the future some may link to routes prepared in the app: we will always flag that explicitly.</p>""")}</div></article></main></body></html>'''
+<h2 id="app">What about the app?</h2><p>The blog guides are independent of the UNNIVAI app. In the future some may link to routes prepared in the app: we will always flag that explicitly.</p>""")}</div></article></main>{footer()}</body></html>'''
 W(SITE+P+f'/{DIRM}/index.html',mh,(BASE+'/metodo',BASE+'/en/method'))
 
 # ---------- guida PDF (lead magnet, solo IT) ----------
@@ -515,7 +515,7 @@ if not EN and os.path.exists(SITE+'/guida/unnivai-italia-un-giorno-alla-volta.pd
 <button id="gb" type="submit" style="background:var(--accent);color:var(--on-accent);border:0;border-radius:99px;padding:14px 26px;font:inherit;font-weight:700;cursor:pointer">Scarica la guida</button>
 <p id="gm" role="status" aria-live="polite" style="margin-top:12px;min-height:1.4em"></p></form>
 <div id="gd" hidden style="margin:28px 0;padding:22px;border:1px solid var(--accent);border-radius:18px"><h2 style="margin:0 0 8px">Ecco la guida.</h2><p><a class="pill hot" href="/guida/unnivai-italia-un-giorno-alla-volta.pdf" download>Scarica il PDF (2 MB)</a></p><p style="color:var(--ink2);font-size:.9rem">Ti scrivo una volta, quando l'accesso anticipato è pronto. Nessuna newsletter prima.</p></div>
-<p style="color:var(--ink2);font-size:.9rem">Orari e prezzi cambiano con le stagioni: controlla sempre la fonte ufficiale prima di partire. <a href="/metodo">Come lavoriamo</a>.</p></div></article></main>
+<p style="color:var(--ink2);font-size:.9rem">Orari e prezzi cambiano con le stagioni: controlla sempre la fonte ufficiale prima di partire. <a href="/metodo">Come lavoriamo</a>.</p></div></article></main>{footer()}
 <script>(function(){{var U='{_env["SUPA_URL"]}',K='{_env["SUPA_KEY"]}',f=document.getElementById('gf'),m=document.getElementById('gm'),b=document.getElementById('gb');
 function done(){{f.hidden=true;document.getElementById('gd').hidden=false}}
 f.addEventListener('submit',function(e){{e.preventDefault();m.textContent='';if(document.getElementById('gw').value)return done();

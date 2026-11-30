@@ -590,5 +590,37 @@
   "url": "https://commons.wikimedia.org/wiki/File:Die_Seiser_Alm_Bahn_in_S%C3%BCdtirol._06.jpg",
   "w": 1400,
   "h": 790
+ },
+ "urbino-panorama-albornoz": {
+  "file": "File:2012 Urbino - panorama dalla fortezza Albornoz 211.jpg",
+  "artist": "Stefano Sansavini",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2012_Urbino_-_panorama_dalla_fortezza_Albornoz_211.jpg",
+  "w": 1400,
+  "h": 933
+ },
+ "ancona-duomo-esterno": {
+  "file": "File:Duomo San Ciriaco - esterno.jpg",
+  "artist": "Fiat 500e",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Duomo_San_Ciriaco_-_esterno.jpg",
+  "w": 1400,
+  "h": 1042
+ },
+ "ancona-mole-lazzaretto": {
+  "file": "File:Mole vanvitelliana o Lazzaretto - Ancona.jpg",
+  "artist": "Guardiaalleporte",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mole_vanvitelliana_o_Lazzaretto_-_Ancona.jpg",
+  "w": 1400,
+  "h": 930
+ },
+ "urbino-cortile-ducale": {
+  "file": "File:Courtyard of the Ducal Palace of Urbino, Italy.jpg",
+  "artist": "Julian Lupyan",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Ducal_Palace_of_Urbino,_Italy.jpg",
+  "w": 1400,
+  "h": 1082
  }
 }

@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Urbino e Ancona in due giorni: orari, biglietti e treno](https://unnivai.com/blog/urbino-e-ancona-in-due-giorni): Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
 - [Tropea e la Costa degli Dei: cosa fare e quando andare](https://unnivai.com/blog/tropea-e-costa-degli-dei-cosa-fare-e-quando-andare): Tropea e la Costa degli Dei fuori stagione: centro storico, Santa Maria dell'Isola, Capo Vaticano, bus e treno, con fonti ufficiali e orari da verificare.
 - [Alpe di Siusi in inverno: cabinovia, orari e piano B](https://unnivai.com/blog/alpe-di-siusi-in-inverno-cabinovia-e-piano-b): Alpe di Siusi senza sci in inverno: date e orari della cabinovia, prezzi, accesso in auto, sentieri a piedi e cosa fare se il meteo cambia.
 - [Trieste in un giorno: caffè storici, Carso e bora](https://unnivai.com/blog/trieste-in-un-giorno): Un giorno a Trieste tra Piazza Unità, caffè storici, tram di Opicina e Miramare: orari e prezzi verificati e il piano B quando soffia la bora.
@@ -30,6 +31,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Urbino and Ancona in two days: hours, tickets, getting there](https://unnivai.com/en/blog/urbino-and-ancona-in-two-days): Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
 - [Is Tropea worth visiting out of season? What to do](https://unnivai.com/en/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go): Tropea and the Costa degli Dei outside summer: old town, Santa Maria dell'Isola, Capo Vaticano, trains and buses, with official sources and hours to check.
 - [Seiser Alm in winter without skiing: gondola and plan B](https://unnivai.com/en/blog/seiser-alm-in-winter-gondola-and-plan-b): Can you visit Seiser Alm (Alpe di Siusi) in winter without skiing? Gondola dates, hours and prices, car rules, snow walks and what to do if the weather turns.
 - [One day in Trieste: cafés, Opicina tram and bora plan B](https://unnivai.com/en/blog/one-day-in-trieste): What to do in Trieste in one day: Piazza Unità, historic cafés, the Opicina tram or Miramare Castle, with checked hours, prices and a plan for bora days.
@@ -64,6 +66,94 @@
 - [Sitemap](https://unnivai.com/sitemap.xml)
 
 ---
+
+# Urbino e Ancona in due giorni: orari, biglietti e treno
+URL: https://unnivai.com/blog/urbino-e-ancona-in-due-giorni
+Language: it
+Updated: 2026-11-30
+
+Urbino e Ancona stanno nella stessa regione e sembrano due città di due Italie diverse: una collina di mattoni color miele con un palazzo rinascimentale, e un porto sull'Adriatico che parte dal mare e sale fino al Duomo. Messe insieme fanno un buon weekend lungo, ma solo se si guardano prima gli orari, perché i giorni di chiusura e le aperture a metà giornata decidono l'ordine delle visite. Questa guida propone un giorno a Urbino e uno ad Ancona, dice cosa abbiamo letto su pagine ufficiali e dove le fonti non coincidono.
+
+In breve. Un giorno a Urbino basta per Palazzo Ducale (chiuso il lunedì, aperto 8:30-19:15 da martedì a domenica, intero 12 €) e per un giro nel centro storico UNESCO; senza auto si va in treno a Pesaro e poi in bus (3,90 € a tratta). Il secondo giorno è per Ancona: Duomo di San Ciriaco, museo archeologico e Mole Vanvitelliana. Attenzione al museo archeologico: da martedì a giovedì è aperto solo la mattina.
+
+Giorno 1, mattinaPalazzo Ducale e Galleria Nazionale delle MarcheApre alle 8:30; l'ultimo ingresso è 60 minuti prima della chiusura.
+
+Giorno 1, pomeriggioCentro storico, Duomo e Casa natale di RaffaelloCentro piccolo, da girare a piedi; orari di Casa Santi non letti.
+
+Giorno 2, mattinaMuseo archeologico nazionale delle MarcheMartedì-giovedì solo 8:30-13:30, domenica dalle 14:00.
+
+Giorno 2, pomeriggioDuomo di San Ciriaco e Mole VanvitellianaSalita sul colle Guasco, poi discesa verso il porto.
+
+ConsiglioParti da Palazzo Ducale all'apertura e tieni libero il resto di Urbino: in un centro storico di poco più di un chilometro quadrato non serve correre. Il secondo giorno, se puoi scegliere, sposta Ancona su un martedì, mercoledì o giovedì mattina o su un venerdì e sabato: sono i giorni in cui il museo archeologico ti dà almeno la mattina intera.
+
+Quanto tempo serve per Urbino e Ancona?#
+
+Due giorni è il minimo sensato: Palazzo Ducale occupa una mattinata, ma Urbino merita anche un pomeriggio senza programma, e Ancona ha un museo, una cattedrale in salita e un porto che si giocano su orari diversi. Non abbiamo trovato un orario di collegamento diretto tra le due città su fonti ufficiali, quindi il piano che proponiamo non dipende da un tragitto tra l'una e l'altra in giornata: l'idea è dormire in una delle due e dedicare un giorno intero a ciascuna.
+
+Come si arriva a Urbino senza auto#
+
+Trenitalia propone per Urbino la soluzione Urbino Link, una soluzione treno più bus: si raggiunge la stazione di Pesaro con un treno regionale e da lì si prosegue con il bus di Adriabus, che parte dal piazzale davanti alla stazione. Il biglietto per Urbino da Pesaro costa 3,90 € a viaggio e si somma al prezzo della tratta ferroviaria scelta; non sono ammessi sconti sulla quota del bus. Si compra insieme al treno su tutti i canali Trenitalia, ma il bus da solo non si può acquistare sui sistemi di Trenitalia. La pagina presenta il servizio come collegamento per l'Università di Urbino, ma il biglietto si acquista indicando Urbino come destinazione. Non abbiamo letto gli orari delle corse né la durata: controllali il giorno prima, soprattutto per il ritorno.
+
+Palazzo Ducale: orari, biglietti e cosa guardare#
+
+Il palazzo è il motivo per cui si va a Urbino. Lo volle Federico da Montefeltro; secondo la scheda del Ministero ospita la Galleria Nazionale delle Marche, istituita nel 1912, con collezioni ordinate per cronologia e scuole su settantatré sale, principalmente al piano nobile e al secondo piano. Tra gli autori citati dalla scheda ci sono Piero della Francesca, Paolo Uccello, Raffaello, Tiziano, Lorenzo Lotto, Federico Barocci, Guercino e Reni. La facciata dei torricini, scrive sempre il Ministero, è diventata l'elemento inconfondibile del paesaggio urbinate; l'architetto che disegnò gli spazi attorno al cortile è Luciano Laurana.
+
+Il cortile d'onore di Palazzo Ducale a Urbino, con le iscrizioni dedicate a Federico da Montefeltro Foto: Julian Lupyan, CC0, Wikimedia Commons
+Gli orari: il sito ufficiale della Direzione regionale Musei nazionali Marche indica lunedì chiuso e, da martedì a domenica, 8:30-19:15, con ultimo ingresso un'ora prima. La scheda del Ministero della Cultura (aggiornata il 30 gennaio 2026) concorda e specifica chiusura della biglietteria alle 18:15 e chiusura anche il 25 dicembre e il 1 gennaio. I prezzi sul sito ufficiale: intero 12 €, ridotto 2 € per i cittadini UE tra 18 e 25 anni, gratuito sotto i 18 anni, abbonamento annuale intero 30 €, e un biglietto integrato con la Rocca di Gradara a 16 € (4 € ridotto). Il sito precisa che il biglietto si acquista esclusivamente in biglietteria, anche se compare il link per l'acquisto online: se vuoi prenotare, chiama o scrivi prima. La scheda ministeriale dà un telefono (0722 2760) e un contatto di prenotazione tramite CoopCulture.
+
+Urbino fuori dal palazzo: centro storico, Duomo e Raffaello#
+
+Il centro storico è patrimonio UNESCO dal 1998 e, scrive Italia.it, si sviluppa su poco più di un chilometro quadrato tra la valle del Metauro e quella del Foglia. Da vedere, sempre secondo Italia.it: il Duomo, ricostruito dopo il terremoto del 1789, e sotto di esso l'Oratorio della Grotta con la Pietà di Giovanni Bandini del 1597; la Casa natale di Raffaello, che ospita dipinti di Raffaello e del padre Giovanni Santi; la fortezza Albornoz, costruita nella seconda metà del Trecento nel punto più alto della città; gli oratori di San Giovanni Battista, con gli affreschi dei fratelli Salimbeni (circa 1416), e di San Giuseppe, con la Natività in tufo e pietra pomice di Federico Brandani. La chiesa di San Bernardino sta poco fuori dal centro. Non abbiamo letto orari né prezzi di questi luoghi: se ne scegli due oltre al palazzo, chiedi prima.
+
+Un pomeriggio così si può costruire senza fretta: Duomo, Casa Santi, salita alla fortezza per il panorama sulle colline. Per mangiare non indichiamo locali, perché non li abbiamo verificati.
+
+Ancona: il museo archeologico e il problema degli orari#
+
+Ancona ha un museo archeologico nazionale nel cinquecentesco Palazzo Ferretti, con decorazioni di Pellegrino Tibaldi e una terrazza sul porto. Secondo Italia.it il percorso va dalla Preistoria all'età romana, con la Venere di Frasassi di circa 28.000 anni fa, i corredi della civiltà picena, i Sénoni e le corone d'oro di Montefortino di Arcevia. Le collezioni, ricorda la stessa pagina, vengono da un secolo e mezzo di scavi nelle Marche, non da lasciti nobiliari.
+
+Qui le fonti discordano. Il sito ufficiale (pagina modificata il 16 ottobre 2026) indica martedì, mercoledì e giovedì 8:30-13:30, venerdì e sabato 8:30-19:30, domenica 14:00-19:30. La scheda del Ministero (aggiornata il 13 marzo 2026) dà gli stessi orari e specifica che il lunedì è chiuso. Italia.it dice invece: martedì e mercoledì 8:30-13:30, giovedì 14:00-19:30, venerdì 8:30-19:30, sabato e domenica 14:00-19:30. Noi seguiamo le fonti ufficiali, ma l'unica certezza è telefonare allo 071 202602. I prezzi sul sito ufficiale: intero 5 €, ridotto 2 € (cittadini UE tra 18 e 25 anni), gratuito sotto i 18 anni; biglietto integrato con l'Anfiteatro romano a 8 €, valido per il museo anche nel giorno di apertura successivo. La scheda del Ministero aggiunge ingresso gratuito la prima domenica del mese, il 25 aprile, il 2 giugno e il 4 novembre. Sempre il Ministero avverte che proseguono lavori di rifunzionalizzazione degli allestimenti e che alcune parti sono temporaneamente chiuse: non sappiamo quali.
+
+Duomo di San Ciriaco e Mole Vanvitelliana#
+
+Dal museo si sale al colle Guasco. Italia.it descrive il Duomo di San Ciriaco come una basilica romanico-gotica costruita intorno all'XI secolo in pietra del Conero su un tempio di Venere Euplea e su un luogo di culto paleocristiano; ha pianta a croce greca, un protiro in marmo di Verona su leoni stilofori aggiunto nel Duecento e un campanile isolato su una torre militare di fine Duecento. Dentro ci sono colonne romane con capitelli bizantini, un altare settecentesco di Luigi Vanvitelli e, nella cripta, le urne dei santi Ciriaco, Liberio e Marcellino. Non abbiamo trovato gli orari di apertura su una pagina ufficiale: sul sito che Italia.it indica per la cattedrale non li abbiamo letti. Reliquiari, tesori e pinacoteca sono nel vicino Museo diocesano, di cui pure non conosciamo orari.
+
+La facciata del Duomo di San Ciriaco ad Ancona, con il protiro e la scalinata Foto: Fiat 500e, CC BY 4.0, Wikimedia Commons
+Per il resto della giornata Italia.it elenca, nel centro storico vicino ai traghetti: la Mole Vanvitelliana, edificio pentagonale all'ingresso del porto antico, ex Lazzaretto e oggi sede di eventi culturali e del Museo tattile Omero; la Loggia dei Mercanti in gotico fiorito veneziano; la Fontana del Calamo (le Tredici Cannelle); il Mercato delle erbe liberty; la chiesa del Gesù di Vanvitelli; l'anfiteatro romano; l'Arco di Traiano, del II secolo d.C., e l'Arco Clementino. La Pinacoteca comunale di Palazzo Bosdari custodisce opere di Tiziano, Lorenzo Lotto e Sebastiano del Piombo. Non abbiamo letto orari di nessuno di questi luoghi.
+
+La Mole Vanvitelliana di Ancona vista dall'alto, con il porto sullo sfondo Foto: Guardiaalleporte, CC BY-SA 4.0, Wikimedia Commons
+Cosa mangiare e cosa fare con il mare#
+
+Per mangiare, Italia.it indica lo stoccafisso (merluzzo essiccato con patate, pomodori ed erbe), il brodetto di pesce e il mosciolo selvatico di Portonovo, presidio Slow Food. Non indichiamo ristoranti perché non li abbiamo verificati. Sul fronte mare, la stessa fonte presenta il Passetto come la spiaggia più amata, con oltre cinquecento «grotte» scavate nella roccia, e il Parco del Cardeto sul colle omonimo, con il vecchio faro. A fine novembre non sappiamo quali servizi siano attivi: un giro a piedi sul lungomare è la scelta più sicura.
+
+Quanto spendere (medie indicative)#
+
+Gli ingressi letti sui siti ufficiali: Palazzo Ducale 12 € e museo archeologico di Ancona 5 € a persona (intero), cioè 17 € per entrambi; con il biglietto integrato del museo e dell'Anfiteatro romano di Ancona si arriva a 20 € in totale per i tre ingressi. A questi si aggiungono 3,90 € di bus a tratta tra Pesaro e Urbino (7,80 € andata e ritorno) più il biglietto del treno, di cui non abbiamo letto la tariffa. Non abbiamo trovato prezzi ufficiali per Casa Santi, Duomo di Ancona o Mole Vanvitelliana.
+
+Errori comuni tra Urbino e Ancona#
+
+Arrivare di lunedì: Palazzo Ducale e il museo archeologico di Ancona sono entrambi chiusi.
+Pensare che il museo di Ancona apra sempre di mattina: la domenica apre alle 14:00 e da martedì a giovedì chiude alle 13:30.
+Fidarsi di un solo portale per gli orari: per il museo di Ancona il sito ufficiale e Italia.it non coincidono.
+Presentarsi a Palazzo Ducale a ridosso della chiusura: l'ultimo ingresso è 60 minuti prima, quindi alle 18:15.
+Cercare di comprare il bus per Urbino da solo sui canali Trenitalia: si acquista insieme al treno.
+Contare di vedere tutto il museo di Ancona: la scheda ministeriale parla di sale temporaneamente chiuse.
+
+Piano B: se piove o salta un orario#
+
+Se piove, Palazzo Ducale e il museo archeologico sono i due luoghi al coperto di cui abbiamo gli orari; il Duomo di San Ciriaco è al coperto, ma non conosciamo le sue aperture. Con un museo chiuso, ad Ancona si sposta il Duomo al mattino e il giro del porto al pomeriggio, a piedi e con il tempo a favore. Con il maltempo a Urbino concentra la giornata sul palazzo: tra le sale della Galleria Nazionale delle Marche, che sono settantatré, si occupa facilmente una mattinata.
+
+Cosa lasciare fuori#
+
+Il tentativo di fare Urbino e Ancona nello stesso giorno: non abbiamo trovato un orario di collegamento diretto.
+La Rocca di Gradara, se hai solo due giorni: il biglietto integrato esiste, ma ne vale la pena solo con un giorno in più.
+I locali dove mangiare: non li citiamo perché non li abbiamo verificati.
+
+Se hai un altro giorno#
+
+Per un'altra giornata d'arte con il treno come base guarda Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò, una combinazione di collina e città simile a questa. Per un'altra città di mare dell'Adriatico, con caffè storici e un piano B, c'è Trieste in un giorno: caffè storici, Carso e bora, e per una città d'arte da girare a piedi in una giornata Bologna in un giorno. Se ti serve un'altra città costiera da fare senza auto, leggi Polignano a Mare senza auto. UNNIVAI è pensata per rifare un programma così quando cambiano orari, giorno o meteo: se ti serve, entra tra i primi.
+
+Informazioni lette sulle fonti indicate e verificate il 30 novembre 2026: orari e servizi cambiano durante l'anno, quindi controlla prima di partire. Dove le fonti tacciono o discordano lo abbiamo scritto. Non abbiamo verificato gli orari di Duomo di San Ciriaco, Museo diocesano, Casa natale di Raffaello, Mole Vanvitelliana e altri luoghi di Urbino e Ancona, le sale temporaneamente chiuse del museo archeologico di Ancona, orari e durata di treni e bus, il prezzo del treno, né i locali dove mangiare. Foto da Wikimedia Commons con licenze CC BY, CC BY-SA e CC0.
+
 
 # Tropea e la Costa degli Dei: cosa fare e quando andare
 URL: https://unnivai.com/blog/tropea-e-costa-degli-dei-cosa-fare-e-quando-andare
@@ -237,7 +327,7 @@ Orari, prezzi e avvisi sono letti sulle fonti ufficiali indicate e verificati il
 # Trieste in un giorno: caffè storici, Carso e bora
 URL: https://unnivai.com/blog/trieste-in-un-giorno
 Language: it
-Updated: 2026-11-24
+Updated: 2026-11-30
 
 Trieste si capisce con tre cose: un caffè storico, un punto da cui guardarla dall'alto e il vento. L'ultimo è quello che cambia il programma. In una settimana di novembre il parco di Miramare ha chiuso per allerta meteo e il tram di Opicina si è fermato per un albero caduto sui cavi, così un itinerario scritto come se il cielo fosse sempre fermo non regge. Questo giro mette in fila una giornata con un pomeriggio a scelta e un piano B pensato per la bora.
 
@@ -321,6 +411,8 @@ Se hai un altro giorno#
 Per un altro itinerario fatto di caffè storici e piano B, leggi Torino: musei e caffè storici con la pioggia. Per un'altra città sull'Adriatico del Nord-Est da visitare ragionando sulla folla, guarda Venezia senza folla; e per un giro a piedi e in treno vicino al mare c'è Cinque Terre a piedi. UNNIVAI è pensata per riscrivere un giro così quando cambiano vento, orario o stanchezza: se ti serve, entra tra i primi.
 
 Leggi anche: Un'altra giornata in cui il meteo decide il programma, questa volta sulle Dolomiti: Alpe di Siusi in inverno: cabinovia, orari e piano B.
+
+Leggi anche: Un'altra città sull'Adriatico da visitare con orari da controllare, questa volta nelle Marche: Urbino e Ancona in due giorni: orari, biglietti e treno.
 
 Orari, prezzi e avvisi sono letti sulle fonti ufficiali indicate e verificati il 19 novembre 2026: cambiano durante l'anno, con il meteo e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato orari e prezzi dei caffè storici, il prezzo e l'orario del tram di Opicina, il capolinea attuale della linea, i prezzi dei bus e dei treni, la lunghezza del tratto Obelisco-Prosecco e come raggiungere il Sentiero Rilke con i mezzi pubblici.
 
@@ -428,7 +520,7 @@ Orari, prezzi e avvisi sono letti sulle fonti ufficiali indicate e verificati il
 # Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò
 URL: https://unnivai.com/blog/perugia-e-assisi-in-treno
 Language: it
-Updated: 2026-11-12
+Updated: 2026-11-30
 
 Perugia sta in alto e Assisi sta su un fianco di collina: per due città così l'auto sembra comoda, finché non cerchi parcheggio. In realtà si fa tutto con un treno regionale, un bus e una metropolitana a fune, il Minimetrò. Questo itinerario mette in fila due giorni senza macchina, con i trasferimenti spiegati per bene e gli orari che in novembre cambiano il giro.
 
@@ -518,6 +610,8 @@ I locali che non conosci: non ne indichiamo nessuno, perché non li abbiamo veri
 Se hai un altro giorno#
 
 Per un altro itinerario senza macchina guarda Polignano a Mare senza auto, costruito attorno al treno e ai piedi, o le Cinque Terre a piedi per capire cosa è chiuso prima di partire. Se preferisci un altro itinerario d'arte a tappe, Firenze in 48 ore ragiona sulle prenotazioni e sugli orari. UNNIVAI è pensata per riscrivere un giro così quando cambiano tempo, orario o stanchezza: se ti serve, entra tra i primi.
+
+Leggi anche: Un'altra coppia di città d'arte da fare in due giorni nelle Marche, tra colline e Adriatico: Urbino e Ancona in due giorni: orari, biglietti e treno.
 
 Orari, prezzi e giorni di apertura sono letti sulle fonti ufficiali indicate e verificati il 12 novembre 2026: cambiano durante l'anno e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato orari di Santa Chiara e dell'Eremo delle Carceri, il prezzo del biglietto del Minimetrò e la frequenza esatta dei treni.
 
@@ -2452,6 +2546,94 @@ Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
 
 
+# Urbino and Ancona in two days: hours, tickets, getting there
+URL: https://unnivai.com/en/blog/urbino-and-ancona-in-two-days
+Language: en
+Updated: 2026-11-30
+
+Is Urbino worth a trip, and can you pair it with Ancona? Yes, but they are two different days. Urbino is a small hill town of honey-coloured brick built around a Renaissance palace; Ancona is a working Adriatic port that climbs from the sea up to its cathedral. Together they make a good long weekend in Le Marche, as long as you read the opening days first: closing days and half-day openings decide the order of your visits. This guide proposes one day in Urbino and one in Ancona, says what we read on official pages and where the sources do not agree.
+
+In short. If you wonder whether two days in Urbino and Ancona work, they do: one day for Urbino's Ducal Palace (closed Monday, open 8:30 am to 7:15 pm Tuesday to Sunday, 12 € full price) and its UNESCO centre, reached by train to Pesaro and then a bus (3.90 € each way); one day for Ancona's cathedral, archaeological museum and Mole Vanvitelliana. Mind the Ancona museum: Tuesday to Thursday it opens in the morning only.
+
+Day 1, morningDucal Palace and the National Gallery of Le MarcheOpens at 8:30 am; last entry is 60 minutes before closing.
+
+Day 1, afternoonOld town, cathedral and Raphael's birthplaceA small centre to explore on foot; Casa Santi hours not read.
+
+Day 2, morningArchaeological museum of Le MarcheTuesday to Thursday only 8:30 am to 1:30 pm, Sunday from 2 pm.
+
+Day 2, afternoonSan Ciriaco cathedral and Mole VanvitellianaClimb the Guasco hill, then walk down towards the port.
+
+ConsiglioStart at the Ducal Palace when it opens and keep the rest of Urbino free: in an old town of just over a square kilometre there is no need to hurry. For the second day, if you can choose, put Ancona on a Tuesday to Thursday morning or on a Friday or Saturday: those are the days when the archaeological museum gives you at least a full morning.
+
+How long do you need for Urbino and Ancona?#
+
+Two days is the sensible minimum. The Ducal Palace takes a morning, but Urbino also deserves an afternoon with no plan, and Ancona has a museum, a cathedral on a hill and a port that run on different hours. We did not find a direct timetable between the two cities on an official source, so our plan does not rely on a trip from one to the other in a single day: sleep in either city and give each a full day.
+
+How to reach Urbino without a car#
+
+Trenitalia sells Urbino as a train-plus-bus trip called Urbino Link: you take a regional train to Pesaro, then an Adriabus coach that leaves from the square in front of the station. The ticket from Pesaro to Urbino is 3.90 € each way and is added to the fare of the train leg you choose; no discounts apply to the bus portion. You buy it together with the train on any Trenitalia channel, but the bus alone cannot be bought on Trenitalia's systems. The page presents the service as a link to the University of Urbino, but you buy it by choosing Urbino as the destination. We did not read the timetable or the journey time: check them the day before, especially for the return.
+
+The Ducal Palace: hours, tickets and what to look at#
+
+The palace is the reason to come. Federico da Montefeltro had it built; according to the Ministry of Culture it houses the National Gallery of Le Marche, founded in 1912, with collections arranged by period and school across seventy-three rooms, mostly on the main and second floors. Artists named by the listing include Piero della Francesca, Paolo Uccello, Raphael, Titian, Lorenzo Lotto, Federico Barocci, Guercino and Reni. The facade between its two slim towers has become the unmistakable landmark of Urbino's skyline, and the architect who organised the spaces around the courtyard was Luciano Laurana.
+
+The courtyard of the Ducal Palace in Urbino, with the inscriptions dedicated to Federico da Montefeltro Photo: Julian Lupyan, CC0, Wikimedia Commons
+Hours: the official site of the regional directorate says closed on Monday and, Tuesday to Sunday, 8:30 am to 7:15 pm, with the last entry one hour before. The Ministry of Culture listing (updated 30 January 2026) agrees, and adds that the ticket office closes at 6:15 pm and that the palace is also closed on 25 December and 1 January. Prices on the official site: full price 12 €, reduced 2 € for EU citizens aged 18 to 25, free under 18, annual pass 30 €, and a combined ticket with the Rocca di Gradara at 16 € (4 € reduced). The site notes that the ticket is bought only at the ticket office, even though an online purchase link appears: if you want to book, call or write first. The Ministry gives a phone number (0722 2760) and a booking contact through CoopCulture.
+
+Urbino beyond the palace: old town, cathedral and Raphael#
+
+The historic centre has been a UNESCO site since 1998 and, writes Italia.it, covers just over a square kilometre between the Metauro and Foglia valleys. According to Italia.it, you can see the cathedral, rebuilt after the 1789 earthquake, and beneath it the Oratory of the Grotta with Giovanni Bandini's Pietà of 1597; Raphael's birthplace, which houses paintings by Raphael and by his father Giovanni Santi; the Albornoz fortress, built in the second half of the fourteenth century on the highest point of the town; and the oratories of San Giovanni Battista, with the Salimbeni brothers' frescoes (around 1416), and of San Giuseppe, with Federico Brandani's Nativity in tuff and pumice stone. The church of San Bernardino is just outside the centre. We did not read hours or prices for any of these, so if you pick two besides the palace, ask first.
+
+An afternoon like this is easy to build without rushing: the cathedral, Casa Santi, then a walk up to the fortress for the view over the hills. We do not name places to eat, because we have not verified them.
+
+Ancona: the archaeological museum and the hours problem#
+
+Ancona has a national archaeological museum in the sixteenth-century Palazzo Ferretti, with paintings by Pellegrino Tibaldi and a terrace over the port. According to Italia.it the route runs from Prehistory to Roman times, with the Venus of Frasassi, about 28,000 years old, the grave goods of the Piceni, the Senones and the gold crowns from Montefortino di Arcevia. The collections, the same page recalls, come from a century and a half of excavations in Le Marche, not from noble bequests.
+
+This is where the sources disagree. The official site (page modified 16 October 2026) gives Tuesday, Wednesday and Thursday 8:30 am to 1:30 pm, Friday and Saturday 8:30 am to 7:30 pm, Sunday 2 pm to 7:30 pm. The Ministry listing (updated 13 March 2026) gives the same hours and states that Monday is closed. Italia.it says instead: Tuesday and Wednesday 8:30 am to 1:30 pm, Thursday 2 pm to 7:30 pm, Friday 8:30 am to 7:30 pm, Saturday and Sunday 2 pm to 7:30 pm. We follow the official sources, but the only certainty is to call 071 202602. Prices on the official site: full price 5 €, reduced 2 € (EU citizens aged 18 to 25), free under 18; a combined ticket with the Roman amphitheatre at 8 €, valid for the museum on the next opening day too. The Ministry adds free entry on the first Sunday of the month, on 25 April, 2 June and 4 November, and warns that work to refurbish the displays is continuing and that some parts are temporarily closed: we do not know which.
+
+San Ciriaco cathedral and the Mole Vanvitelliana#
+
+From the museum you climb to the Guasco hill. Italia.it describes San Ciriaco as a Romanesque-Gothic basilica built around the eleventh century in Conero stone over a temple of Venus Euplea and an early Christian place of worship; it has a Greek-cross plan, a Verona-marble porch on lions added in the thirteenth century and a free-standing bell tower on a military tower from the late thirteenth century. Inside are Roman columns with Byzantine capitals, an eighteenth-century altar by Luigi Vanvitelli and, in the crypt, the urns of Saints Ciriaco, Liberio and Marcellino. We did not find opening hours on an official page: the site that Italia.it points to for the cathedral does not give them where we read it. Reliquaries, treasures and a picture gallery are in the nearby Diocesan Museum, whose hours we also do not know.
+
+The facade of San Ciriaco cathedral in Ancona, with its porch and steps Photo: Fiat 500e, CC BY 4.0, Wikimedia Commons
+For the rest of the day Italia.it lists, in the old town near the ferries: the Mole Vanvitelliana, a pentagonal building at the entrance of the old port, a former lazaretto now used for cultural events and home to the Omero tactile museum; the Loggia dei Mercanti in Venetian flamboyant Gothic; the Fontana del Calamo (the Thirteen Spouts); the Liberty-style Mercato delle erbe; the church of the Gesù by Vanvitelli; the Roman amphitheatre; the Arch of Trajan, from the second century AD, and the Clementine Arch. The municipal Pinacoteca in Palazzo Bosdari holds works by Titian, Lorenzo Lotto and Sebastiano del Piombo. We did not read the hours of any of these.
+
+The Mole Vanvitelliana in Ancona seen from above, with the port behind it Photo: Guardiaalleporte, CC BY-SA 4.0, Wikimedia Commons
+What to eat and what to do by the sea#
+
+For food, Italia.it points to stoccafisso (dried cod with potatoes, tomatoes and herbs), brodetto fish stew and the wild mussel of Portonovo, a Slow Food presidium. We do not name restaurants because we have not verified them. On the seafront, the same source presents the Passetto as the most loved beach, with over five hundred «caves» carved in the rock, and the Cardeto park on its hill, with the old lighthouse. We do not know which services are open in late November: a walk along the seafront is the safest choice.
+
+How much to spend (indicative averages)#
+
+The entry prices read on the official sites: Ducal Palace 12 € and Ancona archaeological museum 5 € per person at full price, so 17 € for both; with the combined museum and Roman amphitheatre ticket the three entries come to 20 €. Add 3.90 € of bus each way between Pesaro and Urbino (7.80 € return) plus the train ticket, whose fare we did not read. We did not find official prices for Casa Santi, Ancona cathedral or the Mole Vanvitelliana.
+
+Common mistakes between Urbino and Ancona#
+
+Arriving on a Monday: the Ducal Palace and Ancona's archaeological museum are both closed.
+Assuming the Ancona museum always opens in the morning: on Sunday it opens at 2 pm and from Tuesday to Thursday it closes at 1:30 pm.
+Trusting one portal for hours: for the Ancona museum the official site and Italia.it do not agree.
+Turning up at the Ducal Palace near closing time: the last entry is 60 minutes before, that is 6:15 pm.
+Trying to buy the bus to Urbino on its own on Trenitalia channels: it is bought with the train.
+Counting on seeing the whole Ancona museum: the Ministry listing mentions rooms that are temporarily closed.
+
+Plan B: if it rains or a timetable fails#
+
+If it rains, the Ducal Palace and the archaeological museum are the two indoor places whose hours we have; San Ciriaco is indoors too, but we do not know when it opens. With a museum closed, in Ancona move the cathedral to the morning and the port walk to the afternoon, on foot and weather permitting. In bad weather in Urbino, put the day into the palace: its seventy-three gallery rooms easily fill a morning.
+
+What to leave out#
+
+Trying to do Urbino and Ancona on the same day: we did not find a direct timetable.
+Gradara Castle if you only have two days: the combined ticket exists, but it makes sense only with an extra day.
+Places to eat: we do not name them because we have not verified them.
+
+If you have another day#
+
+For another day of art with the train as your base, read Perugia and Assisi without a car: 2 days by train, a similar mix of hill town and city. For another Adriatic city with historic cafés and a plan B there is One day in Trieste: cafés, Opicina tram and bora plan B, and for an art city explored on foot in a day, Bologna in a day. If you want a coastal town without a car, read Polignano a Mare without a car. UNNIVAI is built to rewrite a plan like this when hours, weekday or weather change: if you need it, join the first users.
+
+Hours, prices and notices were read on the official sources listed and checked on 30 November 2026: they change during the year, so check before you go. Where two sources disagree we said so. We did not verify the hours of San Ciriaco cathedral, the Diocesan Museum, Raphael's birthplace, the Mole Vanvitelliana and other places in Urbino and Ancona, the temporarily closed rooms of the Ancona archaeological museum, bus and train timetables and journey times, the train fare, or places to eat. Photos from Wikimedia Commons under CC BY, CC BY-SA and CC0 licences.
+
+
 # Is Tropea worth visiting out of season? What to do
 URL: https://unnivai.com/en/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go
 Language: en
@@ -2624,7 +2806,7 @@ Hours, prices and notices were read on the official sources listed and checked o
 # One day in Trieste: cafés, Opicina tram and bora plan B
 URL: https://unnivai.com/en/blog/one-day-in-trieste
 Language: en
-Updated: 2026-11-24
+Updated: 2026-11-30
 
 Trieste makes sense through three things: a historic café, a place to look down on the city from, and the wind. The wind is the one that changes your plans. In a single week in November the park at Miramare closed for a weather alert and the Opicina tram stopped because a tree had fallen on its wires, so an itinerary written as if the sky never moves will not hold. This plan gives you one day with a choice of afternoon, and a plan B built around the bora.
 
@@ -2708,6 +2890,8 @@ If you have another day#
 For another itinerary built around historic cafés and a plan B, read Turin on a rainy day. For another Adriatic city of the north-east worth planning around the crowds, see Venice without the crowds; and for a walk-and-train day by the sea there is Cinque Terre on foot. UNNIVAI is built to rewrite a day like this when the wind, the timetable or your energy changes: if you need it, join the first users.
 
 Read next: Another day where the weather decides the plan, this time in the Dolomites: Seiser Alm in winter without skiing: gondola and plan B.
+
+Read next: Another Adriatic city to plan around its hours, this time in Le Marche: Urbino and Ancona in two days: hours, tickets, getting there.
 
 Hours, prices and notices were read on the official sources listed and checked on 19 November 2026: they change during the year, with the weather and with events, so check before you go. Where two sources disagree we said so. We did not verify hours and prices of the historic cafés, the price and timetable of the Opicina tram, the line's current terminus, bus and train prices, the length of the Obelisk-Prosecco stretch, and how to reach the Rilke Path by public transport.
 
@@ -2815,7 +2999,7 @@ Hours, prices and notices were read on the official sources listed and checked o
 # Perugia and Assisi by train: 2 days without a car
 URL: https://unnivai.com/en/blog/perugia-and-assisi-by-train
 Language: en
-Updated: 2026-11-12
+Updated: 2026-11-30
 
 Perugia sits on a hilltop and Assisi on the side of a hill, so a car looks handy until you start looking for parking. In fact the whole trip works with a regional train, a bus and a small automated metro, the Minimetrò. This itinerary lays out two days without a car, with the transfers explained and the hours that change the plan in November.
 
@@ -2905,6 +3089,8 @@ Places we do not know: we name none, because we have not verified them.
 If you have another day#
 
 For another car-free itinerary see Polignano a Mare without a car, built around the train and walking, or Cinque Terre on foot to find out what is closed before you leave. If you prefer another art itinerary in stages, Florence in 48 hours works around bookings and opening hours. UNNIVAI is built to rewrite a plan like this when weather, hours or tiredness change: if it sounds useful, join the first people in.
+
+Read next: Another pair of art towns for two days in Le Marche, between hills and the Adriatic: Urbino and Ancona in two days: hours, tickets, getting there.
 
 Hours, prices and opening days were read on the official sources listed and checked on 12 November 2026: they change during the year and with events, so check before you go. Where two sources disagree, we said so. We did not verify the hours of Santa Chiara and the Eremo delle Carceri, the Minimetrò ticket price or the exact train frequency.
 

@@ -3,7 +3,7 @@ id: perugia-e-assisi-in-treno
 title: Perugia and Assisi by train: 2 days without a car
 description: See Perugia and Assisi in two days without a car: Minimetrò, the National Gallery of Umbria, then train and bus to St Francis Basilica, with checked hours.
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-30
 category: Perugia
 cover: Perugia
 tags: No car, Two days, Train
@@ -123,5 +123,7 @@ If it rains the plan holds: the Minimetrò, the Gallery and the Basilica are mos
 ## If you have another day
 
 For another car-free itinerary see [Polignano a Mare without a car](/blog/polignano-a-mare-without-a-car), built around the train and walking, or [Cinque Terre on foot](/blog/cinque-terre-on-foot) to find out what is closed before you leave. If you prefer another art itinerary in stages, [Florence in 48 hours](/blog/florence-in-48-hours) works around bookings and opening hours. UNNIVAI is built to rewrite a plan like this when weather, hours or tiredness change: if it sounds useful, [join the first people in](/?src=blog-perugia-e-assisi-in-treno-en#iscriviti).
+
+**Read next:** Another pair of art towns for two days in Le Marche, between hills and the Adriatic: [Urbino and Ancona in two days: hours, tickets, getting there](/blog/urbino-and-ancona-in-two-days).
 
 *Hours, prices and opening days were read on the official sources listed and checked on 12 November 2026: they change during the year and with events, so check before you go. Where two sources disagree, we said so. We did not verify the hours of Santa Chiara and the Eremo delle Carceri, the Minimetrò ticket price or the exact train frequency.*

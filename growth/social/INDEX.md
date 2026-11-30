@@ -1,6 +1,6 @@
 # Indice pacchetti social UNNIVAI
 
-25 pacchetti (il 25° dal 28 gennaio 2027, il 17° dal 5 gennaio 2027, il 18° dal 7 gennaio 2027, il 19° dal 12 gennaio 2027, il 20° dal 14 gennaio 2027, il 21° dal 19 gennaio 2027, il 22° dal 21 gennaio 2027, il 23° dal 26 gennaio 2027), 2 a settimana (martedì e giovedì) per 8 settimane, da lunedì 9 novembre 2026. I 4 articoli di territorio (Cinque Terre, Polignano, Matera, Ortigia) sono distanziati di 3-4 slot tra le città; le aree geografiche si alternano Nord, Centro e Sud, con la Sicilia (5 articoli) mai due volte di fila tranne gli ultimi due slot, dove Palermo e Pescheria condividono la chiave editoriale cibo-mercati.
+26 pacchetti (il 26° dal 2 febbraio 2027, il 25° dal 28 gennaio 2027, il 17° dal 5 gennaio 2027, il 18° dal 7 gennaio 2027, il 19° dal 12 gennaio 2027, il 20° dal 14 gennaio 2027, il 21° dal 19 gennaio 2027, il 22° dal 21 gennaio 2027, il 23° dal 26 gennaio 2027), 2 a settimana (martedì e giovedì) per 8 settimane, da lunedì 9 novembre 2026. I 4 articoli di territorio (Cinque Terre, Polignano, Matera, Ortigia) sono distanziati di 3-4 slot tra le città; le aree geografiche si alternano Nord, Centro e Sud, con la Sicilia (5 articoli) mai due volte di fila tranne gli ultimi due slot, dove Palermo e Pescheria condividono la chiave editoriale cibo-mercati.
 
 | # | Settimana | Slug | Titolo | Tipo | Area | Pubblicazione consigliata | File |
 |---|---|---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | 23 | 12 | `trieste-in-un-giorno` | Trieste in un giorno: caffè storici, Carso e bora | Città | Friuli Venezia Giulia | 2027-01-26 (mar) | [trieste-in-un-giorno.md](trieste-in-un-giorno.md) |
 | 24 | 4 | `alpe-di-siusi-in-inverno-cabinovia-e-piano-b` | Alpe di Siusi in inverno: cabinovia, orari e piano B | Territorio | Trentino-Alto Adige | 2026-12-03 (gio, fuori sequenza: prima dell'apertura della cabinovia del 4 dicembre) | [alpe-di-siusi-in-inverno-cabinovia-e-piano-b.md](alpe-di-siusi-in-inverno-cabinovia-e-piano-b.md) |
 | 25 | 13 | `tropea-e-costa-degli-dei-cosa-fare-e-quando-andare` | Tropea e la Costa degli Dei: cosa fare e quando andare | Territorio | Calabria | 2027-01-28 (gio) | [tropea-e-costa-degli-dei-cosa-fare-e-quando-andare.md](tropea-e-costa-degli-dei-cosa-fare-e-quando-andare.md) |
+| 26 | 14 | `urbino-e-ancona-in-due-giorni` | Urbino e Ancona in due giorni: orari, biglietti e treno | Città | Marche | 2027-02-02 (mar) | [urbino-e-ancona-in-due-giorni.md](urbino-e-ancona-in-due-giorni.md) |
 
 ## Regole d'uso
 
@@ -58,3 +59,4 @@
 - `trieste-in-un-giorno`: tram di Opicina (fermo il 13 novembre per la bora, ripartito il 17) e orario del parco di Miramare cambiano: riverificare prima della pubblicazione; date dei caffè Tommaseo e Torinese discordano tra Comune e ITALY Magazine e il testo lo dichiara; prezzi di tram, bus e caffè non verificati.
 - `alpe-di-siusi-in-inverno-cabinovia-e-piano-b`: cabinovia chiusa fino al 3 dicembre 2026 (apertura 4 dicembre): pubblicare il 3 dicembre e togliere le frasi "ancora chiusa" dopo l'apertura; stato aperto/chiuso dei rifugi del 24 novembre da riverificare; due indicazioni diverse sui giorni di anticipo per prenotare il parcheggio, il testo lo dichiara; prezzi di pasti, slittino, slitta a cavalli e pattinaggio non verificati.
 - `tropea-e-costa-degli-dei-cosa-fare-e-quando-andare`: orari del santuario di Santa Maria dell'Isola non pubblicati dalle fonti ufficiali (calendario di chiusura dicembre-marzo da un portale locale, non confermato): ricontrolla prima di pubblicare; orari dei bus e prezzi non verificati; articolo senza foto (Commons non raggiungibile), quindi video e carosello su fondo pieno.
+- `urbino-e-ancona-in-due-giorni`: orari del museo archeologico di Ancona discordanti tra sito ufficiale e Italia.it, sale temporaneamente chiuse (scheda MiC): ricontrolla prima di pubblicare; orari di Duomo di San Ciriaco, Casa Santi, Mole Vanvitelliana, orari e durata di treni/bus e prezzo del treno non verificati.

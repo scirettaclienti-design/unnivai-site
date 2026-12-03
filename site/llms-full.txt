@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Val d'Orcia in auto: borghi, tappe e orari](https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe): Due giorni in auto tra San Quirico, Pienza, Montalcino, Sant'Antimo e Radicofani: cosa vedere, orari letti su fonti ufficiali e dati che non coincidono.
 - [Urbino e Ancona in due giorni: orari, biglietti e treno](https://unnivai.com/blog/urbino-e-ancona-in-due-giorni): Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
 - [Tropea e la Costa degli Dei: cosa fare e quando andare](https://unnivai.com/blog/tropea-e-costa-degli-dei-cosa-fare-e-quando-andare): Tropea e la Costa degli Dei fuori stagione: centro storico, Santa Maria dell'Isola, Capo Vaticano, bus e treno, con fonti ufficiali e orari da verificare.
 - [Alpe di Siusi in inverno: cabinovia, orari e piano B](https://unnivai.com/blog/alpe-di-siusi-in-inverno-cabinovia-e-piano-b): Alpe di Siusi senza sci in inverno: date e orari della cabinovia, prezzi, accesso in auto, sentieri a piedi e cosa fare se il meteo cambia.
@@ -31,6 +32,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Val d'Orcia road trip: villages, stops and hours](https://unnivai.com/en/blog/val-d-orcia-road-trip-villages-stops-and-hours): Val d'Orcia by car in two days: San Quirico, Pienza, Montalcino, Sant'Antimo and Radicofani, with hours from official sources and the gaps.
 - [Urbino and Ancona in two days: hours, tickets, getting there](https://unnivai.com/en/blog/urbino-and-ancona-in-two-days): Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
 - [Is Tropea worth visiting out of season? What to do](https://unnivai.com/en/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go): Tropea and the Costa degli Dei outside summer: old town, Santa Maria dell'Isola, Capo Vaticano, trains and buses, with official sources and hours to check.
 - [Seiser Alm in winter without skiing: gondola and plan B](https://unnivai.com/en/blog/seiser-alm-in-winter-gondola-and-plan-b): Can you visit Seiser Alm (Alpe di Siusi) in winter without skiing? Gondola dates, hours and prices, car rules, snow walks and what to do if the weather turns.
@@ -66,6 +68,100 @@
 - [Sitemap](https://unnivai.com/sitemap.xml)
 
 ---
+
+# Val d'Orcia in auto: borghi, tappe e orari
+URL: https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe
+Language: it
+Updated: 2026-12-03
+
+La Val d'Orcia è uno di quei posti che si capiscono guidando: colline basse, filari di cipressi, borghi in cima a ogni rilievo. Ma si capiscono meglio se si sa prima cosa è aperto, quando e dove le fonti non coincidono. Questa guida propone due giorni in auto (più un terzo facoltativo), con le tappe che abbiamo trovato descritte su pagine ufficiali o istituzionali, e dichiara cosa non siamo riusciti a verificare: tempi di guida, parcheggi e molti orari.
+
+In breve. In due giorni in auto si fanno San Quirico d'Orcia, la cappella di Vitaleta e Pienza (giorno 1), poi Montalcino e l'abbazia di Sant'Antimo, con Bagno Vignoni al tramonto (giorno 2). Il Palazzo Piccolomini di Pienza è chiuso il martedì (7 € intero, scheda del 2021), gli Horti Leonini sono indicati aperti ogni giorno 8:00-19:30 e Sant'Antimo 10:30-17:00. Nella vasca di Bagno Vignoni non si fa più il bagno.
+
+Giorno 1, mattinaSan Quirico d'Orcia: Collegiata e Horti LeoniniGiardino aperto ogni giorno 8:00-19:30 secondo Italia.it.
+
+Giorno 1, a metà giornataCappella di VitaletaCirca 2 km da San Quirico, su strada sterrata; solo da guardare dall'esterno e dalla strada.
+
+Giorno 1, pomeriggioPienza e Palazzo PiccolominiMuseo chiuso il martedì; 7 € intero, 5 € ridotto.
+
+Giorno 2, mattinaMontalcino: fortezza, mura e Museo diocesanoOrari non letti: chiedi in paese.
+
+Giorno 2, primo pomeriggioAbbazia di Sant'AntimoIndicata aperta 10:30-17:00, tutti i giorni.
+
+Giorno 2, fine giornataBagno Vignoni al tramontoLa vasca non è più per il bagno; si guarda il vapore.
+
+ConsiglioMetti Sant'Antimo prima delle 17:00 e Bagno Vignoni dopo: la vasca si guarda e il vapore si vede meglio al tramonto, quindi è la tappa che puoi spostare a fine giornata senza rischiare una porta chiusa. Se vai di martedì, scambia Pienza con Montalcino: il museo del Palazzo Piccolomini è chiuso.
+
+Cos'è la Val d'Orcia e perché è patrimonio UNESCO#
+
+Il sito UNESCO la descrive come un paesaggio agricolo rimodellato nel Trecento e nel Quattrocento, quando l'espansione di Siena la portò sotto il controllo della città: pianure di argilla con colline coniche coronate da borghi fortificati, fattorie, filari di cipressi e la via Francigena con abbazie, locande e ponti. Il bene copre 61.188 ettari, con una zona cuscinetto di altri 5.660. I criteri sono due: il paesaggio come esempio di come il Rinascimento ridisegnò la campagna per esprimere ideali di buon governo (criterio iv) e il fatto che i pittori della Scuola Senese lo hanno celebrato (criterio vi). Per l'anno di iscrizione la pagina UNESCO che abbiamo letto non lo riporta; Italia.it scrive 2004.
+
+Quanti giorni servono e come organizzarli#
+
+Due giorni in auto sono sufficienti per le tappe che riteniamo essenziali. Visit Tuscany propone un itinerario di tre giorni «slow» e una Strada del Vino Orcia di 98 chilometri in sei tappe: sono la prova che la valle si può percorrere in modi diversi, ma non abbiamo letto quanto si impieghi tra un borgo e l'altro. Per questo la nostra proposta ragiona per gruppi di luoghi vicini (San Quirico, Vitaleta e Pienza insieme; Montalcino e Sant'Antimo insieme) e non per minuti di guida. Non indichiamo strade né parcheggi: non li abbiamo letti su una fonte ufficiale.
+
+Giorno 1: San Quirico, Vitaleta e Pienza#
+
+San Quirico d'Orcia sta al centro della valle e, secondo Visit Tuscany, è un borgo sulla via Francigena con la Collegiata dei Santi Quirico e Giulitta e gli Horti Leonini. Il giardino, scrive Italia.it, fu realizzato intorno al 1580 per volontà di Diomede Leoni: un ingresso con viale di lecci, siepi di bosso in un disegno geometrico che ricorda una croce di Malta, la statua di Cosimo III de' Medici al centro e una parte alta più naturale con vista sui tetti e sulle colline. Gli orari indicati sono tutti i giorni dalle 8:00 alle 19:30; non è scritto se l'ingresso sia gratuito o a pagamento. Finestre sull'Arte ricorda anche che la Collegiata custodisce un trittico di Sano di Pietro.
+
+Da San Quirico, la cappella della Madonna di Vitaleta è a circa due chilometri su strada sterrata, tra i cipressi, e Italia.it la colloca lungo il tratto verso Pienza. Finestre sull'Arte scrive che è stata restaurata nel 2021 per restituirle l'aspetto originario. Nessuna fonte che abbiamo letto parla di orari o parcheggio: è una tappa da guardare dalla strada, più che da visitare.
+
+Piazza Pio II a Pienza, con il Duomo e i palazzi rinascimentali Foto: Oschirmer, CC BY-SA 3.0, Wikimedia Commons
+Pienza è la «città ideale» voluta da Enea Silvio Piccolomini, il futuro Pio II, e disegnata da Rossellino (Finestre sull'Arte): sono da vedere piazza Pio II, il Duomo di Santa Maria Assunta e il Palazzo Piccolomini; il Museo diocesano è a Palazzo Borgia. Il centro storico è patrimonio UNESCO dal 1996 secondo Finestre sull'Arte. Per il museo del Palazzo Piccolomini la scheda del Ministero della Cultura indica lunedì e da mercoledì a domenica 10:30-18:30, chiuso il martedì, prenotazione non richiesta, intero 7 €, ridotto 5 €. Attenzione però: la scheda è stata aggiornata il 18 giugno 2021 e la biglietteria vi risulta chiusa tutti i giorni, in contrasto con gli orari del museo. La stessa scheda consiglia di contattare il museo, allo 0577 286300.
+
+Giorno 2: Montalcino, Sant'Antimo e Bagno Vignoni#
+
+Montalcino è, secondo Visit Tuscany, un borgo Bandiera Arancione e la patria del Brunello, con il Palazzo dei Priori e il Museo civico diocesano d'arte sacra. Finestre sull'Arte descrive una città medievale intorno a una fortezza pentagonale, con camminamenti sulle mura percorribili, e un crocifisso di Giambologna nel museo diocesano. Visit Tuscany ricorda che il Brunello di Montalcino è stato il primo vino italiano a ottenere la DOCG, nel 1980. Orari e prezzi di fortezza e musei non li abbiamo trovati.
+
+L'abbazia di Sant'Antimo sta vicino a Montalcino, in una valle di ulivi e vigneti. Italia.it dice che la tradizione vuole una cappella fondata da Carlo Magno durante il suo viaggio lungo la via Francigena e che l'edificio attuale è romanico, del XII secolo, con influenze francesi e lombarde; è costruita in travertino con venature di alabastro e il campanile è alto 27 metri (Finestre sull'Arte). Italia.it la dà aperta tutto l'anno, tutti i giorni dalle 10:30 alle 17:00; il telefono indicato è lo 0577 286300, lo stesso che compare nella scheda del museo di Pienza: un dettaglio che andrebbe confermato al telefono. Non c'è il prezzo.
+
+La piazza delle Sorgenti di Bagno Vignoni, con la grande vasca termale al centro Foto: Andrea Bertozzi, CC BY-SA 4.0, Wikimedia Commons
+Bagno Vignoni, frazione di San Quirico d'Orcia, ha al posto della piazza una grande vasca termale: 49 metri per 29 per Visit Tuscany, alimentata da una sorgente a 49 °C e di origine cinquecentesca secondo Finestre sull'Arte. Qui le fonti non dicono lo stesso: Visit Tuscany scrive esplicitamente che non è più possibile fare il bagno e consiglia il vapore al tramonto, mentre Finestre sull'Arte non lo dice. Noi seguiamo Visit Tuscany.
+
+Se hai un terzo giorno: Radicofani e Castiglione d'Orcia#
+
+Radicofani è un borgo Bandiera Arancione con la chiesa romanica di San Pietro, i giardini Maccione e la fortezza (Visit Tuscany). Italia.it descrive un castello del X secolo su roccia basaltica, con passaggi sotterranei, cinque bastioni e un museo su tre piani con reperti fin dall'età del Bronzo. Qui le fonti non coincidono sull'altitudine: Italia.it dà 896 metri, Finestre sull'Arte circa mille. Per gli orari Italia.it scrive 09:00-17:00 ma con una tabella poco chiara e la parola «chiuso» accanto a «lunedì-sabato» e «domenica»: non sappiamo quando sia aperta. Chiama il +39 339 828 3953.
+
+La torre della fortezza di Radicofani vista da un passaggio ad arco Foto: Mongolo1984, CC BY-SA 4.0, Wikimedia Commons
+Castiglione d'Orcia ha piazza Vecchietta, la Sala d'arte San Giovanni con opere della scuola senese e la Rocca di Tentennano (Visit Tuscany); nelle vicinanze si trovano i Bagni di San Filippo. Monticchiello, che appartiene al territorio di Pienza, ha mura, sette torri superstiti e una pieve con affreschi senesi, ma Finestre sull'Arte precisa che ha meno di duecento abitanti e non dà orari. Montepulciano, a cavallo con la Valdichiana, ha piazza Grande di circa 2.500 metri quadrati e il vino Nobile.
+
+Cosa mangiare e bere#
+
+Italia.it cita il pecorino di Pienza, la bistecca di Chianina, il Brunello di Montalcino e il Nobile di Montepulciano; Visit Tuscany aggiunge salumi di Cinta, vino rosso Orcia DOC, miele e marmellate, tartufo e zafferano. Non indichiamo ristoranti né cantine, perché non li abbiamo verificati.
+
+Cosa c'è in calendario a dicembre#
+
+Secondo Visit Tuscany, a San Quirico d'Orcia c'è la Festa dell'Olio dal 4 all'8 dicembre 2026 e, a Pienza, Natale a Pienza (falò e albero in piazza Pio II) dal 5 all'8 dicembre; i mercatini artigianali di San Quirico e Bagno Vignoni risultano fino al 27 dicembre, Paesaggi Musicali Toscani fino al 21 dicembre e il Capodanno a Palazzo Chigi il 31 dicembre. Sono date di un calendario, non orari: non le abbiamo confermate sui siti degli organizzatori. Se la tua visita cade in uno di questi giorni, aspettati più gente nei borghi e cerca prima dove parcheggiare.
+
+Quanto spendere (medie indicative)#
+
+Gli unici ingressi con prezzo letto sono quelli del museo del Palazzo Piccolomini: 7 € intero, 5 € ridotto. Per Horti Leonini, Sant'Antimo, fortezza di Radicofani e musei di Montalcino non abbiamo trovato i prezzi. Anche carburante, parcheggi, pasti e alloggi non sono stati verificati.
+
+Errori comuni in Val d'Orcia#
+
+Andare a Pienza di martedì: il museo del Palazzo Piccolomini è chiuso.
+Arrivare a Sant'Antimo dopo le 17:00: l'orario indicato finisce lì.
+Partire per Bagno Vignoni con il costume: la vasca della piazza non è più per il bagno.
+Contare di entrare nella fortezza di Radicofani senza avere chiamato: l'orario sulla pagina letta non è chiaro.
+Fidarsi di una sola pagina: l'altitudine di Radicofani e il telefono di Sant'Antimo mostrano che i dati cambiano da fonte a fonte.
+Pianificare solo con il calendario degli eventi: le date che abbiamo letto vanno riverificate.
+
+Piano B: se piove o salta una tappa#
+
+Se piove, i luoghi con orario letto al coperto sono il museo del Palazzo Piccolomini e l'abbazia di Sant'Antimo; gli Horti Leonini sono un giardino. Se una tappa salta, accorcia il giorno invece di correre: la proposta regge anche senza Vitaleta o senza Radicofani.
+
+Cosa lasciare fuori#
+
+Radicofani e Castiglione d'Orcia, se hai solo due giorni.
+Montepulciano e Monticchiello, a meno che tu non voglia una giornata dedicata.
+I locali dove mangiare: non li citiamo perché non li abbiamo verificati.
+
+Se hai un altro giorno#
+
+Per una base in città con un museo diverso ogni ora guarda Firenze in 48 ore senza code inutili, nella stessa regione. Per un'altra giornata tra colline e borghi, ma senza auto, c'è Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò. Per un palazzo rinascimentale dall'altra parte dell'Appennino leggi Urbino e Ancona in due giorni. UNNIVAI è pensata per rifare un programma così quando cambiano orari, giorno o meteo: se ti serve, entra tra i primi.
+
+Informazioni lette sulle fonti indicate e verificate il 3 dicembre 2026: orari e servizi cambiano durante l'anno, quindi controlla prima di partire. Dove le fonti tacciono o discordano lo abbiamo scritto. Non abbiamo verificato tempi di guida, strade e parcheggi, orari e prezzi di Horti Leonini, Montalcino, Sant'Antimo e Radicofani, la conferma delle date degli eventi di dicembre, né i locali dove mangiare; la scheda del museo di Pienza è del 2021. Foto da Wikimedia Commons con licenze CC BY e CC BY-SA.
+
 
 # Urbino e Ancona in due giorni: orari, biglietti e treno
 URL: https://unnivai.com/blog/urbino-e-ancona-in-due-giorni
@@ -520,7 +616,7 @@ Orari, prezzi e avvisi sono letti sulle fonti ufficiali indicate e verificati il
 # Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò
 URL: https://unnivai.com/blog/perugia-e-assisi-in-treno
 Language: it
-Updated: 2026-11-30
+Updated: 2026-12-03
 
 Perugia sta in alto e Assisi sta su un fianco di collina: per due città così l'auto sembra comoda, finché non cerchi parcheggio. In realtà si fa tutto con un treno regionale, un bus e una metropolitana a fune, il Minimetrò. Questo itinerario mette in fila due giorni senza macchina, con i trasferimenti spiegati per bene e gli orari che in novembre cambiano il giro.
 
@@ -612,6 +708,8 @@ Se hai un altro giorno#
 Per un altro itinerario senza macchina guarda Polignano a Mare senza auto, costruito attorno al treno e ai piedi, o le Cinque Terre a piedi per capire cosa è chiuso prima di partire. Se preferisci un altro itinerario d'arte a tappe, Firenze in 48 ore ragiona sulle prenotazioni e sugli orari. UNNIVAI è pensata per riscrivere un giro così quando cambiano tempo, orario o stanchezza: se ti serve, entra tra i primi.
 
 Leggi anche: Un'altra coppia di città d'arte da fare in due giorni nelle Marche, tra colline e Adriatico: Urbino e Ancona in due giorni: orari, biglietti e treno.
+
+Leggi anche: Un altro itinerario tra colline e borghi dell'Italia centrale, questa volta in auto: Val d'Orcia in auto: borghi, tappe e orari.
 
 Orari, prezzi e giorni di apertura sono letti sulle fonti ufficiali indicate e verificati il 12 novembre 2026: cambiano durante l'anno e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato orari di Santa Chiara e dell'Eremo delle Carceri, il prezzo del biglietto del Minimetrò e la frequenza esatta dei treni.
 
@@ -1978,7 +2076,7 @@ Orari, prezzi e giorni di apertura sono letti sulle fonti ufficiali indicate e r
 # Firenze in 48 ore senza code inutili
 URL: https://unnivai.com/blog/firenze-in-48-ore
 Language: it
-Updated: 2026-11-04
+Updated: 2026-12-03
 
 Firenze si fa male in due modi: con la fila sotto il sole davanti a un museo, o correndo da una parte all'altra perché non hai guardato il calendario. In 48 ore si evitano entrambi se si ragiona su tre cose: quali giorni sono chiusi, cosa va prenotato a orario fisso e cosa si può lasciare libero. Questo itinerario mette il Duomo e l'Accademia nel primo giorno, gli Uffizi nel secondo.
 
@@ -2039,6 +2137,8 @@ Se cambia il programma#
 Chiusure improvvise, scioperi, pioggia: il piano di 48 ore si rompe al primo imprevisto. UNNIVAI riscrive il percorso quando cambia qualcosa, tenendo insieme orari e prenotazioni. Se ti serve, entra tra i primi.
 
 Leggi anche: Se dopo la Toscana vuoi il mare a piedi: Cinque Terre a piedi.
+
+Leggi anche: Se dopo la città vuoi colline, cipressi e borghi in auto: Val d'Orcia in auto: borghi, tappe e orari.
 
 Orari, prezzi e avvisi sono letti e verificati sui siti ufficiali indicati il 29 ottobre 2026 e cambiano durante l'anno: controlla prima di partire.
 
@@ -2546,6 +2646,100 @@ Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
 
 
+# Val d'Orcia road trip: villages, stops and hours
+URL: https://unnivai.com/en/blog/val-d-orcia-road-trip-villages-stops-and-hours
+Language: en
+Updated: 2026-12-03
+
+Can you see the Val d'Orcia in two days by car, and what is actually open? Yes: the main stops fit in two days, but the valley is easier to enjoy if you know in advance which doors are open, which are shut on Tuesday, and where the sources contradict each other. This guide proposes two days (plus an optional third) built on stops described by official or institutional pages, and says plainly what we could not verify: driving times, parking and many opening hours.
+
+In breve. Is the Val d'Orcia doable in two days by car? Yes: San Quirico d'Orcia, the Vitaleta chapel and Pienza on day 1; Montalcino and Sant'Antimo abbey on day 2, with Bagno Vignoni at sunset. Pienza's Palazzo Piccolomini is closed on Tuesdays (7 € full price, listing from 2021), the Horti Leonini gardens are listed as open daily 8:00 am-7:30 pm and Sant'Antimo 10:30 am-5:00 pm. You can no longer swim in Bagno Vignoni's pool.
+
+Day 1, morningSan Quirico d'Orcia: collegiate church and Horti LeoniniGarden listed as open daily 8:00 am-7:30 pm on Italia.it.
+
+Day 1, middayVitaleta chapelAbout 2 km from San Quirico on a dirt road; a view from the road, not a visit.
+
+Day 1, afternoonPienza and Palazzo PiccolominiMuseum closed on Tuesdays; 7 € full price, 5 € reduced.
+
+Day 2, morningMontalcino: fortress, walls and diocesan museumHours not found: ask in town.
+
+Day 2, early afternoonSant'Antimo abbeyListed open daily 10:30 am-5:00 pm.
+
+Day 2, end of dayBagno Vignoni at sunsetThe pool is no longer for bathing; you go for the steam.
+
+ConsiglioPut Sant'Antimo before 5:00 pm and Bagno Vignoni after it: the pool is something you look at, and the steam shows better at sunset, so it is the stop you can push to the end of the day without risking a closed door. If you go on a Tuesday, swap Pienza and Montalcino: the Palazzo Piccolomini museum is closed.
+
+What is the Val d'Orcia and why is it UNESCO-listed?#
+
+UNESCO describes it as an agricultural landscape reshaped in the 14th and 15th centuries, when Siena's expansion brought it under the city's control: flat chalk plains with cone-shaped hills topped by fortified towns, farms, cypress lines and the Via Francigena with its abbeys, inns and bridges. The property covers 61,188 hectares plus a 5,660-hectare buffer zone. Two criteria apply: it shows how the Renaissance remade the countryside to express ideals of good governance (criterion iv), and Sienese School painters celebrated it (criterion vi). The UNESCO page we read does not give the year of inscription; Italia.it says 2004.
+
+How many days and how do you plan the route?#
+
+Two days by car are enough for the stops we consider essential. Visit Tuscany offers a three-day "slow" itinerary and a 98 km Orcia Wine Trail in six legs: proof that the valley can be done in different ways, but we did not find how long it takes to drive between villages. That is why our plan groups nearby places (San Quirico, Vitaleta and Pienza together; Montalcino and Sant'Antimo together) rather than counting minutes. We do not name roads or car parks: we did not read them on an official source.
+
+Day 1: San Quirico, Vitaleta and Pienza#
+
+San Quirico d'Orcia sits in the middle of the valley and, according to Visit Tuscany, is a village on the Via Francigena with the collegiate church of Santi Quirico e Giulitta and the Horti Leonini. Italia.it says the garden was laid out around 1580 for Diomede Leoni: an entrance avenue of holm oaks, box hedges in a geometric pattern recalling a Maltese cross, a statue of Cosimo III de' Medici in the middle and a more natural upper part with views over the roofs and hills. Listed hours are every day from 8:00 am to 7:30 pm; the page does not say whether entry is free or paid. Finestre sull'Arte adds that the collegiate church holds a triptych by Sano di Pietro.
+
+From San Quirico, the Madonna di Vitaleta chapel is about two kilometres away on a dirt road through the cypresses, and Italia.it places it along the road towards Pienza. Finestre sull'Arte says it was restored in 2021 to give it back its original look. None of the sources we read give hours or parking: treat it as something to see from the road rather than a visit.
+
+Piazza Pio II in Pienza, with the cathedral and Renaissance palaces Photo: Oschirmer, CC BY-SA 3.0, Wikimedia Commons
+Pienza is the "ideal city" commissioned by Enea Silvio Piccolomini, the future Pius II, and designed by Rossellino (Finestre sull'Arte): the sights are Piazza Pio II, the cathedral of Santa Maria Assunta and Palazzo Piccolomini, and the Diocesan Museum is in Palazzo Borgia. The historic centre has been UNESCO-listed since 1996, according to Finestre sull'Arte. For the Palazzo Piccolomini museum, the Ministry of Culture listing gives Monday and Wednesday to Sunday 10:30 am-6:30 pm, closed on Tuesday, no booking needed, 7 € full price and 5 € reduced. A warning: the listing was last updated on 18 June 2021 and shows the ticket office as closed every day, which contradicts the museum hours. The same listing advises contacting the museum on 0577 286300.
+
+Day 2: Montalcino, Sant'Antimo and Bagno Vignoni#
+
+According to Visit Tuscany, Montalcino is an Orange Flag village and the home of Brunello, with the Palazzo dei Priori and the Civic and Diocesan Museum of Sacred Art. Finestre sull'Arte describes a medieval town around a pentagonal fortress, with walkways on the walls that can be walked, and a Giambologna crucifix in the diocesan museum. Visit Tuscany adds that Brunello di Montalcino was the first Italian wine to get DOCG status, in 1980. We did not find hours or prices for the fortress or the museums.
+
+Sant'Antimo abbey is near Montalcino, in a valley of olive groves and vineyards. Italia.it says tradition has Charlemagne founding a chapel there on his journey along the Via Francigena, and that the present building is Romanesque, 12th century, with French and Lombard influences; it is built of travertine with alabaster veins and the bell tower is 27 metres high (Finestre sull'Arte). Italia.it lists it as open all year, every day from 10:30 am to 5:00 pm; the phone number given is 0577 286300, the same one that appears in the Pienza museum listing, a detail worth confirming by phone. No price is given.
+
+Piazza delle Sorgenti in Bagno Vignoni, with the large thermal pool at its centre Photo: Andrea Bertozzi, CC BY-SA 4.0, Wikimedia Commons
+Bagno Vignoni, a hamlet of San Quirico d'Orcia, has a large thermal pool where the square would be: 49 by 29 metres according to Visit Tuscany, fed by a 49 °C spring and dated to the 16th century by Finestre sull'Arte. The sources differ here: Visit Tuscany says explicitly that you can no longer bathe in it and recommends the steam at sunset, while Finestre sull'Arte does not say. We follow Visit Tuscany.
+
+If you have a third day: Radicofani and Castiglione d'Orcia#
+
+Radicofani is an Orange Flag village with the Romanesque church of San Pietro, the Maccione gardens and the fortress (Visit Tuscany). Italia.it describes a 10th-century castle on basalt rock with underground passages, five bastions and a three-floor museum with finds going back to the Bronze Age. The sources do not agree on altitude: Italia.it gives 896 metres, Finestre sull'Arte about a thousand. For hours Italia.it says 09:00-17:00 but with an unclear table and the word "closed" next to "Monday-Saturday" and "Sunday": we do not know when it is open. Call +39 339 828 3953.
+
+The tower of Radicofani fortress seen through an arched passage Photo: Mongolo1984, CC BY-SA 4.0, Wikimedia Commons
+Castiglione d'Orcia has Piazza Vecchietta, the Sala d'Arte San Giovanni with Sienese works and the Rocca di Tentennano (Visit Tuscany); the Bagni San Filippo spa is nearby. Monticchiello, in Pienza's territory, has walls, seven surviving towers and a parish church with Sienese frescoes, but Finestre sull'Arte notes it has fewer than two hundred inhabitants and gives no hours. Montepulciano, on the edge of the Val di Chiana, has a Piazza Grande of about 2,500 square metres and Nobile wine.
+
+What to eat and drink#
+
+Italia.it names Pienza pecorino, Chianina steak, Brunello di Montalcino and Nobile di Montepulciano; Visit Tuscany adds Cinta Senese cured meats, Orcia DOC red wine, honey and jams, truffle and saffron. We do not name restaurants or wineries because we did not verify them.
+
+What is on in December#
+
+According to Visit Tuscany, San Quirico d'Orcia holds its Olive Oil Festival on 4-8 December 2026 and Pienza has Christmas in Pienza (bonfire and tree in Piazza Pio II) on 5-8 December; the craft markets in San Quirico and Bagno Vignoni run until 27 December, Paesaggi Musicali Toscani until 21 December, and New Year's Eve at Palazzo Chigi is on 31 December. These are calendar dates, not opening hours, and we did not confirm them on the organisers' sites. If your visit falls on one of those days, expect more people in the villages and look for parking first.
+
+What does it cost? (indicative averages)#
+
+The only admission price we read is the Palazzo Piccolomini museum: 7 € full price, 5 € reduced. For the Horti Leonini, Sant'Antimo, Radicofani fortress and the Montalcino museums we did not find prices. Fuel, parking, meals and accommodation were not verified either.
+
+Common mistakes in the Val d'Orcia#
+
+Going to Pienza on a Tuesday: the Palazzo Piccolomini museum is closed.
+Reaching Sant'Antimo after 5:00 pm: the listed hours end there.
+Packing swimwear for Bagno Vignoni: the pool in the square is no longer for bathing.
+Counting on Radicofani fortress without calling: the hours on the page we read are unclear.
+Trusting a single page: Radicofani's altitude and Sant'Antimo's phone number show how data differs between sources.
+Planning only from the events calendar: the dates we read need rechecking.
+
+Plan B: if it rains or a stop falls through#
+
+If it rains, the indoor places with hours we read are the Palazzo Piccolomini museum and Sant'Antimo abbey; the Horti Leonini are a garden. If a stop falls through, shorten the day instead of rushing: the plan holds without Vitaleta or without Radicofani.
+
+What to leave out#
+
+Radicofani and Castiglione d'Orcia, if you only have two days.
+Montepulciano and Monticchiello, unless you want a day of their own.
+Places to eat: we do not name any because we did not verify them.
+
+If you have another day#
+
+For a city base with a different museum every hour, read Florence in 48 hours without pointless queues, in the same region. For another day among hills and villages, but without a car, there is Perugia and Assisi without a car: 2 days by train. For a Renaissance palace on the other side of the Apennines read Urbino and Ancona in two days. UNNIVAI is built to rewrite a plan like this when hours, day or weather change: if that helps, join the waitlist.
+
+Information read on the sources listed and checked on 3 December 2026: hours and services change during the year, so check before you go. Where sources are silent or disagree we said so. We did not verify driving times, roads and parking, hours and prices of the Horti Leonini, Montalcino, Sant'Antimo and Radicofani, the confirmation of the December event dates, or places to eat; the Pienza museum listing dates from 2021. Photos from Wikimedia Commons under CC BY and CC BY-SA licences.
+
+
 # Urbino and Ancona in two days: hours, tickets, getting there
 URL: https://unnivai.com/en/blog/urbino-and-ancona-in-two-days
 Language: en
@@ -2999,7 +3193,7 @@ Hours, prices and notices were read on the official sources listed and checked o
 # Perugia and Assisi by train: 2 days without a car
 URL: https://unnivai.com/en/blog/perugia-and-assisi-by-train
 Language: en
-Updated: 2026-11-30
+Updated: 2026-12-03
 
 Perugia sits on a hilltop and Assisi on the side of a hill, so a car looks handy until you start looking for parking. In fact the whole trip works with a regional train, a bus and a small automated metro, the Minimetrò. This itinerary lays out two days without a car, with the transfers explained and the hours that change the plan in November.
 
@@ -3091,6 +3285,8 @@ If you have another day#
 For another car-free itinerary see Polignano a Mare without a car, built around the train and walking, or Cinque Terre on foot to find out what is closed before you leave. If you prefer another art itinerary in stages, Florence in 48 hours works around bookings and opening hours. UNNIVAI is built to rewrite a plan like this when weather, hours or tiredness change: if it sounds useful, join the first people in.
 
 Read next: Another pair of art towns for two days in Le Marche, between hills and the Adriatic: Urbino and Ancona in two days: hours, tickets, getting there.
+
+Read next: Another route through the hills and villages of central Italy, this time by car: Val d'Orcia road trip: villages, stops and hours.
 
 Hours, prices and opening days were read on the official sources listed and checked on 12 November 2026: they change during the year and with events, so check before you go. Where two sources disagree, we said so. We did not verify the hours of Santa Chiara and the Eremo delle Carceri, the Minimetrò ticket price or the exact train frequency.
 
@@ -4463,7 +4659,7 @@ Hours, prices and opening days were read and rechecked on the official sources l
 # Florence in 48 hours without pointless queues
 URL: https://unnivai.com/en/blog/florence-in-48-hours
 Language: en
-Updated: 2026-11-04
+Updated: 2026-12-03
 
 Florence goes wrong in two ways: standing in line in the sun outside a museum, or running back and forth because you never looked at the calendar. In 48 hours you can avoid both if you think about three things: which days are closed, what has to be booked at a fixed time, and what you can leave open. This itinerary puts the Duomo and the Accademia on the first day and the Uffizi on the second.
 
@@ -4524,6 +4720,8 @@ If the plan changes#
 Sudden closures, strikes, rain: a 48-hour plan breaks at the first surprise. UNNIVAI rewrites the route when something changes, keeping hours and bookings together. If it helps, join the first people in.
 
 Read next: If you want the sea on foot after Tuscany: Cinque Terre on foot.
+
+Read next: If after the city you want hills, cypress trees and villages by car: Val d'Orcia road trip: villages, stops and hours.
 
 Hours, prices and notices were read and checked on the official sites listed on 29 October 2026 and change during the year: check before you go.
 

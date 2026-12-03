@@ -622,5 +622,37 @@
   "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Ducal_Palace_of_Urbino,_Italy.jpg",
   "w": 1400,
   "h": 1082
+ },
+ "vitaleta-cappella": {
+  "file": "File:Cappella della Madonna di Vitaleta Panorama.jpg",
+  "artist": "Costaetrusca",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cappella_della_Madonna_di_Vitaleta_Panorama.jpg",
+  "w": 1400,
+  "h": 815
+ },
+ "pienza-piazza-pio-ii": {
+  "file": "File:Pienza Piazza Pio II.JPG",
+  "artist": "Oschirmer",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pienza_Piazza_Pio_II.JPG",
+  "w": 1400,
+  "h": 787
+ },
+ "bagno-vignoni-piazza": {
+  "file": "File:Bagno Vignoni (1).jpg",
+  "artist": "Andrea Bertozzi",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bagno_Vignoni_(1).jpg",
+  "w": 1400,
+  "h": 933
+ },
+ "radicofani-fortezza": {
+  "file": "File:Fortezza di Radicofani, 01.jpg",
+  "artist": "Mongolo1984",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fortezza_di_Radicofani,_01.jpg",
+  "w": 1400,
+  "h": 933
  }
 }

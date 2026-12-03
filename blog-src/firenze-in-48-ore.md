@@ -2,7 +2,7 @@
 title: Firenze in 48 ore senza code inutili
 description: Due giorni a Firenze con ordine sensato: Duomo e Cupola, Accademia, Uffizi. Orari, giorni di chiusura, prezzi e prenotazioni letti sui siti ufficiali.
 date: 2026-10-29
-updated: 2026-11-04
+updated: 2026-12-03
 category: Firenze
 cover: Firenze
 tags: Weekend, Prenotazioni, A piedi
@@ -88,5 +88,7 @@ Se Firenze ti ha convinto a ragionare per zone, leggi [Roma in due giorni](/blog
 Chiusure improvvise, scioperi, pioggia: il piano di 48 ore si rompe al primo imprevisto. UNNIVAI riscrive il percorso quando cambia qualcosa, tenendo insieme orari e prenotazioni. Se ti serve, [entra tra i primi](/?src=blog-firenze-in-48-ore#iscriviti).
 
 **Leggi anche:** Se dopo la Toscana vuoi il mare a piedi: [Cinque Terre a piedi](/blog/cinque-terre-a-piedi).
+
+**Leggi anche:** Se dopo la città vuoi colline, cipressi e borghi in auto: [Val d'Orcia in auto: borghi, tappe e orari](/blog/val-d-orcia-in-auto-strade-borghi-e-tappe).
 
 *Orari, prezzi e avvisi sono letti e verificati sui siti ufficiali indicati il 29 ottobre 2026 e cambiano durante l'anno: controlla prima di partire.*

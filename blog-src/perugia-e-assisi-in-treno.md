@@ -2,7 +2,7 @@
 title: Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò
 description: Due giorni tra Perugia e Assisi senza macchina: Minimetrò, Galleria Nazionale, treno e bus per la Basilica di San Francesco, con orari verificati.
 date: 2026-11-12
-updated: 2026-11-30
+updated: 2026-12-03
 category: Perugia
 cover: Perugia
 tags: Senza auto, Due giorni, Treno
@@ -124,5 +124,7 @@ Con la pioggia il giro regge: Minimetrò, Galleria e Basilica sono quasi tutti a
 Per un altro itinerario senza macchina guarda [Polignano a Mare senza auto](/blog/polignano-a-mare-senza-auto), costruito attorno al treno e ai piedi, o [le Cinque Terre a piedi](/blog/cinque-terre-a-piedi) per capire cosa è chiuso prima di partire. Se preferisci un altro itinerario d'arte a tappe, [Firenze in 48 ore](/blog/firenze-in-48-ore) ragiona sulle prenotazioni e sugli orari. UNNIVAI è pensata per riscrivere un giro così quando cambiano tempo, orario o stanchezza: se ti serve, [entra tra i primi](/?src=blog-perugia-e-assisi-in-treno#iscriviti).
 
 **Leggi anche:** Un'altra coppia di città d'arte da fare in due giorni nelle Marche, tra colline e Adriatico: [Urbino e Ancona in due giorni: orari, biglietti e treno](/blog/urbino-e-ancona-in-due-giorni).
+
+**Leggi anche:** Un altro itinerario tra colline e borghi dell'Italia centrale, questa volta in auto: [Val d'Orcia in auto: borghi, tappe e orari](/blog/val-d-orcia-in-auto-strade-borghi-e-tappe).
 
 *Orari, prezzi e giorni di apertura sono letti sulle fonti ufficiali indicate e verificati il 12 novembre 2026: cambiano durante l'anno e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato orari di Santa Chiara e dell'Eremo delle Carceri, il prezzo del biglietto del Minimetrò e la frequenza esatta dei treni.*

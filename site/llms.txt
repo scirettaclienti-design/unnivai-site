@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Siracusa oltre Ortigia: Neapolis, orari e biglietti](https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis): Il Parco archeologico della Neapolis di Siracusa: orari di dicembre 2026 dalla pagina ufficiale, biglietti, cosa si vede davvero e dove le fonti non coincidono.
 - [Val d'Orcia in auto: borghi, tappe e orari](https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe): Due giorni in auto tra San Quirico, Pienza, Montalcino, Sant'Antimo e Radicofani: cosa vedere, orari letti su fonti ufficiali e dati che non coincidono.
 - [Urbino e Ancona in due giorni: orari, biglietti e treno](https://unnivai.com/blog/urbino-e-ancona-in-due-giorni): Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
 - [Tropea e la Costa degli Dei: cosa fare e quando andare](https://unnivai.com/blog/tropea-e-costa-degli-dei-cosa-fare-e-quando-andare): Tropea e la Costa degli Dei fuori stagione: centro storico, Santa Maria dell'Isola, Capo Vaticano, bus e treno, con fonti ufficiali e orari da verificare.
@@ -32,6 +33,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Neapolis Archaeological Park, Syracuse: hours and tickets](https://unnivai.com/en/blog/syracuse-neapolis-archaeological-park-hours-and-tickets): Is Syracuse's Neapolis park worth it beyond Ortigia? December 2026 hours from the official page, tickets, what you can enter and where sources differ.
 - [Val d'Orcia road trip: villages, stops and hours](https://unnivai.com/en/blog/val-d-orcia-road-trip-villages-stops-and-hours): Val d'Orcia by car in two days: San Quirico, Pienza, Montalcino, Sant'Antimo and Radicofani, with hours from official sources and the gaps.
 - [Urbino and Ancona in two days: hours, tickets, getting there](https://unnivai.com/en/blog/urbino-and-ancona-in-two-days): Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
 - [Is Tropea worth visiting in winter? What is open](https://unnivai.com/en/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go): Is Tropea worth visiting in winter? The sanctuary is closed until 2027, but the old town, Capo Vaticano, trains and buses work: official sources and hours.

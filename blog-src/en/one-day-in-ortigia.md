@@ -3,7 +3,7 @@ id: un-giorno-a-ortigia
 title: One day in Ortigia: a walking itinerary, without rushing
 description: How to see Ortigia in a day: order of the stops, where to slow down and what to leave out so it does not turn into a marathon.
 date: 2026-10-28
-updated: 2026-11-26
+updated: 2026-12-07
 category: Syracuse
 cover: Ortigia
 tags: On foot, One day, Food
@@ -114,5 +114,7 @@ In the rain, the itinerary is rewritten: the Duomo and a museum take the place o
 **Read next:** another day in Sicily, on the Ionian coast: [Taormina and Mount Etna in one day](/blog/taormina-and-etna-in-a-day).
 
 **Read next:** Another day of sea and old town, this time in Calabria: [Is Tropea worth visiting out of season?](/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go).
+
+**Read next:** The other half of Syracuse's UNESCO site, on the mainland: [Neapolis Archaeological Park, Syracuse: hours and tickets](/blog/syracuse-neapolis-archaeological-park-hours-and-tickets).
 
 *Verification note. Data read on 29 October 2026 on the pages listed in the sources (Italia.it, UNESCO Italy, Museionline, Finestre sull'Arte, Balarm, a 2020 ZTL page, two train timetable pages). Where sources disagree (Castello Maniace hours and size, the mikveh date, train times and duration) we say so. We did not verify the hours of the market, the Giudecca or Palazzo Bellomo, nor any lunch spots; the ZTL rules come from a 2020 page. Prices are indicative averages: opening hours and days change, so check the official sources before you go.*

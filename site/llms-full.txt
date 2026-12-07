@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Siracusa oltre Ortigia: Neapolis, orari e biglietti](https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis): Il Parco archeologico della Neapolis di Siracusa: orari di dicembre 2026 dalla pagina ufficiale, biglietti, cosa si vede davvero e dove le fonti non coincidono.
 - [Val d'Orcia in auto: borghi, tappe e orari](https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe): Due giorni in auto tra San Quirico, Pienza, Montalcino, Sant'Antimo e Radicofani: cosa vedere, orari letti su fonti ufficiali e dati che non coincidono.
 - [Urbino e Ancona in due giorni: orari, biglietti e treno](https://unnivai.com/blog/urbino-e-ancona-in-due-giorni): Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
 - [Tropea e la Costa degli Dei: cosa fare e quando andare](https://unnivai.com/blog/tropea-e-costa-degli-dei-cosa-fare-e-quando-andare): Tropea e la Costa degli Dei fuori stagione: centro storico, Santa Maria dell'Isola, Capo Vaticano, bus e treno, con fonti ufficiali e orari da verificare.
@@ -32,6 +33,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Neapolis Archaeological Park, Syracuse: hours and tickets](https://unnivai.com/en/blog/syracuse-neapolis-archaeological-park-hours-and-tickets): Is Syracuse's Neapolis park worth it beyond Ortigia? December 2026 hours from the official page, tickets, what you can enter and where sources differ.
 - [Val d'Orcia road trip: villages, stops and hours](https://unnivai.com/en/blog/val-d-orcia-road-trip-villages-stops-and-hours): Val d'Orcia by car in two days: San Quirico, Pienza, Montalcino, Sant'Antimo and Radicofani, with hours from official sources and the gaps.
 - [Urbino and Ancona in two days: hours, tickets, getting there](https://unnivai.com/en/blog/urbino-and-ancona-in-two-days): Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
 - [Is Tropea worth visiting in winter? What is open](https://unnivai.com/en/blog/tropea-and-costa-degli-dei-what-to-do-and-when-to-go): Is Tropea worth visiting in winter? The sanctuary is closed until 2027, but the old town, Capo Vaticano, trains and buses work: official sources and hours.
@@ -68,6 +70,103 @@
 - [Sitemap](https://unnivai.com/sitemap.xml)
 
 ---
+
+# Siracusa oltre Ortigia: Neapolis, orari e biglietti
+URL: https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis
+Language: it
+Updated: 2026-12-07
+
+Chi va a Siracusa spesso si ferma a Ortigia: il Duomo, il mercato, il lungomare. Poi si accorge che l'altra metà del sito UNESCO sta sulla terraferma, a un passo dalla città moderna, ed è fatta di un teatro greco scavato nella roccia, di cave di pietra trasformate in giardini e di un anfiteatro romano. È la Neapolis. Questa guida mette in ordine ciò che abbiamo letto sulla pagina ufficiale del Parco e su altre fonti: orari di dicembre 2026, biglietti, cosa si vede davvero, e soprattutto dove le informazioni non coincidono, perché sulla Neapolis girano molti prezzi e orari vecchi.
+
+In breve. La Neapolis di Siracusa a dicembre 2026 è aperta da lunedì a sabato dalle 8:30 alle 16:40 (biglietteria fino alle 15:30) e domeniche e festivi dalle 8:30 alle 13:40 (biglietteria fino alle 12:30). Il biglietto sulla pagina ufficiale è 14 € intero e 7 € ridotto, ma fonti più vecchie riportano 10 € e 13 €. Si vede il teatro greco, le latomie con l'Orecchio di Dionisio e l'anfiteatro romano; il Castello Eurialo risulta chiuso.
+
+Mattina, ingressoBiglietteria e prima occhiata al teatro grecoIn dicembre la biglietteria chiude alle 15:30 (12:30 la domenica): entra presto.
+
+Tarda mattinataLatomia del Paradiso e Orecchio di DionisioParte della latomia è accessibile; lo stato della Grotta dei Cordari va chiesto in biglietteria.
+
+Primo pomeriggioAnfiteatro romano e Ara di Ierone IIIl parco chiude alle 16:40 (13:40 la domenica).
+
+Dopo la visitaMuseo archeologico Paolo OrsiChiuso il lunedì; martedì-sabato fino alle 19:00 (biglietteria 18:00).
+
+ConsiglioPianifica per giorno della settimana, non per ora. Di lunedì la Neapolis è aperta ma il museo Orsi è chiuso; la domenica entrambi chiudono intorno alle 13:40-13:45, quindi non fai né l'uno né l'altro con calma. Il giorno più comodo a dicembre, sull'orario ufficiale, è dal martedì al sabato: parco al mattino, museo fino alle 19:00.
+
+Cos'è la Neapolis e perché vale la pena andare oltre Ortigia#
+
+Secondo il sito UNESCO, il bene «Siracusa e la necropoli rocciosa di Pantalica» comprende due elementi: la città storica dell'antica Siracusa, formata da Ortigia e dall'area archeologica della Neapolis, e la necropoli di Pantalica, a circa 40 chilometri, con oltre 5.000 tombe scavate nella roccia. La pagina UNESCO descrive la Neapolis come l'insieme di santuari e complessi imponenti, un teatro, le latomie, la cosiddetta tomba di Archimede e l'anfiteatro. Ortigia, nello stesso testo, è la base di tutti gli sviluppi urbanistici delle epoche successive: è la parte da girare a piedi, che trovi nella nostra guida a un giorno a Ortigia. La Neapolis è l'altra: una visita di tipo diverso, all'aperto, tra pietra, vegetazione e dislivelli.
+
+La pagina ufficiale del Parco spiega che l'area comprende la parte settentrionale del quartiere della Neapolis, uno dei cinque che componevano Siracusa in età greca e romana. Qui si trovano il teatro greco, che nel suo aspetto attuale risale al III secolo a.C. ma esiste dalla seconda metà del V secolo a.C.; l'anfiteatro romano, di datazione controversa (Augusto per alcuni, Settimio Severo per altri); l'ara di Ierone II, un grande altare per i sacrifici pubblici; la Via dei Sepolcri, scavata in profondità nella roccia e fiancheggiata da ipogei bizantini. Sullo sfondo, l'arco delle latomie del Paradiso e di Santa Venera: antiche cave di pietra, con grotte tra gli aranci e gli alberi secolari.
+
+Orari: cosa dice la pagina ufficiale a dicembre#
+
+La pagina «Orari» del Parco riporta l'orario del mese di dicembre per tutti i luoghi collegati al Parco. Per l'area della Neapolis: da lunedì a sabato dalle 8:30 alle 16:40, con chiusura della biglietteria alle 15:30; domeniche e festivi dalle 8:30 alle 13:40, con chiusura della biglietteria alle 12:30. Per il Museo Paolo Orsi: lunedì chiuso; dal martedì al sabato dalle 9:00 alle 19:00 (biglietteria alle 18:00); domeniche e festivi dalle 9:00 alle 13:45 (biglietteria alle 13:00); il Medagliere è aperto dalle 9:00 alle 11:00. Il Castello Eurialo, nello stesso elenco, è segnato «Chiuso».
+
+Le altre fonti danno orari diversi, e conviene capire perché. Italia.it scrive 8:30-15:30 dal lunedì al sabato e 8:30-12:30 la domenica: sono gli orari di chiusura della biglietteria sulla pagina ufficiale, non quelli del parco. Un articolo di ilturista.info del 2020 parla di apertura tutti i giorni dalle 8:30 a un'ora prima del tramonto in alta stagione, con chiusura nel primo pomeriggio d'inverno; Wikivoyage riporta la stessa formula. Un comunicato della Regione Siciliana del luglio 2021 indicava 8:30-19:45 con biglietteria alle 18:30, un orario estivo di quell'anno. La scheda del Ministero della Cultura riporta «Chiuso» per tutti i giorni, quasi certamente un errore di visualizzazione di una pagina aggiornata nel 2021. In breve: per dicembre 2026 vale la pagina ufficiale; per altri mesi bisogna rileggerla, perché l'orario è mensile.
+
+Biglietti: quanto costa davvero#
+
+La pagina «Biglietti» del Parco riporta per l'area della Neapolis 14 € intero e 7 € ridotto. Per il Museo Paolo Orsi 10 € intero e 5 € ridotto; per il Castello Eurialo 6 € e 3 €. Il biglietto cumulativo con il museo Orsi, che nel 2021 costava 18 € intero e 9 € ridotto, non compare sulla pagina attuale: non sappiamo se esista ancora.
+
+Le fonti più vecchie danno cifre diverse: la scheda del Ministero della Cultura (aggiornata il 24 marzo 2021) indica 10 € e 5 €, con 1 € per i residenti della provincia; il comunicato della Regione Siciliana dell'11 luglio 2021 annuncia 13 € e 6,50 € dal 12 luglio; ilturista.info (2020) 10 € e 5 €, con gratuità per under 18, over 65 e studenti in visita scolastica; Wikivoyage 10 € e 5 €, con ingresso gratuito la prima domenica del mese e per i minorenni dell'Unione europea. Le due ultime non sono ufficiali e sono datate. Se hai diritto a una riduzione o a una gratuità, non abbiamo una fonte attuale che le elenchi: chiedilo in biglietteria, che secondo ilturista.info si trova vicino a via Augusto e all'anfiteatro (Wikivoyage indica anche una seconda biglietteria vicino alla Casina Cuti).
+
+Quanto tempo serve#
+
+Non abbiamo trovato una durata ufficiale per la visita libera. L'unico dato letto riguarda le visite guidate, che ilturista.info indica di circa un'ora e mezza; lo stesso articolo descrive un parco di circa 240.000 metri quadrati con molta vegetazione. A dicembre l'orario ufficiale impone comunque un limite: con la biglietteria che chiude alle 15:30 e il parco alle 16:40, ha poco senso arrivare dopo pranzo. La domenica il margine è ancora più stretto.
+
+La parete della latomia del Paradiso con l'apertura a forma di orecchio, l'Orecchio di Dionisio Foto: Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons
+Cosa si vede, in ordine#
+
+Teatro greco. È il monumento principale. Secondo la pagina ufficiale esiste dalla seconda metà del V secolo a.C. e ha l'aspetto attuale del III secolo a.C. Italia.it lo descrive come scavato nella roccia del colle Temenite, ed è l'area che le fonti concordano nel dire accessibile. Ilturista.info aggiunge che chiude prima nei giorni di spettacolo e che ospita eventi culturali soprattutto d'estate: se vai in una stagione con rappresentazioni, controlla il calendario.
+
+Latomia del Paradiso e Orecchio di Dionisio. La pagina del Parco descrive le latomie come antiche cave che portano ancora i segni dell'estrazione, con grotte tra aranci e alberi secolari; Italia.it dice che una parte della latomia, con l'Orecchio di Dionisio, è visitabile. È la tappa dove la roccia si vede davvero da vicino. Qui le fonti non sono allineate sulla Grotta dei Cordari, accanto: la Regione Siciliana la dava riaperta il 12 luglio 2021, e racconta che per circa tre secoli, fino al 1983, i siracusani vi producevano corde con la tecnica tradizionale della ruota a mano; Wikivoyage, pagina in bozza, la dice chiusa perché inagibile e visibile da una passerella. Non sappiamo quale sia la situazione oggi: chiedilo all'ingresso.
+
+Anfiteatro romano. La pagina ufficiale ne dichiara la datazione controversa, tra Augusto e Settimio Severo. Wikivoyage scrive che si può visitare anche dal basso e lo data al I secolo d.C., ma è una pagina in bozza e non ufficiale: per la data teniamo la forma prudente del Parco.
+
+L'anfiteatro romano della Neapolis, con le gradinate in pietra e un passaggio a volta ai margini dell'arena Foto: sailko, CC BY 2.5, Wikimedia Commons
+Ara di Ierone II e Via dei Sepolcri. Il Parco descrive l'ara come un grandioso altare per i sacrifici pubblici della città e la Via dei Sepolcri come un tracciato ellenistico incassato nella roccia e fiancheggiato da ipogei bizantini. Wikivoyage precisa che l'ara si vede solo da lontano e che la Via dei Sepolcri non si percorre ma si intravede: sono tappe da guardare, non da attraversare.
+
+Tomba di Archimede. All'estremità orientale del parco, vicino alla latomia di Santa Venera, il Parco descrive un grande vano con prospetto scolpito nella roccia, con frontone a timpano e semicolonne doriche, di età romana. «Tomba di Archimede» è, per il Parco, una denominazione ormai storicizzata; ilturista.info la chiama «presunta» e scrive che la vera sepoltura del matematico è sconosciuta; Wikivoyage la definisce un colombario romano, visibile soprattutto dalla recinzione; il comunicato del 2021 la includeva nel biglietto. Anche qui, chiedi cosa è accessibile oggi.
+
+Cosa è davvero accessibile: le fonti discordano#
+
+Italia.it scrive che, per motivi di sicurezza, ai turisti sono accessibili solo il teatro greco e una parte della latomia del Paradiso con l'Orecchio di Dionisio. Il comunicato del Parco del 2021 diceva invece che il biglietto vale per tutto il parco, incluse la Grotta dei Cordari e la tomba di Archimede, e Wikivoyage elenca monumenti visibili solo dall'esterno. La lettura più prudente è questa: il teatro greco, la parte accessibile della latomia e l'anfiteatro sono quelli che le fonti danno per visitabili; il resto va guardato da lontano o confermato sul posto. Non promettiamo altro.
+
+Come ci si arriva#
+
+La pagina ufficiale indica come sede del Parco viale Teocrito 66, mentre per l'area della Neapolis Italia.it, ilturista.info e il Ministero riportano viale Paradiso (con il civico 14 secondo Italia.it e ilturista.info). Per i trasporti l'unica fonte letta con dettagli è ilturista.info (2020): in auto parcheggio gratuito in via Augusto e a pagamento in via Ettore Romagnoli e via Giuseppe Agnello; in bus dal terminal vicino alla stazione, lungo corso Gelone, scendendo alla fermata Ospedale Umberto I o alla successiva; una navetta elettrica dal Molo Sant'Antonio a Ortigia, con biglietto da 1 € acquistato a bordo, che passa anche dal parco. Sono dati di sei anni fa: non abbiamo letto orari, frequenze o altre conferme. Prima di contarci, cerca le indicazioni aggiornate del Comune.
+
+Museo Paolo Orsi e le altre tappe del Parco#
+
+Il Parco gestisce anche il museo archeologico regionale «Paolo Orsi», con gli orari che abbiamo riportato: è la tappa naturale se hai il pomeriggio e vuoi un posto al coperto. Non abbiamo letto cosa contenga, quindi non lo descriviamo. Nello stesso elenco ufficiale compaiono Akrai (8:30-16:40, biglietto 6 € e 3 €), Villa del Tellaro, Palazzo Cappellani a Palazzolo Acreide e il Castello Eurialo (chiuso a dicembre). La necropoli di Pantalica, a circa 40 chilometri da Siracusa secondo l'UNESCO, è indicata con ingresso gratuito, ma non abbiamo trovato come arrivarci né gli orari. Resta un'altra giornata, non una deviazione.
+
+Quanto spendere (medie indicative)#
+
+Con i prezzi ufficiali attuali: Neapolis 14 €, museo Orsi 10 €, quindi circa 24 € a persona intera per vedere entrambi, escluse eventuali riduzioni e l'eventuale cumulativo, che non abbiamo trovato. Trasporti, parcheggio, pasti e visite guidate non sono stati verificati. Sono medie indicative: i prezzi cambiano e le fonti più vecchie non coincidono.
+
+Errori comuni#
+
+Arrivare alla Neapolis dopo le 15:30 (12:30 la domenica) e trovare la biglietteria chiusa.
+Programmare museo Orsi e Neapolis di lunedì: il museo è chiuso.
+Fidarsi di un prezzo trovato su un blog: sulla pagina ufficiale il biglietto è 14 €, non 10 €.
+Contare sull'Orecchio di Dionisio e sulla Grotta dei Cordari senza chiedere cosa è aperto.
+Venire d'estate in cerca dell'orario di dicembre: l'orario cambia mese per mese.
+Dare per scontato il Castello Eurialo: a dicembre è segnato chiuso.
+
+Piano B: se piove o fa troppo caldo#
+
+La Neapolis è un parco all'aperto: dove non c'è ombra non ce n'è. Con la pioggia, il museo Paolo Orsi è la scelta al coperto, aperto fino alle 19:00 dal martedì al sabato. Se il parco si rivela troppo lungo per l'orario, il teatro greco e la latomia da soli restano la visita più breve.
+
+Cosa lasciare fuori#
+
+Castello Eurialo e Pantalica nella stessa giornata: il primo è chiuso, la seconda è lontana.
+La visita nella stessa mattina di Ortigia e Neapolis: sono due mezze giornate diverse.
+I ristoranti e le visite guidate a pagamento: non li abbiamo verificati.
+
+Se hai un altro giorno#
+
+Per la parte di Siracusa da fare a piedi leggi Un giorno a Ortigia: itinerario a piedi, senza correre. Per un'altra giornata sul tema antico in Sicilia, ma tra teatro e vulcano, c'è Taormina e l'Etna in un giorno. Se vuoi capire come mangiare dopo una mattina di pietra, guarda Cosa mangiare a Catania: 10 assaggi in ordine di giornata e la Pescheria di Catania. UNNIVAI è pensata per rifare il programma quando cambiano orari, giorno o meteo: se ti serve, entra tra i primi.
+
+Nota di verifica. Dati letti il 7 dicembre 2026 sulle pagine indicate nelle fonti (pagine ufficiali del Parco archeologico di Siracusa: orari, biglietti e scheda della Neapolis; UNESCO; Ministero della Cultura; Italia.it; Regione Siciliana; ilturista.info; Wikivoyage). Dove le fonti discordano (prezzo del biglietto, orari, stato della Grotta dei Cordari, aree accessibili, indirizzo della sede) lo abbiamo scritto. Non abbiamo verificato il biglietto cumulativo con il museo Orsi, il contenuto del museo, trasporti e parcheggi attuali (le uniche indicazioni sono del 2020), il calendario degli spettacoli al teatro greco, prezzi di pasti e visite guidate. Gli orari sono quelli di dicembre 2026 e cambiano ogni mese: controlla la pagina ufficiale prima di partire. Foto da Wikimedia Commons con licenze CC BY e CC BY-SA.
+
 
 # Val d'Orcia in auto: borghi, tappe e orari
 URL: https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe
@@ -889,7 +988,7 @@ Orari, prezzi e regole sono letti sulle pagine indicate in fonti e verificati il
 # Taormina e l'Etna in un giorno: come organizzarla
 URL: https://unnivai.com/blog/taormina-e-etna-in-un-giorno
 Language: it
-Updated: 2026-11-16
+Updated: 2026-12-07
 
 Taormina e l'Etna stanno a un'ora d'auto l'una dall'altro, e la tentazione è metterli nella stessa giornata. Si può fare, a patto di accettare alcune scelte: l'Etna va fatto al mattino, il teatro antico nel pomeriggio, e a novembre 2026 due cose che di solito si danno per scontate non ci sono. Questa guida mette in fila cosa abbiamo letto sulle pagine ufficiali, dove le fonti non coincidono e cosa non siamo riusciti a verificare.
 
@@ -976,6 +1075,8 @@ Se cambia la giornata#
 UNNIVAI è pensata per riscrivere il percorso quando cambiano meteo, orari o chiusure: stesso giro, ordine diverso. Se ti serve, entra tra i primi.
 
 Leggi anche: per un altro itinerario a piedi tra scale e orari da rispettare, Matera: come visitare i Sassi e quando andare.
+
+Leggi anche: Un'altra giornata tra teatro greco e rovine antiche in Sicilia, a Siracusa: Siracusa oltre Ortigia: Neapolis, orari e biglietti.
 
 Orari, prezzi e chiusure sono letti sulle fonti indicate e verificati il 9 novembre 2026; cambiano durante l'anno: controlla prima di partire. Dove le fonti non erano ufficiali o discordavano lo abbiamo scritto. Non siamo riusciti a verificare: l'orario invernale del teatro antico, un collegamento di linea diretto da Taormina al Rifugio Sapienza, la frequenza del bus sostitutivo della funivia, il limite di quota in vigore sul vulcano e lo stato di attività del cratere sommitale. Non abbiamo una foto di Isola Bella: la baia è chiusa e non abbiamo trovato su Wikimedia Commons una foto adatta e verificata.
 
@@ -2258,7 +2359,7 @@ Nota di verifica. Prezzi e orari sono medie indicative tratte dalle fonti indica
 # Un giorno a Ortigia: itinerario a piedi, senza correre
 URL: https://unnivai.com/blog/un-giorno-a-ortigia
 Language: it
-Updated: 2026-11-26
+Updated: 2026-12-07
 
 Ortigia è piccola, e proprio per questo è facile sbagliarla: la si attraversa di corsa cercando di vedere tutto e si torna con la sensazione di non averla guardata. Questo itinerario fa il contrario. Poche tappe, un ordine che ha senso e spazio per fermarsi.
 
@@ -2340,6 +2441,8 @@ Con la pioggia, l'itinerario si riscrive: il Duomo e un museo prendono il posto 
 Leggi anche: un'altra giornata in Sicilia, sulla costa ionica: Taormina e l'Etna in un giorno.
 
 Leggi anche: Un'altra giornata di mare e centro storico, questa volta in Calabria: Tropea e la Costa degli Dei: cosa fare e quando andare.
+
+Leggi anche: L'altra metà del sito UNESCO di Siracusa, sulla terraferma: Siracusa oltre Ortigia: Neapolis, orari e biglietti.
 
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti (Italia.it, UNESCO Italia, Museionline, Finestre sull'Arte, Balarm, pagina ZTL del 2020, due pagine di orari dei treni). Dove le fonti discordano (orari e dimensioni del Castello Maniace, data del miqveh, orari e durata dei treni) lo abbiamo scritto. Non abbiamo verificato orari del mercato, della Giudecca, di Palazzo Bellomo, né locali per il pranzo; le regole ZTL provengono da una pagina del 2020. Prezzi come medie indicative: orari e giorni di apertura cambiano, controlla le fonti ufficiali prima di partire.
 
@@ -2652,6 +2755,103 @@ Leggi anche: per un'altra giornata di pioggia tra musei e caffè storici, Torino
 Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata, Taormina e l'Etna in un giorno.
 
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
+
+
+# Neapolis Archaeological Park, Syracuse: hours and tickets
+URL: https://unnivai.com/en/blog/syracuse-neapolis-archaeological-park-hours-and-tickets
+Language: en
+Updated: 2026-12-07
+
+Is it worth leaving Ortigia for the Neapolis Archaeological Park in Syracuse, and what will you actually be able to enter? Yes, if you pick the right day: the Greek theatre, the old stone quarries and the Roman amphitheatre are the other half of Syracuse's UNESCO site, and they are a different kind of visit from the island. But opening times are monthly and prices differ from source to source, so this guide sticks to what the park's official page says for December 2026 and tells you where other pages disagree.
+
+In breve. Is the Neapolis in Syracuse worth a visit, and when is it open? In December 2026 it opens Monday to Saturday 8:30 am-4:40 pm (ticket office until 3:30 pm) and Sundays and holidays 8:30 am-1:40 pm (ticket office until 12:30 pm). The official page lists 14 € full price and 7 € reduced; older sources say 10 € and 13 €. You can see the Greek theatre, the quarries with the Ear of Dionysius and the Roman amphitheatre; Euryalus Castle is marked closed.
+
+Morning, entranceTicket office and first look at the Greek theatreIn December the ticket office closes at 3:30 pm (12:30 pm on Sundays): get in early.
+
+Late morningLatomia del Paradiso and the Ear of DionysiusPart of the quarry is open; ask at the ticket office about the Cordari Cave.
+
+Early afternoonRoman amphitheatre and Altar of Hieron IIThe park closes at 4:40 pm (1:40 pm on Sundays).
+
+After your visitPaolo Orsi archaeological museumClosed on Mondays; Tuesday to Saturday until 7:00 pm (ticket office 6:00 pm).
+
+ConsiglioPlan by weekday, not by the hour. On Monday the Neapolis is open but the Orsi museum is closed; on Sunday both close around 1:40-1:45 pm, so you cannot do either at ease. The easiest day in December, going by the official schedule, is Tuesday to Saturday: the park in the morning, the museum until 7:00 pm.
+
+What is the Neapolis, and why go beyond Ortigia?#
+
+The UNESCO site "Syracuse and the Rocky Necropolis of Pantalica" has two parts: the historic town of ancient Syracuse, made up of Ortigia and the Neapolis archaeological area, and the necropolis of Pantalica, about 40 km away, with more than 5,000 rock-cut tombs. UNESCO describes the Neapolis as sanctuaries and impressive complexes, a theatre, the quarries, the so-called Tomb of Archimedes and the amphitheatre. Ortigia, in the same text, is the base of every later urban development: that is the part you walk, and we cover it in one day in Ortigia. The Neapolis is the other half: outdoors, among stone, vegetation and slopes.
+
+The park's official page explains that the area covers the northern part of the Neapolis district, one of the five that made up Syracuse in Greek and Roman times. It holds the Greek theatre, which in its present form dates from the 3rd century BC but has existed since the second half of the 5th; the Roman amphitheatre, whose date is disputed (Augustus for some, Septimius Severus for others); the Altar of Hieron II, a vast altar for the city's public sacrifices; and the Via dei Sepolcri, cut deep into the rock and lined with Byzantine hypogea. Behind them rises the arc of the Paradiso and Santa Venera quarries: old stone pits with grottoes among orange trees and old trees.
+
+Opening hours: what the official page says for December#
+
+The "Orari" page of the park gives December hours for every site it manages. For the Neapolis: Monday to Saturday 8:30 am to 4:40 pm, ticket office closing at 3:30 pm; Sundays and holidays 8:30 am to 1:40 pm, ticket office closing at 12:30 pm. For the Paolo Orsi museum: closed Mondays; Tuesday to Saturday 9:00 am to 7:00 pm (ticket office 6:00 pm); Sundays and holidays 9:00 am to 1:45 pm (ticket office 1:00 pm); the Medagliere (coin cabinet) is open 9:00-11:00 am. Euryalus Castle is marked "Chiuso" in the same list.
+
+Other sources give different hours, and it helps to know why. Italia.it lists 8:30 am-3:30 pm Monday to Saturday and 8:30 am-12:30 pm on Sundays: those are the ticket-office closing times on the official page, not the park's closing times. A 2020 article on ilturista.info says the park is open every day from 8:30 am to an hour before sunset in high season, closing in early afternoon in winter, and Wikivoyage repeats that formula. A Sicilian Region press release from July 2021 gave 8:30 am-7:45 pm with the ticket office closing at 6:30 pm, a summer schedule from that year. The Ministry of Culture listing shows "closed" every day, almost certainly a display error on a page last updated in 2021. Bottom line: for December 2026 the official page rules; for any other month, reread it, because the schedule changes monthly.
+
+Tickets: what it really costs#
+
+The park's "Biglietti" page lists 14 € full price and 7 € reduced for the Neapolis. For the Paolo Orsi museum, 10 € and 5 €; for Euryalus Castle, 6 € and 3 €. The combined ticket with the Orsi museum, which in 2021 cost 18 € full and 9 € reduced, does not appear on the current page: we do not know whether it still exists.
+
+Older sources give other figures: the Ministry of Culture listing (updated on 24 March 2021) says 10 € and 5 €, with 1 € for residents of the province; the Sicilian Region release of 11 July 2021 announces 13 € and 6.50 € from 12 July; ilturista.info (2020) says 10 € and 5 €, with free entry for under-18s, over-65s and school groups; Wikivoyage says 10 € and 5 €, free on the first Sunday of the month and for EU minors. The last two are unofficial and dated. If you may qualify for a discount or free entry, we have no current source that lists the rules: ask at the ticket office, which ilturista.info places near via Augusto and the amphitheatre (Wikivoyage also mentions a second one near the Casina Cuti).
+
+How long does it take?#
+
+We did not find an official duration for a self-guided visit. The only figure we read is for guided tours, which ilturista.info puts at about an hour and a half; the same article describes a park of about 240,000 square metres with a lot of vegetation. In December the official schedule sets a limit anyway: with the ticket office closing at 3:30 pm and the park at 4:40 pm, arriving after lunch makes little sense. On Sundays the margin is even tighter.
+
+The wall of the Latomia del Paradiso with the ear-shaped opening known as the Ear of Dionysius Photo: Harvey Barrison, CC BY-SA 2.0, Wikimedia Commons
+What you will see, in order#
+
+Greek theatre. The main monument. According to the official page it has existed since the second half of the 5th century BC and has its present form from the 3rd century BC. Italia.it describes it as cut into the rock of the Temenite hill, and it is the area every source agrees you can enter. Ilturista.info adds that it closes earlier on show days and hosts cultural events mostly in summer: if you go in a season with performances, check the calendar.
+
+Latomia del Paradiso and the Ear of Dionysius. The park describes the quarries as ancient stone pits that still carry quarrying marks, with grottoes among orange trees and old trees; Italia.it says part of the quarry, with the Ear of Dionysius, can be visited. It is the stop where you see the rock up close. Here the sources are not aligned on the Cordari Cave next door: the Sicilian Region announced it reopened on 12 July 2021, and says that for about three centuries, until 1983, Syracusans made rope there with the traditional hand wheel; Wikivoyage, a draft page, says it is closed as unsafe and visible from a walkway. We do not know what the situation is today: ask at the gate.
+
+Roman amphitheatre. The official page calls its date disputed, between Augustus and Septimius Severus. Wikivoyage says you can also visit it from below and dates it to the 1st century AD, but it is a draft, unofficial page: for the date we keep the park's cautious wording.
+
+The Roman amphitheatre of the Neapolis, with its stone tiers and a vaulted passage at the edge of the arena Photo: sailko, CC BY 2.5, Wikimedia Commons
+Altar of Hieron II and Via dei Sepolcri. The park describes the altar as a vast altar for the city's public sacrifices and the Via dei Sepolcri as a Hellenistic road cut into the rock and lined with Byzantine hypogea. Wikivoyage specifies that the altar is only seen from afar and that the Via dei Sepolcri is not walked, only glimpsed: these are stops to look at, not to walk through.
+
+Tomb of Archimedes. At the east end of the park, near the Santa Venera quarry, the park describes a large chamber with a rock-cut facade, a pediment and Doric half-columns, of Roman date. For the park, "Tomb of Archimedes" is a name now part of history; ilturista.info calls it "presumed" and says the mathematician's real burial place is unknown; Wikivoyage calls it a Roman columbarium, seen mostly from the fence. The 2021 release counted it in the ticket. Again, ask what is open today.
+
+What can you really enter? The sources disagree#
+
+Italia.it says that, for safety reasons, visitors can enter only the Greek theatre and part of the Latomia del Paradiso with the Ear of Dionysius. The park's 2021 release said instead that the ticket is valid for the whole park, including the Cordari Cave and the Tomb of Archimedes, and Wikivoyage lists monuments seen only from outside. The prudent reading: the Greek theatre, the accessible part of the quarry and the amphitheatre are the places the sources treat as visitable; the rest is for looking at from a distance or for confirming on site. We promise nothing more.
+
+Getting there#
+
+The official page gives the park's headquarters as viale Teocrito 66, while Italia.it, ilturista.info and the Ministry list viale Paradiso for the Neapolis area (number 14 according to Italia.it and ilturista.info). For transport, the only detailed source we read is ilturista.info (2020): by car, free parking on via Augusto and paid parking on via Ettore Romagnoli and via Giuseppe Agnello; by bus from the terminal near the station along corso Gelone, getting off at the Ospedale Umberto I stop or the next one; an electric shuttle from Molo Sant'Antonio in Ortigia, with a 1 € ticket bought on board, which also passes by the park. These are six-year-old details: we did not read timetables, frequency or any confirmation. Before relying on them, look for current information from the City of Syracuse.
+
+The Paolo Orsi museum and the park's other sites#
+
+The park also runs the "Paolo Orsi" regional archaeological museum, with the hours we gave above: it is the natural stop if you have the afternoon and want somewhere indoors. We did not read what it contains, so we do not describe it. The same official list includes Akrai (8:30 am-4:40 pm, tickets 6 € and 3 €), Villa del Tellaro, Palazzo Cappellani in Palazzolo Acreide and Euryalus Castle (closed in December). The necropolis of Pantalica, about 40 km from Syracuse according to UNESCO, is listed as free to enter, but we did not find how to get there or its hours. It is another day, not a detour.
+
+How much to spend (indicative averages)#
+
+At current official prices: Neapolis 14 €, Orsi museum 10 €, so about 24 € per full-price adult to see both, before any discounts and before any combined ticket, which we did not find. Transport, parking, meals and guided tours were not checked. These are indicative averages: prices change and older sources do not match.
+
+Common mistakes#
+
+Reaching the Neapolis after 3:30 pm (12:30 pm on Sundays) and finding the ticket office closed.
+Planning the Orsi museum and the Neapolis on a Monday: the museum is closed.
+Trusting a price from a blog: the official page says 14 €, not 10 €.
+Counting on the Ear of Dionysius and the Cordari Cave without asking what is open.
+Using a summer schedule for a winter visit: the hours change every month.
+Taking Euryalus Castle for granted: in December it is marked closed.
+
+Plan B: rain or too much heat#
+
+The Neapolis is an open-air park: where there is no shade, there is none. In the rain the Paolo Orsi museum is the indoor choice, open until 7:00 pm Tuesday to Saturday. If the park turns out too long for your schedule, the Greek theatre and the quarry alone are the shortest visit.
+
+What to leave out#
+
+Euryalus Castle and Pantalica on the same day: the first is closed, the second is far.
+Ortigia and the Neapolis on the same morning: they are two different half days.
+Restaurants and paid guided tours: we did not check them.
+
+If you have another day#
+
+For the part of Syracuse you do on foot, read One day in Ortigia: a walking itinerary, without rushing. For another day on the ancient theme in Sicily, between a theatre and a volcano, there is Taormina and Etna in a day. To work out how to eat after a morning of stone, see What to eat in Catania and the Catania fish market. Once you have this schedule, UNNIVAI can redo the plan when hours, the day or the weather change: join the first users.
+
+Verification note. Information read on 7 December 2026 on the pages listed in the sources (the official pages of the Syracuse Archaeological Park: hours, tickets and the Neapolis page; UNESCO; the Ministry of Culture; Italia.it; the Sicilian Region; ilturista.info; Wikivoyage). Where sources disagree (ticket price, hours, the state of the Cordari Cave, accessible areas, headquarters address) we said so. We did not verify the combined ticket with the Orsi museum, the museum's contents, current transport and parking (the only details are from 2020), the Greek theatre's performance calendar, or the price of meals and guided tours. Hours are those of December 2026 and change every month: check the official page before you go. Photos from Wikimedia Commons under CC BY and CC BY-SA licences.
 
 
 # Val d'Orcia road trip: villages, stops and hours
@@ -3474,7 +3674,7 @@ Hours, prices and rules were read on the pages listed in the sources and checked
 # Taormina and Mount Etna in one day: is it doable?
 URL: https://unnivai.com/en/blog/taormina-and-etna-in-a-day
 Language: en
-Updated: 2026-11-16
+Updated: 2026-12-07
 
 If you search for "Taormina and Etna in one day", the real question is whether the two fit together. They can: the volcano sits about an hour's drive from Taormina. But you have to accept some choices, Etna in the morning and the ancient theatre in the afternoon, and in November 2026 two things that visitors normally rely on are not available. Below is what we read on official pages, where sources disagree, and what we could not verify.
 
@@ -3561,6 +3761,8 @@ When the day changes#
 If the weather, an opening time or a closure changes your plan, the route needs rewriting: same walk, different order. That is what UNNIVAI is built for, and you can join the first people in.
 
 Read next: for another on-foot itinerary of steps and opening hours to respect, how to visit the Sassi of Matera and when to go.
+
+Read next: Another day among Greek theatre and ancient ruins in Sicily, in Syracuse: Neapolis Archaeological Park, Syracuse: hours and tickets.
 
 Hours, prices and closures were read on the sources listed and checked on 9 November 2026; they change during the year: check before you go. Where sources were not official or disagreed we said so. We could not verify: the ancient theatre's winter hours, a scheduled direct service from Taormina to Rifugio Sapienza, the frequency of the cable car's replacement bus, the altitude limit currently in force on the volcano and the activity status of the summit crater. We have no photo of Isola Bella: the bay is closed and we did not find a suitable, verified photo on Wikimedia Commons.
 
@@ -5050,7 +5252,7 @@ Verification note: hours, prices and access rules were read on the official site
 # One day in Ortigia: a walking itinerary, without rushing
 URL: https://unnivai.com/en/blog/one-day-in-ortigia
 Language: en
-Updated: 2026-11-26
+Updated: 2026-12-07
 
 Ortigia is small, and that is exactly why it is easy to get wrong: you cross it in a rush trying to see everything and leave feeling you have not really looked at it. This itinerary does the opposite. Few stops, an order that makes sense and room to pause.
 
@@ -5132,6 +5334,8 @@ In the rain, the itinerary is rewritten: the Duomo and a museum take the place o
 Read next: another day in Sicily, on the Ionian coast: Taormina and Mount Etna in one day.
 
 Read next: Another day of sea and old town, this time in Calabria: Is Tropea worth visiting out of season?.
+
+Read next: The other half of Syracuse's UNESCO site, on the mainland: Neapolis Archaeological Park, Syracuse: hours and tickets.
 
 Verification note. Data read on 29 October 2026 on the pages listed in the sources (Italia.it, UNESCO Italy, Museionline, Finestre sull'Arte, Balarm, a 2020 ZTL page, two train timetable pages). Where sources disagree (Castello Maniace hours and size, the mikveh date, train times and duration) we say so. We did not verify the hours of the market, the Giudecca or Palazzo Bellomo, nor any lunch spots; the ZTL rules come from a 2020 page. Prices are indicative averages: opening hours and days change, so check the official sources before you go.
 

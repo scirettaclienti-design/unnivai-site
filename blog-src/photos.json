@@ -654,5 +654,29 @@
   "url": "https://commons.wikimedia.org/wiki/File:Fortezza_di_Radicofani,_01.jpg",
   "w": 1400,
   "h": 933
+ },
+ "siracusa-teatro-greco": {
+  "file": "File:Teatro Greco (Siracusa).jpg",
+  "artist": "Allie_Caulfield",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Teatro_Greco_(Siracusa).jpg",
+  "w": 1400,
+  "h": 932
+ },
+ "siracusa-orecchio-dionisio": {
+  "file": "File:Orecchio di Dionisio (Siracusa).jpg",
+  "artist": "Harvey Barrison",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Orecchio_di_Dionisio_(Siracusa).jpg",
+  "w": 1185,
+  "h": 793
+ },
+ "siracusa-anfiteatro-romano": {
+  "file": "File:Siracusa, neapolis, anfiteatro romano 01.JPG",
+  "artist": "sailko",
+  "license": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Siracusa,_neapolis,_anfiteatro_romano_01.JPG",
+  "w": 1400,
+  "h": 1050
  }
 }

@@ -13,7 +13,7 @@
 - [Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò](https://unnivai.com/blog/perugia-e-assisi-in-treno): Due giorni tra Perugia e Assisi senza macchina: Minimetrò, Galleria Nazionale, treno e bus per la Basilica di San Francesco, con orari verificati.
 - [Cagliari in un giorno: Castello, bastioni e anfiteatro](https://unnivai.com/blog/cagliari-in-un-giorno): Cagliari in una giornata a piedi: bastione di Saint Remy, torri, cattedrale e anfiteatro, con orari, biglietti e lo stato del mercato di San Benedetto.
 - [Roma oltre il Colosseo: 5 zone da vedere, con orari](https://unnivai.com/blog/roma-oltre-il-colosseo): Trastevere, Isola Tiberina, Testaccio, Ostiense e Aventino: cosa vedere a Roma lontano dal Colosseo, con orari letti sui siti ufficiali e cosa chiude quando.
-- [Taormina e l'Etna in un giorno: come organizzarla](https://unnivai.com/blog/taormina-e-etna-in-un-giorno): Taormina e l'Etna in un giorno: teatro antico, funivia chiusa fino all'8 dicembre, Isola Bella chiusa, tour sul vulcano e orari da verificare.
+- [Taormina e l'Etna in un giorno: come organizzarla](https://unnivai.com/blog/taormina-e-etna-in-un-giorno): Taormina e l’Etna in un giorno: riapertura di Mazzarò rinviata, lavori alla funivia dell’Etna e come adattare l’itinerario.
 - [Torino con la pioggia: musei, caffè storici e orari](https://unnivai.com/blog/torino-musei-e-caffe-storici-con-la-pioggia): Una giornata di pioggia a Torino: Museo Egizio, Musei Reali, Mole e caffè storici, con orari, giorni di chiusura e prezzi letti sui siti ufficiali.
 - [Polignano a Mare senza auto: treno, piedi e cosa vedere](https://unnivai.com/blog/polignano-a-mare-senza-auto): Come visitare Polignano a Mare senza macchina: treno da Bari, centro storico, Lama Monachile, museo Pascali e passeggiata a San Vito, con fonti ufficiali.
 - [Palermo street food: mercati, orari e cosa ordinare](https://unnivai.com/blog/palermo-street-food-mercati-orari-cosa-ordinare): Capo, Ballarò e Vucciria a Palermo: a che ora andare, cosa ordinare (panelle, arancina, sfincione, pani ca meusa) e quanto costa, con le fonti che discordano.
@@ -43,7 +43,7 @@
 - [Perugia and Assisi by train: 2 days without a car](https://unnivai.com/en/blog/perugia-and-assisi-by-train): See Perugia and Assisi in two days without a car: Minimetrò, the National Gallery of Umbria, then train and bus to St Francis Basilica, with checked hours.
 - [One day in Cagliari: what to see on foot, and what is closed](https://unnivai.com/en/blog/one-day-in-cagliari): One day in Cagliari on foot: Saint Remy bastion, towers, cathedral and Roman amphitheatre, with hours, tickets and the San Benedetto market closure.
 - [What to see in Rome besides the Colosseum: 5 areas](https://unnivai.com/en/blog/rome-beyond-the-colosseum): Trastevere, Tiber Island, Testaccio, Ostiense and the Aventine: what to see in Rome away from the Colosseum, with hours from official sites and closures.
-- [Taormina and Mount Etna in one day: is it doable?](https://unnivai.com/en/blog/taormina-and-etna-in-a-day): Taormina and Etna in one day: ancient theatre, cable car closed until 8 December, Isola Bella closed, the volcano tour and hours to check.
+- [Taormina and Mount Etna in one day: is it doable?](https://unnivai.com/en/blog/taormina-and-etna-in-a-day): Taormina and Mount Etna in one day: Mazzarò reopening postponed, Etna cable car maintenance and how to adapt your itinerary.
 - [What to do in Turin when it rains: museums and cafés](https://unnivai.com/en/blog/turin-on-a-rainy-day): A rainy day in Turin: Egyptian Museum, Royal Museums, the Mole and historic cafés, with opening hours, closing days and prices from official sites.
 - [Polignano a Mare without a car: train, on foot, what to see](https://unnivai.com/en/blog/polignano-a-mare-without-a-car): How to visit Polignano a Mare without a car: train from Bari, old town, Lama Monachile, the Pascali museum and the coastal walk to San Vito, with sources.
 - [What to eat in Naples, in the order of the day](https://unnivai.com/en/blog/what-to-eat-in-naples): Sfogliatella, fried pizza, pizza a portafoglio, cuoppo, babà and STG pizza: what to eat in Naples and when, with indicative prices and where sources disagree.
@@ -988,17 +988,15 @@ Orari, prezzi e regole sono letti sulle pagine indicate in fonti e verificati il
 # Taormina e l'Etna in un giorno: come organizzarla
 URL: https://unnivai.com/blog/taormina-e-etna-in-un-giorno
 Language: it
-Updated: 2026-12-07
+Updated: 2026-12-08
 
-Taormina e l'Etna stanno a un'ora d'auto l'una dall'altro, e la tentazione è metterli nella stessa giornata. Si può fare, a patto di accettare alcune scelte: l'Etna va fatto al mattino, il teatro antico nel pomeriggio, e a novembre 2026 due cose che di solito si danno per scontate non ci sono. Questa guida mette in fila cosa abbiamo letto sulle pagine ufficiali, dove le fonti non coincidono e cosa non siamo riusciti a verificare.
+Taormina e l’Etna si possono abbinare in una giornata, ma solo se l’escursione sul vulcano è confermata e ti lascia tempo per il teatro. Le due funivie hanno chiusure distinte: una collega Taormina al mare, l’altra sale da Rifugio Sapienza.
 
-In breve. Si può vedere Taormina e salire sull'Etna in una giornata, ma è tirata: Etna al mattino da Rifugio Sapienza (il Tour 3000 dura circa 2,5 ore e costa 82 €), teatro antico nel pomeriggio (14 € intero). Attenzione a novembre 2026: la funivia Taormina-Mazzarò è chiusa dal 9 novembre all'8 dicembre e Isola Bella è chiusa fino al 15 dicembre. L'orario invernale del teatro non è chiaro sulle pagine ufficiali: controllalo prima.
+In breve. La funivia Taormina–Mazzarò non riapre l’8 dicembre: ASM ha rinviato senza fissare una nuova data. Sull’Etna, il catalogo dell’operatore indica manutenzione della funivia fino al 10 dicembre: verifica disponibilità, orari e prezzo dell’eventuale 4×4 sostitutivo. Se l’escursione non è confermata, dedica la giornata a Taormina.
 
 Quanto tempo serve davvero?#
 
-Il conto va fatto all'indietro. Il Tour 3000 della Funivia dell'Etna, secondo il sito dell'operatore, dura circa 2,5 ore e il servizio è attivo tutti i giorni dalle 8:30 alle 15:15, con l'ultima discesa in funivia alle 17:15, compatibilmente con meteo ed esigenze tecniche. Si parte da Piazzale Rifugio Sapienza, a Nicolosi. Una società di guide scrive che da Taormina in auto servono circa 1 ora e 15 minuti.
-
-Mettendo insieme questi numeri, la stima nostra (non una fonte) è questa: partire da Taormina intorno alle 7:15, essere al Rifugio verso le 8:30, finire il tour a metà mattina o poco dopo e rientrare a Taormina nel primo pomeriggio. Resta poco tempo per il teatro, ed è per questo che il controllo degli orari è la parte più importante della giornata.
+Il Tour 3000 ordinario da Piazzale Rifugio Sapienza dura circa 2,5 ore. Non usare questa durata per pianificare il servizio sostitutivo: chiedi all’operatore quando parte e quando rientra l’escursione effettivamente disponibile. Per la tratta da Taormina al Rifugio una società di guide indica circa 1 ora e 15 minuti in auto. Se il rientro resta incerto, non incastrare il teatro nello stesso pomeriggio.
 
 Come si arriva sull'Etna da Taormina?#
 
@@ -1009,7 +1007,7 @@ Senza auto, quindi, le strade sono due: una combinazione con Catania (secondo Wi
 Il Rifugio Sapienza, a circa 1.900 metri sul versante sud dell'Etna, punto di partenza delle escursioni Foto: Richard Allaway, CC BY 2.0, Wikimedia Commons
 Salire sull'Etna: funivia, 4x4 e guida#
 
-Il sito della Funivia dell'Etna descrive così il Tour 3000: la telecabina porta dalla stazione di partenza (circa 1.920-1.923 metri; le pagine dell'operatore riportano due cifre molto vicine) fino a 2.500 metri, poi si prosegue con bus 4x4 o, in inverno, con gatti delle nevi fino alla quota massima consentita dalle autorità. Da lì si cammina con le guide alpine e vulcanologiche tra crateri e colate recenti. Il biglietto è 82 € a persona e comprende andata e ritorno in telecabina con Fast Track, andata e ritorno in 4x4 o gatto delle nevi, la guida e un biglietto open valido tutto il giorno. Sono prezzi dell'operatore: considerali medie indicative.
+Il catalogo dell’operatore indica manutenzione della funivia dal 16 novembre al 10 dicembre. Durante i lavori, verifica direttamente la disponibilità del 4×4 sostitutivo: non abbiamo confermato partenze, prezzo, durata o quota raggiunta. Il Tour 3000 ordinario combina telecabina, mezzo in quota e guida; non dare per scontato che l’alternativa segua lo stesso percorso.
 
 Una cosa che l'operatore dice con chiarezza: la quota massima è decisa dalle autorità, non dal biglietto. Non sappiamo quindi se il giorno in cui vai arriverai davvero vicino ai 3.000 metri. Il sito indica anche che l'esperienza è sconsigliata a chi ha patologie cardiache o respiratorie, a chi ha la pressione alta e alle donne in gravidanza, che non si possono portare droni né grandi bagagli e che alla stazione a 2.500 metri si può noleggiare giacca a vento e scarpe.
 
@@ -1021,7 +1019,7 @@ L'UNESCO descrive il sito come 19.237 ettari disabitati sulla parte più alta de
 
 E se a Taormina non c'è la funivia?#
 
-È la notizia pratica di novembre. ASM Taormina scrive che la funivia Taormina-Mazzarò è chiusa dal 9 novembre 2026 per la manutenzione ordinaria e straordinaria dell'impianto, in particolare la sostituzione della fune portante-traente. La riapertura è prevista martedì 8 dicembre 2026, con orario invernale dalle 8:00 alle 20:00 e corse ogni 15 minuti. Durante la chiusura c'è un bus sostitutivo con partenze da Taormina (piazza San Pancrazio e via Pirandello, davanti alla stazione a monte) e da Mazzarò (piazzale della funivia). Non abbiamo letto la frequenza di questo bus nella pagina di novembre.
+Nell’avviso del 7 dicembre, ASM Taormina ha rinviato la riapertura prevista per l’8 dicembre, senza comunicare un’altra data. Per il periodo di chiusura ASM aveva annunciato un bus tra Taormina (piazza San Pancrazio e via Pirandello) e Mazzarò (piazzale della funivia). Controlla col gestore le corse del giorno prima di scendere al mare.
 
 Sul prezzo, quando la funivia funziona, le fonti non coincidono: ASM Taormina indica 8 € solo andata e 15 € andata e ritorno, mentre la pagina del Comune di Taormina riporta 6 € e 10 €, e per l'orario scrive fino all'1:30 (quello estivo, secondo ASM). Non scegliamo un valore: la pagina del gestore è quella aggiornata al 9 novembre, ma conviene confermare sul posto.
 
@@ -1042,21 +1040,17 @@ Il centro è piccolo e si gira a piedi. Wikipedia colloca Taormina su una collin
 
 Se sei qui a metà novembre, il Comune segnala nella sua pagina il Taormina Food Expo dal 12 al 15 novembre e la cerimonia di accensione delle luminarie il 14 novembre alle 18:30: sono eventi letti sul sito del Comune, senza altri dettagli.
 
-7:15Partenza da TaorminaPer essere a Rifugio Sapienza verso le 8:30 (circa 1 ora e 15 in auto secondo una guida privata).
+MattinaRifugio Sapienza, solo con escursione confermataFissa la partenza da Taormina dopo avere verificato orario, disponibilità e rientro con l’operatore.
 
-8:30Funivia dell'Etna, Tour 3000Dura circa 2,5 ore, 82 € a persona; la quota finale decide l'autorità.
+PomeriggioTaormina, centro e teatro anticoTieni il teatro solo se compatibile con il rientro e gli orari invernali.
 
-12:30Rientro a TaorminaStima nostra, non un orario ufficiale: dipende da file e meteo.
+AlternativaGiornata intera a TaorminaSe l’Etna non è confermato, resta in centro: Corso Umberto, Piazza Duomo e teatro se aperto.
 
-14:00Piazza Duomo e centroA piedi, senza tappe fisse.
-
-15:00Teatro anticoEntra presto: l'orario invernale non è chiaro sulle fonti.
-
-ConsiglioTelefona o scrivi al Parco prima di fissare tutto: a novembre il teatro, Isola Bella e la funivia di Taormina hanno orari o chiusure diversi dal solito, e le pagine ufficiali non sempre sono allineate tra loro.
+ConsiglioControlla con l’operatore dell’Etna l’escursione effettiva e l’orario di rientro. Con ASM verifica il bus per Mazzarò; per il teatro e Isola Bella consulta gli avvisi del Parco.
 
 Errori comuni#
 
-Contare sulla funivia di Taormina a novembre 2026: è chiusa fino all'8 dicembre.
+Scendere a Mazzarò contando sulla riapertura dell’8 dicembre: ASM l’ha rinviata. Controlla il bus con il gestore.
 Dare per scontato l'orario estivo del teatro (fino alle 19:45): la pagina degli orari mostra fasce d'autunno più corte.
 Presentarsi all'Etna senza abiti a strati: alla stazione a 2.500 metri si noleggiano giacca e scarpe, ma il tempo cambia in fretta.
 Fidarsi di una quota fissa: la quota massima del tour è decisa dalle autorità.
@@ -1064,7 +1058,7 @@ Voler vedere Isola Bella: chiusa fino al 15 dicembre.
 
 Quanto spendere (medie indicative)#
 
-Per una persona adulta, ingressi e tour fanno circa 96 €: 82 € per il Tour 3000 e 14 € per il teatro. Non abbiamo letto prezzi ufficiali per il transfer o per il bus Catania-Rifugio oltre a quanto riportato da una società di guide (circa 6 € a tratta), quindi non sommiamo il trasporto.
+Come riferimento per i servizi ordinari, il teatro antico indica 14 € intero e il Tour 3000 circa 82 € a persona. Questi 82 € non sono una tariffa del 4×4 sostitutivo: chiedi all’operatore il prezzo dell’escursione disponibile. Il trasporto è a parte.
 
 Se hai più giorni#
 
@@ -1078,7 +1072,7 @@ Leggi anche: per un altro itinerario a piedi tra scale e orari da rispettare, Ma
 
 Leggi anche: Un'altra giornata tra teatro greco e rovine antiche in Sicilia, a Siracusa: Siracusa oltre Ortigia: Neapolis, orari e biglietti.
 
-Orari, prezzi e chiusure sono letti sulle fonti indicate e verificati il 9 novembre 2026; cambiano durante l'anno: controlla prima di partire. Dove le fonti non erano ufficiali o discordavano lo abbiamo scritto. Non siamo riusciti a verificare: l'orario invernale del teatro antico, un collegamento di linea diretto da Taormina al Rifugio Sapienza, la frequenza del bus sostitutivo della funivia, il limite di quota in vigore sul vulcano e lo stato di attività del cratere sommitale. Non abbiamo una foto di Isola Bella: la baia è chiusa e non abbiamo trovato su Wikimedia Commons una foto adatta e verificata.
+Aggiornamento dell’8 dicembre 2026: ricontrollati gli avvisi per le due funivie. Non abbiamo confermato le corse del bus di Taormina né partenze, percorso o tariffe del 4×4 sull’Etna. Restano da verificare l’orario invernale del teatro, il collegamento diretto Taormina–Rifugio Sapienza e le condizioni d’accesso in quota. Per Isola Bella vale l’avviso di chiusura separato del Parco.
 
 
 # Torino con la pioggia: musei, caffè storici e orari
@@ -3674,17 +3668,15 @@ Hours, prices and rules were read on the pages listed in the sources and checked
 # Taormina and Mount Etna in one day: is it doable?
 URL: https://unnivai.com/en/blog/taormina-and-etna-in-a-day
 Language: en
-Updated: 2026-12-07
+Updated: 2026-12-08
 
-If you search for "Taormina and Etna in one day", the real question is whether the two fit together. They can: the volcano sits about an hour's drive from Taormina. But you have to accept some choices, Etna in the morning and the ancient theatre in the afternoon, and in November 2026 two things that visitors normally rely on are not available. Below is what we read on official pages, where sources disagree, and what we could not verify.
+You can combine Taormina and Mount Etna in one day if your trip up the volcano is confirmed and you have time to get back for the theatre. The two cable cars have separate closures: one connects Taormina to the coast, the other climbs from Rifugio Sapienza.
 
-In short. Can you see Taormina and go up Mount Etna in one day? Yes, but it is a tight one: Etna in the morning from Rifugio Sapienza (the Tour 3000 takes about 2.5 hours and costs 82 €), the ancient theatre in the afternoon (14 € full ticket). Watch out in November 2026: the Taormina-Mazzarò cable car is closed from 9 November to 8 December and Isola Bella is closed until 15 December. The theatre's winter hours are unclear on the official pages: check them first.
+In short. The Taormina–Mazzarò cable car will not reopen on 8 December as planned; ASM has not announced a new date. On Mount Etna, the operator’s catalogue lists cable car maintenance through 10 December. Confirm availability, times and price for any replacement 4×4. If the trip is not confirmed, spend the day in Taormina.
 
 How long does it really take?#
 
-Do the sum backwards. According to the operator's site, the Etna cable car's Tour 3000 takes about 2.5 hours, and the service runs every day from 8:30 to 15:15, with the last cable-car descent at 17:15, weather and technical needs permitting. It starts from Piazzale Rifugio Sapienza, in Nicolosi. A guide company writes that the drive from Taormina is about 1 hour 15 minutes.
-
-Putting these numbers together, our own estimate (not a source) is: leave Taormina around 7:15, be at the Rifugio around 8:30, finish the tour mid-morning or a little later and be back in Taormina in the early afternoon. That leaves little time for the theatre, which is why checking its hours is the most important part of the day.
+The regular Tour 3000 from Piazzale Rifugio Sapienza takes about 2.5 hours. Do not use that duration for a replacement trip: ask the operator for the actual departure and return times. A guide company puts the drive from Taormina at around 1 hour and 15 minutes. If you cannot confirm the return time, leave the theatre for another day.
 
 How do you get to Etna from Taormina?#
 
@@ -3695,7 +3687,7 @@ Without a car, that leaves two routes: a combination via Catania (according to W
 Rifugio Sapienza, at about 1,900 metres on Etna's south side, the starting point of the excursions Photo: Richard Allaway, CC BY 2.0, Wikimedia Commons
 Going up Etna: cable car, 4x4 and a guide#
 
-The Etna cable car's site describes the Tour 3000 like this: the cabin takes you from the base station (about 1,920-1,923 metres; the operator's pages give two very close figures) to 2,500 metres, then you continue by 4x4 bus or, in winter, by snow cat, up to the highest altitude the authorities allow. From there you walk with alpine and volcanological guides among craters and recent lava flows. The ticket is 82 € per person and includes the return cable car with Fast Track, the return 4x4 or snow cat, the guide and an open ticket valid all day. These are the operator's prices: treat them as indicative averages.
+The operator’s catalogue lists cable car maintenance from 16 November through 10 December. Check directly whether a replacement 4×4 is running: we have not confirmed departure times, fares, duration or altitude. The regular Tour 3000 combines the cable car, a vehicle higher up and a guide; do not assume the replacement follows the same route.
 
 One thing the operator states plainly: the top altitude is set by the authorities, not by the ticket. So we cannot know whether on your day you will really get close to 3,000 metres. The site also says the experience is not recommended for people with heart or respiratory conditions, high blood pressure or pregnant women, that drones and large luggage are not allowed, and that at the 2,500-metre station you can rent a windbreaker and boots.
 
@@ -3707,7 +3699,7 @@ UNESCO describes the site as 19,237 uninhabited hectares on the highest part of 
 
 What if Taormina's cable car is not running?#
 
-This is November's practical news. ASM Taormina writes that the Taormina-Mazzarò cable car is closed from 9 November 2026 for ordinary and extraordinary maintenance, in particular replacing the carrying-hauling rope. Reopening is planned for Tuesday 8 December 2026, with winter hours from 8:00 to 20:00 and departures every 15 minutes. During the closure a replacement bus runs from Taormina (piazza San Pancrazio and via Pirandello, opposite the upper station) and from Mazzarò (the cable car square). We did not read the frequency of this bus on the November page.
+In its 7 December notice, ASM Taormina postponed the reopening planned for 8 December and did not give a new date. ASM had announced a replacement bus during the closure, between Taormina (Piazza San Pancrazio and Via Pirandello) and Mazzarò (the cable car square). Check the day’s departures with the operator before heading down to the coast.
 
 On the fare, when the cable car runs, sources disagree: ASM Taormina lists 8 € one way and 15 € return, while the Municipality of Taormina's page gives 6 € and 10 €, and for hours it says up to 1:30 (the summer timetable, according to ASM). We do not pick a value: the operator's page is the one updated on 9 November, but confirm on the spot.
 
@@ -3728,21 +3720,17 @@ The centre is small and walkable. Wikipedia places Taormina on a hill at 206 met
 
 If you are here in mid-November, the Municipality's page lists the Taormina Food Expo from 12 to 15 November and the Christmas-lights switch-on ceremony on 14 November at 18:30: events read on the Municipality's site, with no further details.
 
-7:15Leave TaorminaTo be at Rifugio Sapienza around 8:30 (about 1 hour 15 by car according to a private guide).
+MorningRifugio Sapienza, only with a confirmed tripPlan your departure from Taormina after checking availability and the outbound and return times.
 
-8:30Etna cable car, Tour 3000About 2.5 hours, 82 € per person; the final altitude is set by the authorities.
+AfternoonTaormina town centre and ancient theatreKeep the theatre only if the return trip and the theatre’s hours allow it.
 
-12:30Back in TaorminaOur estimate, not an official time: it depends on queues and weather.
+AlternativeA full day in TaorminaIf Etna is not confirmed, spend the day around Corso Umberto, Piazza Duomo and the theatre if open.
 
-14:00Piazza Duomo and the centreOn foot, no fixed stops.
-
-15:00Ancient theatreGo early: the winter hours are unclear on the sources.
-
-ConsiglioPhone or write to the Park before fixing everything: in November the theatre, Isola Bella and Taormina's cable car have hours or closures that differ from the usual, and the official pages are not always aligned with each other.
+ConsiglioConfirm the trip and return time with the Etna operator. Check the replacement bus with ASM, and consult the archaeological park’s notices for the theatre and Isola Bella.
 
 Common mistakes#
 
-Counting on Taormina's cable car in November 2026: it is closed until 8 December.
+Relying on Taormina’s cable car reopening on 8 December: ASM postponed it. Check the replacement bus with the operator.
 Assuming the summer theatre hours (until 19:45): the hours page shows shorter autumn slots.
 Turning up on Etna without layers: you can rent a windbreaker and boots at the 2,500-metre station, but the weather changes fast.
 Trusting a fixed altitude: the tour's top altitude is set by the authorities.
@@ -3750,7 +3738,7 @@ Planning on Isola Bella: closed until 15 December.
 
 How much to spend (indicative averages)#
 
-For one adult, entries and the tour come to about 96 €: 82 € for the Tour 3000 and 14 € for the theatre. We did not read official prices for the transfer or the Catania-Rifugio bus beyond what a guide company reports (about 6 € each way), so we do not add transport.
+For the regular services, the ancient theatre lists a €14 full ticket and the standard Tour 3000 is about €82 per person. The €82 does not apply to a replacement 4×4: ask the operator for the fare for the trip that is running. Transport is separate.
 
 If you have more days#
 
@@ -3764,7 +3752,7 @@ Read next: for another on-foot itinerary of steps and opening hours to respect, 
 
 Read next: Another day among Greek theatre and ancient ruins in Sicily, in Syracuse: Neapolis Archaeological Park, Syracuse: hours and tickets.
 
-Hours, prices and closures were read on the sources listed and checked on 9 November 2026; they change during the year: check before you go. Where sources were not official or disagreed we said so. We could not verify: the ancient theatre's winter hours, a scheduled direct service from Taormina to Rifugio Sapienza, the frequency of the cable car's replacement bus, the altitude limit currently in force on the volcano and the activity status of the summit crater. We have no photo of Isola Bella: the bay is closed and we did not find a suitable, verified photo on Wikimedia Commons.
+Updated 8 December 2026: we rechecked the notices for both cable cars. We did not confirm the Taormina replacement bus departures or the Etna 4×4 schedule, route or fare. Also check the theatre’s winter hours, the transport to Rifugio Sapienza and current access conditions on Etna. Isola Bella has a separate closure notice from the archaeological park.
 
 
 # What to do in Turin when it rains: museums and cafés

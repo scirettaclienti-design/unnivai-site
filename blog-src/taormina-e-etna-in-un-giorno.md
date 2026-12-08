@@ -1,47 +1,47 @@
 ---
 title: Taormina e l'Etna in un giorno: come organizzarla
-description: Taormina e l'Etna in un giorno: teatro antico, funivia chiusa fino all'8 dicembre, Isola Bella chiusa, tour sul vulcano e orari da verificare.
+description: Taormina e l’Etna in un giorno: riapertura di Mazzarò rinviata, lavori alla funivia dell’Etna e come adattare l’itinerario.
 date: 2026-11-09
-updated: 2026-12-07
+updated: 2026-12-08
 category: Taormina
 cover: Taormina
 tags: Itinerario, Etna, Una giornata
 read: 10
 scheda:
 - Zona::Taormina (circa 206 m sul mare, costa ionica) e versante sud dell'Etna, partenza da Rifugio Sapienza (Nicolosi)
-- Durata::Una giornata piena e serrata: il tour dell'Etna da solo dura circa 2,5 ore, più il viaggio
-- Budget indicativo::Teatro antico 14 € intero; Tour 3000 dell'Etna 82 € a persona (prezzi dei siti ufficiali, medie indicative)
+- Durata::Una giornata piena. Verifica prima durata e orari dell’escursione disponibile sull’Etna.
+- Budget indicativo::Teatro antico 14 € intero. Gli 82 € indicativi si riferiscono al Tour 3000 ordinario, non al 4×4 sostitutivo.
 - Come si gira::Auto o transfer organizzato per l'Etna; a Taormina tutto a piedi nel centro
-- Da controllare::Funivia Taormina-Mazzarò chiusa dal 9 novembre all'8 dicembre 2026; Isola Bella chiusa fino al 15 dicembre; orario invernale del teatro
+- Da controllare::Taormina–Mazzarò: riapertura rinviata, verifica il bus con ASM. Etna: verifica l’escursione disponibile. Isola Bella: avviso separato di chiusura fino al 15 dicembre.
 faq:
-- Si può fare Taormina e l'Etna in un solo giorno?::Sì, ma è una giornata serrata. Il Tour 3000 della Funivia dell'Etna dura circa 2,5 ore e parte da Rifugio Sapienza; secondo una guida privata da Taormina in auto servono circa 1 ora e 15 minuti. Il teatro antico va tenuto per il pomeriggio, controllando prima l'orario invernale.
+- Si può fare Taormina e l'Etna in un solo giorno?::Sì, se l’operatore conferma un’escursione da Rifugio Sapienza compatibile con il rientro. Il catalogo dell’Etna indica manutenzione della funivia fino al 10 dicembre. Verifica orari e prezzi dell’eventuale 4×4 sostitutivo; altrimenti dedica la giornata a Taormina.
 - Quanto costa il teatro antico di Taormina?::Il sito del Parco archeologico di Naxos e Taormina indica 14 € intero e 7 € ridotto, con indirizzo in Via del Teatro Greco 40. Il biglietto viene gratuito la prima domenica del mese, con emissione solo in biglietteria, secondo l'avviso della biglietteria ufficiale.
-- La funivia di Taormina è aperta a novembre?::No, nel 2026 no. ASM Taormina comunica la chiusura dal 9 novembre per la sostituzione della fune, con riapertura prevista martedì 8 dicembre 2026 e un bus sostitutivo tra il centro e Mazzarò.
+- La funivia Taormina–Mazzarò è aperta?::ASM ha rinviato la riapertura dell’8 dicembre 2026 senza indicare una nuova data. Per scendere a Mazzarò controlla con ASM le corse del bus sostitutivo annunciato per la chiusura.
 - Serve una guida per salire sull'Etna?::Oltre i 2.900 metri sì, la guida alpina o vulcanologica è obbligatoria secondo una società di guide; la stessa fonte dice che si può salire senza guida fino a circa 2.750 metri. Il Tour 3000 della Funivia dell'Etna include la guida.
 - Quando è meglio salire sull'Etna?::Una società di guide indica maggio-ottobre come periodo più stabile, aggiungendo che l'Etna è visitabile tutto l'anno con attrezzatura adeguata. A novembre servono strati caldi e la disponibilità dell'impianto dipende dal meteo.
 sources:
 - Parco archeologico di Naxos e Taormina, Teatro antico (prezzi e orari)::https://parchiarcheologici.regione.sicilia.it/naxos-taormina/biglietti/teatro-antico-di-taormina-2/
 - Parco archeologico di Naxos e Taormina, orari dei siti::https://parchiarcheologici.regione.sicilia.it/naxos-taormina/orari/
-- ASM Taormina, funivia Mazzarò-Taormina (chiusura, orari, tariffe)::https://www.asmtaormina.com/funivia-mazzaro-taormina/
+- ASM Taormina, rinvio della riapertura (7 dicembre 2026)::https://www.asmtaormina.com/news/funivia-taormina-mazzaro-isola-bella-slitta-la-riapertura-al-pubblico-prevista-per-martedi-8-dicembre-2026/
+- ASM Taormina, bus sostitutivo e pagina della funivia::https://www.asmtaormina.com/funivia-mazzaro-taormina/
 - Comune di Taormina, pagina della funivia::https://taormina.comune.digital/trasporti/i/11289267/funivia
 - Aditus Culture, biglietteria ufficiale Isolabella (avvisi di chiusura)::https://aditusculture.com/esperienze/taormina/musei-parchi-archeologici/museo-naturalistico-regionale-di-isolabella
-- Funivia dell'Etna, Tour 3000::https://www.funiviaetna.com/it/3000m/
+- Funivia dell'Etna, Tour 3000 ordinario::https://www.funiviaetna.com/it/3000m/
+- Funivia dell'Etna, avviso di manutenzione e disponibilità::https://ticketonline.funiviaetna.com/prodlist?advcode=ea2dfaae5a71a7fa5dd83d28fff06839f1b6a9e7&lang=IT
 - UNESCO, Mount Etna::https://whc.unesco.org/en/list/1427/
 - Ente Parco dell'Etna::https://parcoetna.it/
 - Guide Etna, domande frequenti (società di guide)::https://www.guidetna.it/domande-frequenti.html
 - Wikipedia, Taormina::https://it.wikipedia.org/wiki/Taormina
 ---
-Taormina e l'Etna stanno a un'ora d'auto l'una dall'altro, e la tentazione è metterli nella stessa giornata. Si può fare, a patto di accettare alcune scelte: l'Etna va fatto al mattino, il teatro antico nel pomeriggio, e a novembre 2026 due cose che di solito si danno per scontate non ci sono. Questa guida mette in fila cosa abbiamo letto sulle pagine ufficiali, dove le fonti non coincidono e cosa non siamo riusciti a verificare.
+Taormina e l’Etna si possono abbinare in una giornata, ma solo se l’escursione sul vulcano è confermata e ti lascia tempo per il teatro. Le due funivie hanno chiusure distinte: una collega Taormina al mare, l’altra sale da Rifugio Sapienza.
 
-> **In breve.** Si può vedere Taormina e salire sull'Etna in una giornata, ma è tirata: Etna al mattino da Rifugio Sapienza (il Tour 3000 dura circa 2,5 ore e costa 82 €), teatro antico nel pomeriggio (14 € intero). Attenzione a novembre 2026: la funivia Taormina-Mazzarò è chiusa dal 9 novembre all'8 dicembre e Isola Bella è chiusa fino al 15 dicembre. L'orario invernale del teatro non è chiaro sulle pagine ufficiali: controllalo prima.
+> **In breve.** La funivia Taormina–Mazzarò non riapre l’8 dicembre: ASM ha rinviato senza fissare una nuova data. Sull’Etna, il catalogo dell’operatore indica manutenzione della funivia fino al 10 dicembre: verifica disponibilità, orari e prezzo dell’eventuale 4×4 sostitutivo. Se l’escursione non è confermata, dedica la giornata a Taormina.
 
 :::foto teatro-taormina | Il teatro antico di Taormina con il centro storico e l'Etna innevata sullo sfondo (la foto ha un filtro seppia)
 
 ## Quanto tempo serve davvero?
 
-Il conto va fatto all'indietro. Il Tour 3000 della Funivia dell'Etna, secondo il sito dell'operatore, dura circa 2,5 ore e il servizio è attivo tutti i giorni dalle 8:30 alle 15:15, con l'ultima discesa in funivia alle 17:15, compatibilmente con meteo ed esigenze tecniche. Si parte da Piazzale Rifugio Sapienza, a Nicolosi. Una società di guide scrive che da Taormina in auto servono circa 1 ora e 15 minuti.
-
-Mettendo insieme questi numeri, la stima nostra (non una fonte) è questa: partire da Taormina intorno alle 7:15, essere al Rifugio verso le 8:30, finire il tour a metà mattina o poco dopo e rientrare a Taormina nel primo pomeriggio. Resta poco tempo per il teatro, ed è per questo che il controllo degli orari è la parte più importante della giornata.
+Il Tour 3000 ordinario da Piazzale Rifugio Sapienza dura circa 2,5 ore. Non usare questa durata per pianificare il servizio sostitutivo: chiedi all’operatore quando parte e quando rientra l’escursione effettivamente disponibile. Per la tratta da Taormina al Rifugio una società di guide indica circa 1 ora e 15 minuti in auto. Se il rientro resta incerto, non incastrare il teatro nello stesso pomeriggio.
 
 ## Come si arriva sull'Etna da Taormina?
 
@@ -53,7 +53,7 @@ Senza auto, quindi, le strade sono due: una combinazione con Catania (secondo Wi
 
 ## Salire sull'Etna: funivia, 4x4 e guida
 
-Il sito della Funivia dell'Etna descrive così il Tour 3000: la telecabina porta dalla stazione di partenza (circa 1.920-1.923 metri; le pagine dell'operatore riportano due cifre molto vicine) fino a 2.500 metri, poi si prosegue con bus 4x4 o, in inverno, con gatti delle nevi fino alla quota massima consentita dalle autorità. Da lì si cammina con le guide alpine e vulcanologiche tra crateri e colate recenti. Il biglietto è 82 € a persona e comprende andata e ritorno in telecabina con Fast Track, andata e ritorno in 4x4 o gatto delle nevi, la guida e un biglietto open valido tutto il giorno. Sono prezzi dell'operatore: considerali medie indicative.
+Il [catalogo dell’operatore](https://ticketonline.funiviaetna.com/prodlist?advcode=ea2dfaae5a71a7fa5dd83d28fff06839f1b6a9e7&lang=IT) indica manutenzione della funivia dal 16 novembre al 10 dicembre. Durante i lavori, verifica direttamente la disponibilità del 4×4 sostitutivo: non abbiamo confermato partenze, prezzo, durata o quota raggiunta. Il Tour 3000 ordinario combina telecabina, mezzo in quota e guida; non dare per scontato che l’alternativa segua lo stesso percorso.
 
 Una cosa che l'operatore dice con chiarezza: la quota massima è decisa dalle autorità, non dal biglietto. Non sappiamo quindi se il giorno in cui vai arriverai davvero vicino ai 3.000 metri. Il sito indica anche che l'esperienza è sconsigliata a chi ha patologie cardiache o respiratorie, a chi ha la pressione alta e alle donne in gravidanza, che non si possono portare droni né grandi bagagli e che alla stazione a 2.500 metri si può noleggiare giacca a vento e scarpe.
 
@@ -65,7 +65,7 @@ L'UNESCO descrive il sito come 19.237 ettari disabitati sulla parte più alta de
 
 ## E se a Taormina non c'è la funivia?
 
-È la notizia pratica di novembre. ASM Taormina scrive che la funivia Taormina-Mazzarò è chiusa dal 9 novembre 2026 per la manutenzione ordinaria e straordinaria dell'impianto, in particolare la sostituzione della fune portante-traente. La riapertura è prevista martedì 8 dicembre 2026, con orario invernale dalle 8:00 alle 20:00 e corse ogni 15 minuti. Durante la chiusura c'è un bus sostitutivo con partenze da Taormina (piazza San Pancrazio e via Pirandello, davanti alla stazione a monte) e da Mazzarò (piazzale della funivia). Non abbiamo letto la frequenza di questo bus nella pagina di novembre.
+Nell’[avviso del 7 dicembre](https://www.asmtaormina.com/news/funivia-taormina-mazzaro-isola-bella-slitta-la-riapertura-al-pubblico-prevista-per-martedi-8-dicembre-2026/), ASM Taormina ha rinviato la riapertura prevista per l’8 dicembre, senza comunicare un’altra data. Per il periodo di chiusura ASM aveva annunciato un bus tra Taormina (piazza San Pancrazio e via Pirandello) e Mazzarò (piazzale della funivia). Controlla col gestore le corse del giorno prima di scendere al mare.
 
 Sul prezzo, quando la funivia funziona, le fonti non coincidono: ASM Taormina indica 8 € solo andata e 15 € andata e ritorno, mentre la pagina del Comune di Taormina riporta 6 € e 10 €, e per l'orario scrive fino all'1:30 (quello estivo, secondo ASM). Non scegliamo un valore: la pagina del gestore è quella aggiornata al 9 novembre, ma conviene confermare sul posto.
 
@@ -88,18 +88,17 @@ Il centro è piccolo e si gira a piedi. Wikipedia colloca Taormina su una collin
 Se sei qui a metà novembre, il Comune segnala nella sua pagina il Taormina Food Expo dal 12 al 15 novembre e la cerimonia di accensione delle luminarie il 14 novembre alle 18:30: sono eventi letti sul sito del Comune, senza altri dettagli.
 
 :::tappe
-- 7:15 | Partenza da Taormina | Per essere a Rifugio Sapienza verso le 8:30 (circa 1 ora e 15 in auto secondo una guida privata).
-- 8:30 | Funivia dell'Etna, Tour 3000 | Dura circa 2,5 ore, 82 € a persona; la quota finale decide l'autorità.
-- 12:30 | Rientro a Taormina | Stima nostra, non un orario ufficiale: dipende da file e meteo.
-- 14:00 | Piazza Duomo e centro | A piedi, senza tappe fisse.
-- 15:00 | Teatro antico | Entra presto: l'orario invernale non è chiaro sulle fonti.
+
+- Mattina | Rifugio Sapienza, solo con escursione confermata | Fissa la partenza da Taormina dopo avere verificato orario, disponibilità e rientro con l’operatore.
+- Pomeriggio | Taormina, centro e teatro antico | Tieni il teatro solo se compatibile con il rientro e gli orari invernali.
+- Alternativa | Giornata intera a Taormina | Se l’Etna non è confermato, resta in centro: Corso Umberto, Piazza Duomo e teatro se aperto.
 :::
 
-:::consiglio Telefona o scrivi al Parco prima di fissare tutto: a novembre il teatro, Isola Bella e la funivia di Taormina hanno orari o chiusure diversi dal solito, e le pagine ufficiali non sempre sono allineate tra loro.
+:::consiglio Controlla con l’operatore dell’Etna l’escursione effettiva e l’orario di rientro. Con ASM verifica il bus per Mazzarò; per il teatro e Isola Bella consulta gli avvisi del Parco.
 
 ## Errori comuni
 
-- Contare sulla funivia di Taormina a novembre 2026: è chiusa fino all'8 dicembre.
+- Scendere a Mazzarò contando sulla riapertura dell’8 dicembre: ASM l’ha rinviata. Controlla il bus con il gestore.
 - Dare per scontato l'orario estivo del teatro (fino alle 19:45): la pagina degli orari mostra fasce d'autunno più corte.
 - Presentarsi all'Etna senza abiti a strati: alla stazione a 2.500 metri si noleggiano giacca e scarpe, ma il tempo cambia in fretta.
 - Fidarsi di una quota fissa: la quota massima del tour è decisa dalle autorità.
@@ -107,7 +106,7 @@ Se sei qui a metà novembre, il Comune segnala nella sua pagina il Taormina Food
 
 ## Quanto spendere (medie indicative)
 
-Per una persona adulta, ingressi e tour fanno circa 96 €: 82 € per il Tour 3000 e 14 € per il teatro. Non abbiamo letto prezzi ufficiali per il transfer o per il bus Catania-Rifugio oltre a quanto riportato da una società di guide (circa 6 € a tratta), quindi non sommiamo il trasporto.
+Come riferimento per i servizi ordinari, il teatro antico indica 14 € intero e il Tour 3000 circa 82 € a persona. Questi 82 € non sono una tariffa del 4×4 sostitutivo: chiedi all’operatore il prezzo dell’escursione disponibile. Il trasporto è a parte.
 
 ## Se hai più giorni
 
@@ -121,4 +120,4 @@ UNNIVAI è pensata per riscrivere il percorso quando cambiano meteo, orari o chi
 
 **Leggi anche:** Un'altra giornata tra teatro greco e rovine antiche in Sicilia, a Siracusa: [Siracusa oltre Ortigia: Neapolis, orari e biglietti](/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis).
 
-*Orari, prezzi e chiusure sono letti sulle fonti indicate e verificati il 9 novembre 2026; cambiano durante l'anno: controlla prima di partire. Dove le fonti non erano ufficiali o discordavano lo abbiamo scritto. Non siamo riusciti a verificare: l'orario invernale del teatro antico, un collegamento di linea diretto da Taormina al Rifugio Sapienza, la frequenza del bus sostitutivo della funivia, il limite di quota in vigore sul vulcano e lo stato di attività del cratere sommitale. Non abbiamo una foto di Isola Bella: la baia è chiusa e non abbiamo trovato su Wikimedia Commons una foto adatta e verificata.*
+*Aggiornamento dell’8 dicembre 2026: ricontrollati gli avvisi per le due funivie. Non abbiamo confermato le corse del bus di Taormina né partenze, percorso o tariffe del 4×4 sull’Etna. Restano da verificare l’orario invernale del teatro, il collegamento diretto Taormina–Rifugio Sapienza e le condizioni d’accesso in quota. Per Isola Bella vale l’avviso di chiusura separato del Parco.*

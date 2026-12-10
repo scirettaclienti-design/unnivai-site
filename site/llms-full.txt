@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Verona in un giorno: Arena, Casa di Giulietta e prenotazioni](https://unnivai.com/blog/verona-in-un-giorno): Un giorno a Verona tra Arena, Piazza delle Erbe, Torre dei Lamberti e Castelvecchio, con la prenotazione obbligatoria della Casa di Giulietta e la Verona Card.
 - [Siracusa oltre Ortigia: Neapolis, orari e biglietti](https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis): Il Parco archeologico della Neapolis di Siracusa: orari di dicembre 2026 dalla pagina ufficiale, biglietti, cosa si vede davvero e dove le fonti non coincidono.
 - [Val d'Orcia in auto: borghi, tappe e orari](https://unnivai.com/blog/val-d-orcia-in-auto-strade-borghi-e-tappe): Due giorni in auto tra San Quirico, Pienza, Montalcino, Sant'Antimo e Radicofani: cosa vedere, orari letti su fonti ufficiali e dati che non coincidono.
 - [Urbino e Ancona in due giorni: orari, biglietti e treno](https://unnivai.com/blog/urbino-e-ancona-in-due-giorni): Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
@@ -33,6 +34,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Is one day enough in Verona? Arena, Juliet's House, booking](https://unnivai.com/en/blog/one-day-in-verona): One day in Verona: Arena, Piazza delle Erbe, Lamberti Tower, Castelvecchio, Juliet's House booking rules and whether the Verona Card pays off.
 - [Neapolis Archaeological Park, Syracuse: hours and tickets](https://unnivai.com/en/blog/syracuse-neapolis-archaeological-park-hours-and-tickets): Is Syracuse's Neapolis park worth it beyond Ortigia? December 2026 hours from the official page, tickets, what you can enter and where sources differ.
 - [Val d'Orcia road trip: villages, stops and hours](https://unnivai.com/en/blog/val-d-orcia-road-trip-villages-stops-and-hours): Val d'Orcia by car in two days: San Quirico, Pienza, Montalcino, Sant'Antimo and Radicofani, with hours from official sources and the gaps.
 - [Urbino and Ancona in two days: hours, tickets, getting there](https://unnivai.com/en/blog/urbino-and-ancona-in-two-days): Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
@@ -70,6 +72,94 @@
 - [Sitemap](https://unnivai.com/sitemap.xml)
 
 ---
+
+# Verona in un giorno: Arena, Casa di Giulietta e prenotazioni
+URL: https://unnivai.com/blog/verona-in-un-giorno
+Language: it
+Updated: 2026-12-10
+
+Verona è una città da girare a piedi, ma non da improvvisare. Dal 1° aprile 2026 la Casa di Giulietta si visita soltanto su prenotazione, con ingressi contingentati e biglietti venduti online, e questo cambia l'ordine di un'intera giornata: prima si sceglie la fascia oraria, poi si costruisce il resto. Qui mettiamo in fila una giornata realistica, con gli orari e i prezzi letti sulle pagine ufficiali, e diciamo chiaramente dove le fonti si contraddicono o dove le pagine sono vecchie.
+
+In breve. Una giornata a Verona regge su quattro soste: l'Arena in Piazza Bra (12 € intero sulla pagina di vendita), Piazza delle Erbe con la Torre dei Lamberti (84 metri, aperta dalle 9:30 alle 18 a dicembre), la Casa di Giulietta con prenotazione obbligatoria (5 € cortile, 12 € con gli interni) e, nel pomeriggio, Castelvecchio oppure Ponte Pietra. Evita il lunedì: Arena e musei civici risultano chiusi.
+
+MattinaDalla stazione a Piazza BraCirca 1 km a piedi lungo Corso Porta Nuova, secondo Wikivoyage.
+
+MattinaArenaEntra all'apertura; d'inverno l'ultimo ingresso è alle 18:30 (scheda del 2022).
+
+MezzogiornoVia Mazzini e Piazza delle ErbeCirca 500 m a piedi dalla Piazza Bra.
+
+Primo pomeriggioCasa di GiuliettaSolo con prenotazione online; ingresso da Piazzetta Navona.
+
+PomeriggioCastelvecchio o Ponte PietraUn solo museo: chiudono alle 18.
+
+ConsiglioPrenota prima la Casa di Giulietta, di sera o la mattina presto, e costruisci tutto il resto attorno a quella fascia oraria. La fascia della Casa di Giulietta è il punto fisso della giornata; l'Arena ha più margine, con ultimo ingresso alle 18:30 secondo la scheda del 2022. Per l'ultima fascia la pagina ufficiale indica ingresso in Piazzetta Navona entro le 18:35 e alla casa entro le 18:40.
+
+Come ci si arriva e come si gira#
+
+Verona Porta Nuova è la stazione principale e, secondo Wikivoyage, dista circa 1 km da Piazza Bra: si cammina in circa 15 minuti lungo Corso Porta Nuova. Wikivoyage scrive anche che molte linee urbane ATV fermano davanti alla stazione, con un biglietto singolo da 1,30 € valido 90 minuti e un giornaliero da 4 €; è una fonte non datata, quindi non la prendiamo come prezzo certo. Per una giornata nel centro storico i bus non servono: tutto quello che conta sta in un raggio da percorrere a piedi, e la Verona Card con i trasporti ATV inclusi (vedi sotto) ha senso solo se vuoi anche i musei.
+
+L'Arena: quanto costa e quando va visitata#
+
+L'Arena è un anfiteatro romano costruito sotto l'imperatore Claudio, tra il 41 e il 42 d.C., secondo Italia.it, quindi decenni prima del Colosseo. Poteva ospitare fino a 30.000 spettatori, l'asse maggiore misura 152,43 m e il minore 123,23 m, e per dimensioni è il quarto anfiteatro romano meglio conservato d'Italia. Dal 1913 ospita opera e concerti, a partire da un'Aida di Verdi. Se ti interessa il confronto con il Colosseo, trovi un altro punto di vista in Roma oltre il Colosseo.
+
+Sul prezzo le fonti discordano, e lo scriviamo. La pagina di vendita dei biglietti dei musei veronesi indica 12 € intero, 9 € ridotto (gruppi oltre 15 persone, over 65, altre categorie), 3 € per i giovani tra 18 e 25 anni, ingresso gratuito per gli under 18 e per i titolari della Verona Card. La scheda del Ministero della Cultura, aggiornata il 7 settembre 2022, indica invece 10 € intero più 1 € di prevendita, e Wikivoyage, senza data, 6 €. Per questo la cifra da usare è quella della pagina di vendita, che è l'unica datata 2026, e va riverificata il giorno stesso.
+
+Gli orari sono il punto più fragile. La scheda del Ministero dice che da ottobre a maggio l'Arena apre dal martedì alla domenica dalle 9 alle 19, con ultimo ingresso alle 18:30, e chiude il lunedì; nei giorni di spettacolo chiude alle 15, con ultimo ingresso alle 14. Da giugno a settembre cambia: apre anche il lunedì (9-19) e dal martedì alla domenica chiude alle 17. Poiché la pagina è del 2022 e non abbiamo trovato un orario ufficiale per dicembre 2026, trattala come un'indicazione, non come una promessa.
+
+Piazza delle Erbe vista dall'alto, dalla Torre dei Lamberti Foto: High Contrast, CC BY 3.0 de, Wikimedia Commons
+Piazza delle Erbe e la Torre dei Lamberti#
+
+Da Piazza Bra si prende Via Mazzini: sono circa 500 m fino a Piazza delle Erbe, che secondo Wikivoyage sorge sul vecchio foro romano. Qui sale la Torre dei Lamberti, alta 84 metri, con 368 gradini. Secondo la Regione del Veneto è l'unica torre privata di Verona, costruita dai Lamberti nel 1172 in tufo e cotto; fu alzata tra il 1448 e il 1464, e il grande orologio fu aggiunto alla fine del Settecento. Due campane, il Rengo e la Marangona, furono installate nel 1295.
+
+Per la visita c'è la scala oppure un ascensore a pagamento fino alla terrazza panoramica. La pagina della Verona Card indica l'ascensore a 1 €, da pagare sul posto; il prezzo del biglietto della torre invece non lo abbiamo trovato, quindi non lo scriviamo. Gli orari che abbiamo letto sono quelli dell'inverno: dal 1° al 24 dicembre 2026 e dal 26 al 31 dicembre apre ogni giorno dalle 9:30 alle 18, e lo stesso vale dal 2 al 31 gennaio 2027. La Regione avverte che la torre non è accessibile con la sedia a rotelle per i molti gradini, e che gli animali non sono ammessi, tranne i cani guida con museruola.
+
+La torre è una buona scelta per il lunedì: è una sosta che resta aperta anche quando i musei civici sono chiusi.
+
+La Casa di Giulietta: cosa è cambiato nel 2026#
+
+La Casa di Giulietta è in Via Cappello 23, ma da aprile 2026 l'ingresso non è più quello. Il percorso parte da Piazzetta Navona e attraversa il Teatro Nuovo, con il foyer e una vista sulla platea; poi si arriva al cortile con la statua e il balcone. Secondo la pagina ufficiale la visita è su prenotazione e a ingressi contingentati, ci sono due biglietti (5 € per Teatro Nuovo e cortile, 12 € con gli interni) e non esiste una biglietteria sul posto: si compra solo online. L'ingresso è gratuito per i bambini sotto i 5 anni, per le persone con disabilità e un accompagnatore, per le guide con un gruppo e per i possessori della Verona Card, che però devono prenotare lo stesso.
+
+Gli orari: dal martedì alla domenica dalle 9 alle 19, il lunedì dalle 14 alle 19; chiuso il 25 dicembre e il 1° gennaio. L'ultima vendita è alle 18:30. Nei giorni di spettacolo al Teatro Nuovo l'accesso può essere limitato in certe fasce, e le fasce libere si vedono sul sito di prenotazione.
+
+La pagina ufficiale ha però due incongruenze, che segnaliamo: nelle domande frequenti scrive che il cortile è gratuito, mentre il listino chiede 5 €; e indica due diversi siti di biglietteria (verona.coopculture.it in un punto, museiverona.com in un altro). Non sappiamo quale sia aggiornato: parti dal sito del Comune e segui il link di prenotazione.
+
+Castelvecchio e il Ponte Scaligero sull'Adige, a Verona Foto: NorbertNagel, CC BY-SA 4.0, Wikimedia Commons
+Castelvecchio o Ponte Pietra: scegli uno solo#
+
+Nel pomeriggio ci sono due direzioni. Castelvecchio è il castello scaligero costruito da Cangrande II della Scala nel 1354 sulla riva destra dell'Adige, con il ponte merlato; il ponte fu distrutto dalle truppe tedesche in ritirata nel 1945 e ricostruito nel dopoguerra. Il castello è museo civico dal 1926 e, dal 1958, ha l'allestimento di Carlo Scarpa, voluto dal direttore Licisco Magagnato; vi si trovano opere di Pisanello, Mantegna, Bellini e Veronese. Secondo la scheda del Ministero (2022) apre dal martedì alla domenica dalle 10 alle 18 e costa 6 € intero, 7 € con il Museo Lapidario Maffeiano.
+
+L'alternativa è Ponte Pietra, il ponte romano, che porta al Teatro Romano, collocato da Wikivoyage sul pendio del Colle San Pietro, dove sta anche il Museo archeologico. Il museo, in Regaste Redentore 2, occupa un convento del Quattrocento dei Gesuati; la scheda del Ministero (2022) indica apertura dal martedì alla domenica dalle 10 alle 18 e un biglietto da 4,50 €. Chi ha ancora fiato può salire a Castel San Pietro a piedi o con la funicolare, ma non abbiamo letto orari né prezzi della funicolare.
+
+Verona Card: conviene davvero?#
+
+Secondo la pagina ufficiale, dal 1° settembre 2026 la Verona Card con i trasporti urbani ATV costa 33 € per 24 ore e 38 € per 48 ore. Comprende, con ingresso gratuito, Arena, Casa di Giulietta (con prenotazione obbligatoria), le chiese di Sant'Anastasia, San Zeno e San Fermo, il Duomo, Castelvecchio, il Museo archeologico al Teatro Romano, la Tomba di Giulietta e la Torre dei Lamberti; l'ascensore della torre e la funicolare restano esclusi. La card si attiva al primo utilizzo, vale una volta per ogni sede e non vale sull'Aerobus. Si compra sull'app ufficiale, sul portale del Comune o all'ufficio turistico in Via Leoncino 61, in Piazza Bra.
+
+Il conto è semplice. Arena 12 €, Casa di Giulietta 12 €, Castelvecchio 6 € e Museo archeologico al Teatro Romano 4,50 € fanno 34,50 € di ingressi singoli, contro 33 € della 24 ore: poco di più, con i bus in omaggio. I prezzi di Castelvecchio e del Teatro Romano vengono da schede del 2022, quindi il risultato è indicativo. Se in una giornata fai solo Arena e Casa di Giulietta, la card non si ripaga; se ne aggiungi due o tre sedi, sì.
+
+Errori comuni a Verona#
+
+Presentarsi in Via Cappello 23 senza prenotazione: dal 2026 l'ingresso è da Piazzetta Navona e non esiste una biglietteria sul posto.
+Pensare che la Verona Card basti per la Casa di Giulietta: serve comunque prenotare.
+Contare sugli orari dell'Arena letti su una scheda del 2022: controllali sul sito dei musei, soprattutto nei giorni di spettacolo.
+Arrivare di lunedì aspettandosi i musei civici aperti.
+Fare otto soste: Wikivoyage ne elenca otto, ma con la prenotazione della Casa di Giulietta e le chiusure alle 18 ne entrano meno.
+
+Piano B: se piove o se è lunedì#
+
+Con la pioggia restano le soste al coperto: Castelvecchio e il Museo archeologico al Teatro Romano (se non è lunedì), il Duomo e le altre chiese comprese nella Verona Card, e la Torre dei Lamberti solo se la visibilità è buona. Non abbiamo letto gli orari delle chiese, quindi non li citiamo. Il lunedì, invece, l'Arena e i musei civici sono chiusi sulle schede ministeriali, la Casa di Giulietta apre alle 14 e la torre è aperta: è una giornata per Piazza Bra, Piazza delle Erbe, Piazza dei Signori e i ponti.
+
+Cosa lasciare fuori#
+
+Più di un museo nel pomeriggio: il secondo lo vedi con la stanchezza e senza tempo.
+Locali e ristoranti: non indichiamo nomi perché non li abbiamo verificati.
+Le Arche Scaligere: la Verona Card le dà gratis solo in periodi specifici, e Wikivoyage riporta 1 € senza data, quindi le lasciamo come sosta facoltativa.
+
+Se hai un altro giorno#
+
+Per un'altra città del Veneto da visitare ragionando sulla folla, leggi Venezia senza folla. Per un altro itinerario in cui le prenotazioni decidono l'ordine, guarda Firenze in 48 ore senza code inutili; e per un'altra giornata del Nord-Est, tra caffè storici e vento, c'è Trieste in un giorno. UNNIVAI serve proprio a riscrivere un giro così quando cambiano la fascia oraria, la pioggia o la stanchezza: se ti serve, entra tra i primi.
+
+Orari, prezzi e regole di accesso sono letti sulle fonti ufficiali indicate e verificati il 10 dicembre 2026: cambiano durante l'anno, con gli spettacoli e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari dell'Arena per dicembre 2026 (la scheda ministeriale è del 2022), il prezzo del biglietto della Torre dei Lamberti, orari e prezzi di chiese, Arche Scaligere e funicolare di Castel San Pietro, i prezzi dei bus e il tempo a piedi tra le singole tappe.
+
 
 # Siracusa oltre Ortigia: Neapolis, orari e biglietti
 URL: https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis
@@ -1871,7 +1961,7 @@ Orari, prezzi e giorni di apertura di Torre dell'Orologio, Asinelli, San Petroni
 # Venezia senza folla: come evitarla e dove mangiare davvero
 URL: https://unnivai.com/blog/venezia-come-evitare-la-folla
 Language: it
-Updated: 2026-11-19
+Updated: 2026-12-10
 
 Venezia non è una città da "fare": è una città da attraversare in un certo ordine, a certe ore. Il problema non è la città, è il momento in cui ci arrivi. Questa guida mette insieme quello che dicono le pagine ufficiali del Comune e di AVM (contributo di accesso, vaporetto, regole di comportamento) con quello che dicono i siti turistici su orari, quartieri più tranquilli e bacari, indicando ogni volta dove le fonti non concordano.
 
@@ -1957,6 +2047,8 @@ Il piano per la tua giornata#
 Ora hai i pezzi: l'ora, il sestiere, il biglietto, il mercato e la previsione di marea. Metterli in fila dipende dal giorno in cui arrivi, dal meteo e dalle regole in vigore quel momento, ed è la parte che UNNIVAI vuole costruire per te con un itinerario che si adatta a quel giorno. Iscriviti alla lista d'attesa.
 
 Leggi anche: Un'altra città dell'Adriatico del Nord-Est da pianificare sugli orari e sul meteo: Trieste in un giorno: caffè storici, Carso e bora.
+
+Leggi anche: Un'altra città del Veneto da visitare tra prenotazioni e orari, questa volta senza canali: Verona in un giorno: Arena, Casa di Giulietta e prenotazioni.
 
 Verificato il 14 novembre 2026 su pagine aperte per questo articolo (prima stesura del 29 ottobre; aggiornamento: contributo di accesso, tariffe AVM, passerelle e Centro Maree, biglietti Venezia Unica, mercati). Non verificabili da qui: orari e linee Alilaguna, disponibilità reale delle passerelle in un dato giorno, orari di ogni singolo bacaro. Orari, prezzi e regole di accesso cambiano durante l'anno: controlla le fonti ufficiali prima di partire.
 
@@ -2179,7 +2271,7 @@ Orari, prezzi e giorni di apertura sono letti sulle fonti ufficiali indicate e r
 # Firenze in 48 ore senza code inutili
 URL: https://unnivai.com/blog/firenze-in-48-ore
 Language: it
-Updated: 2026-12-03
+Updated: 2026-12-10
 
 Firenze si fa male in due modi: con la fila sotto il sole davanti a un museo, o correndo da una parte all'altra perché non hai guardato il calendario. In 48 ore si evitano entrambi se si ragiona su tre cose: quali giorni sono chiusi, cosa va prenotato a orario fisso e cosa si può lasciare libero. Questo itinerario mette il Duomo e l'Accademia nel primo giorno, gli Uffizi nel secondo.
 
@@ -2242,6 +2334,8 @@ Chiusure improvvise, scioperi, pioggia: il piano di 48 ore si rompe al primo imp
 Leggi anche: Se dopo la Toscana vuoi il mare a piedi: Cinque Terre a piedi.
 
 Leggi anche: Se dopo la città vuoi colline, cipressi e borghi in auto: Val d'Orcia in auto: borghi, tappe e orari.
+
+Leggi anche: Un'altra città d'arte in cui le prenotazioni decidono l'ordine della giornata, questa volta nel Veneto: Verona in un giorno: Arena, Casa di Giulietta e prenotazioni.
 
 Orari, prezzi e avvisi sono letti e verificati sui siti ufficiali indicati il 29 ottobre 2026 e cambiano durante l'anno: controlla prima di partire.
 
@@ -2749,6 +2843,94 @@ Leggi anche: per un'altra giornata di pioggia tra musei e caffè storici, Torino
 Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata, Taormina e l'Etna in un giorno.
 
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
+
+
+# Is one day enough in Verona? Arena, Juliet's House, booking
+URL: https://unnivai.com/en/blog/one-day-in-verona
+Language: en
+Updated: 2026-12-10
+
+Verona is a city to walk, not to improvise. Since 1 April 2026 Juliet's House can only be visited by reservation, with limited entry and tickets sold online, and that changes the order of the whole day: you pick the time slot first and build everything else around it. Here is a realistic day, with hours and prices read on the official pages, and a clear note where sources contradict each other or where a page is old.
+
+In short. Yes, one day is enough for Verona's centre if you keep to four stops: the Arena in Piazza Bra (12 € full price on the ticketing page), Piazza delle Erbe with the Lamberti Tower (84 metres, open 9:30 am to 6 pm in December), Juliet's House with compulsory booking (5 € courtyard, 12 € with the interior) and, in the afternoon, Castelvecchio or Ponte Pietra. Avoid Monday: the Arena and the civic museums are listed as closed.
+
+MorningFrom the station to Piazza BraAbout 1 km on foot along Corso Porta Nuova, according to Wikivoyage.
+
+MorningThe ArenaGo at opening time; in winter last entry is 6:30 pm (2022 page).
+
+MiddayVia Mazzini and Piazza delle ErbeAbout 500 m on foot from Piazza Bra.
+
+Early afternoonJuliet's HouseOnline booking only; entrance from Piazzetta Navona.
+
+AfternoonCastelvecchio or Ponte PietraJust one museum: they close at 6 pm.
+
+ConsiglioBook Juliet's House first, in the evening or early morning, and build the rest of the day around that slot. The slot is the fixed point; the Arena has more slack, with last entry at 6:30 pm on the 2022 page. For the last slot the official page says you must be at Piazzetta Navona by 6:35 pm and at the house by 6:40 pm.
+
+How to get there and get around#
+
+Verona Porta Nuova is the main station and, according to Wikivoyage, about 1 km from Piazza Bra: roughly 15 minutes on foot along Corso Porta Nuova. Wikivoyage also says many ATV city lines stop outside the station, with a 1.30 € single valid 90 minutes and a 4 € day ticket; the source is undated, so we do not take it as a firm price. For a day in the historic centre you do not need buses: everything that matters is walkable, and the Verona Card with ATV transport (see below) only makes sense if you also want the museums.
+
+The Arena: price and when to go#
+
+The Arena is a Roman amphitheatre built under Emperor Claudius, between AD 41 and 42 according to Italia.it, so decades before the Colosseum. It could hold up to 30,000 spectators, its long axis measures 152.43 m and the short one 123.23 m, and by size it is the fourth best-preserved Roman amphitheatre in Italy. Since 1913 it has hosted opera and concerts, starting with a Verdi Aida. If you want to compare it with Rome's famous arena, see another angle in Rome beyond the Colosseum.
+
+On the price, sources disagree, and we say so. The Verona museums' ticketing page lists 12 € full price, 9 € reduced (groups over 15, over-65s, other categories), 3 € for visitors aged 18 to 25, and free entry for under-18s and Verona Card holders. The Ministry of Culture page, updated on 7 September 2022, says 10 € plus a 1 € online fee, and Wikivoyage, undated, says 6 €. The figure to use is the ticketing page, the only one dated 2026, and you should recheck it on the day.
+
+Hours are the weakest point. The Ministry page says that from October to May the Arena opens Tuesday to Sunday from 9 am to 7 pm, last entry 6:30 pm, and closes on Mondays; on show days it closes at 3 pm, last entry 2 pm. From June to September it changes: it opens on Mondays too (9 am to 7 pm) and Tuesday to Sunday closes at 5 pm. Since the page dates from 2022 and we found no official hours for December 2026, treat it as a guide, not a promise.
+
+Piazza delle Erbe seen from above, from the Lamberti Tower Photo: High Contrast, CC BY 3.0 de, Wikimedia Commons
+Piazza delle Erbe and the Lamberti Tower#
+
+From Piazza Bra take Via Mazzini: it is about 500 m to Piazza delle Erbe, which according to Wikivoyage stands on the old Roman forum. The Lamberti Tower rises here, 84 metres high with 368 steps. The Veneto Region says it is the only private tower in Verona, built by the Lamberti family in 1172 from tuff and terracotta; it was raised between 1448 and 1464, and the large clock was added at the end of the 18th century. Two bells, the Rengo and the Marangona, were installed in 1295.
+
+You can climb the stairs or take a paid lift to the panoramic terrace. The Verona Card page puts the lift at 1 €, paid on site; we did not find the tower's ticket price, so we do not state it. The hours we read are the winter ones: from 1 to 24 December 2026 and 26 to 31 December it opens daily from 9:30 am to 6 pm, and the same applies from 2 to 31 January 2027. The Region warns that the tower is not wheelchair accessible because of the many steps, and that animals are not allowed except muzzled guide dogs.
+
+The tower is a good Monday choice: it is a stop that stays open even when the civic museums are closed.
+
+Juliet's House: what changed in 2026#
+
+Juliet's House is at Via Cappello 23, but since April 2026 the entrance is no longer there. The route starts at Piazzetta Navona and goes through the Teatro Nuovo, past the foyer with a view of the stalls, then on to the courtyard with the statue and the balcony. According to the official page the visit is by reservation with controlled entry, there are two tickets (5 € for Teatro Nuovo and courtyard, 12 € with the interior) and there is no box office on site: you buy online only. Entry is free for children under 5, for people with disabilities and a companion, for guides with a group and for Verona Card holders, who still have to book.
+
+Hours: Tuesday to Sunday from 9 am to 7 pm, Monday from 2 pm to 7 pm; closed on 25 December and 1 January. The last ticket sale is at 6:30 pm. On show days at the Teatro Nuovo access may be limited at certain times, and free slots are listed on the booking site.
+
+The official page has two inconsistencies we flag: the FAQ says the courtyard is free, while the price list charges 5 €; and it names two different ticketing sites (verona.coopculture.it in one place, museiverona.com in another). We cannot tell which is current: start from the City's website and follow its booking link.
+
+Castelvecchio and the Scaliger Bridge over the Adige in Verona Photo: NorbertNagel, CC BY-SA 4.0, Wikimedia Commons
+Castelvecchio or Ponte Pietra: pick one#
+
+The afternoon points two ways. Castelvecchio is the Scaliger castle built by Cangrande II della Scala in 1354 on the right bank of the Adige, with its crenellated bridge; the bridge was destroyed by retreating German troops in 1945 and rebuilt after the war. The castle has been a civic museum since 1926 and, since 1958, has Carlo Scarpa's display design, commissioned by director Licisco Magagnato; it holds works by Pisanello, Mantegna, Bellini and Veronese. According to the Ministry page (2022) it opens Tuesday to Sunday from 10 am to 6 pm and costs 6 € full price, 7 € with the Maffeiano Lapidary Museum.
+
+The alternative is Ponte Pietra, the Roman bridge, which leads to the Roman Theatre, placed by Wikivoyage on the slope of Colle San Pietro, where the Archaeological Museum also stands. The museum, at Regaste Redentore 2, occupies a 15th-century Gesuati convent; the Ministry page (2022) lists opening Tuesday to Sunday from 10 am to 6 pm and a 4.50 € ticket. Anyone with energy left can go up to Castel San Pietro on foot or by funicular, but we did not read funicular hours or prices.
+
+The Verona Card: is it worth it?#
+
+According to the official page, from 1 September 2026 the Verona Card with ATV city transport costs 33 € for 24 hours and 38 € for 48 hours. It gives free entry to the Arena, Juliet's House (booking compulsory), the churches of Sant'Anastasia, San Zeno and San Fermo, the Duomo, Castelvecchio, the Archaeological Museum at the Roman Theatre, Juliet's Tomb and the Lamberti Tower; the tower's lift and the funicular are excluded. The card activates on first use, is valid once per site and does not work on the Aerobus. You can buy it in the official app, on the City's portal or at the tourist office at Via Leoncino 61, in Piazza Bra.
+
+The sums are simple. Arena 12 €, Juliet's House 12 €, Castelvecchio 6 € and the Archaeological Museum at the Roman Theatre 4.50 € come to 34.50 € at single prices, against 33 € for the 24-hour card: a little more, with buses thrown in. The Castelvecchio and Roman Theatre prices come from 2022 pages, so the result is indicative. If you only do the Arena and Juliet's House in a day, the card does not pay off; add two or three more sites and it does.
+
+Common mistakes in Verona#
+
+Turning up at Via Cappello 23 without a reservation: since 2026 the entrance is from Piazzetta Navona and there is no box office on site.
+Thinking the Verona Card is enough for Juliet's House: you still have to book.
+Relying on Arena hours read on a 2022 page: check them on the museums' website, especially on show days.
+Arriving on a Monday expecting the civic museums to be open.
+Planning eight stops: Wikivoyage lists eight, but with the Juliet's House booking and 6 pm closings fewer fit.
+
+Plan B: if it rains or it is Monday#
+
+In the rain the indoor stops remain: Castelvecchio and the Archaeological Museum at the Roman Theatre (if it is not Monday), the Duomo and the other churches included in the Verona Card, and the Lamberti Tower only if visibility is good. We did not read church hours, so we do not quote them. On a Monday, instead, the Arena and the civic museums are closed on the ministry pages, Juliet's House opens at 2 pm and the tower is open: it is a day for Piazza Bra, Piazza delle Erbe, Piazza dei Signori and the bridges.
+
+What to leave out#
+
+More than one museum in the afternoon: you would see the second one tired and with no time.
+Restaurants and bars: we name none because we have not verified them.
+The Scaliger Tombs: the Verona Card gives them free only in specific periods, and Wikivoyage reports 1 € without a date, so we leave them as an optional stop.
+
+If you have another day#
+
+For another Veneto city to plan around the crowds, read Venice without the crowds. For another itinerary where bookings decide the order, see Florence in 48 hours; and for another north-eastern day, between historic cafés and wind, there is One day in Trieste. UNNIVAI is built to rewrite a day like this when the time slot, the rain or your energy changes: if you need it, join the first users.
+
+Hours, prices and access rules were read on the official sources listed and checked on 10 December 2026: they change during the year, with performances and events, so check before you go. Where two sources disagree we said so. We did not verify the Arena's hours for December 2026 (the ministry page is from 2022), the Lamberti Tower ticket price, hours and prices of the churches, the Scaliger Tombs and the Castel San Pietro funicular, bus fares, and walking times between individual stops.
 
 
 # Neapolis Archaeological Park, Syracuse: hours and tickets
@@ -4655,7 +4837,7 @@ Verification note. Prices and hours are indicative averages from the sources lis
 # Is there a fee to enter Venice? How to beat the crowds
 URL: https://unnivai.com/en/blog/venice-without-the-crowds
 Language: en
-Updated: 2026-11-19
+Updated: 2026-12-10
 
 Venice is not a city to "do": it is a city to cross in a certain order, at certain hours. The problem is not the city, it is the moment you arrive. This guide puts together what the official pages of the City and of AVM say (access fee, vaporetto, rules of conduct) with what tourism sites say about hours, quieter districts and bacari, flagging every time where sources disagree. Most of the sources are in Italian, so the names of pages and terms are given as they appear.
 
@@ -4741,6 +4923,8 @@ A plan for your day#
 You now have the pieces: the hour, the district, the ticket, the market and the tide forecast. Putting them in order depends on the day you arrive, the weather and the rules in force at that moment, and that is the part UNNIVAI is building for you, an itinerary that adapts to that day. Join the waitlist.
 
 Read next: Another north-eastern Adriatic city to plan around hours and weather: One day in Trieste: cafés, Opicina tram and bora plan B.
+
+Read next: Another Veneto city to plan around bookings and opening hours, this time with no canals: Is one day enough in Verona? Arena, Juliet's House, booking.
 
 Checked on 14 November 2026 on pages opened for this article (first draft 29 October; update: access fee, AVM fares, walkways and Tide Centre, Venezia Unica tickets, markets). Not verifiable from here: Alilaguna times and lines, whether a given walkway is actually in place on a given day, hours of any single bacaro. Hours, prices and access rules change during the year: check the official sources before you go.
 
@@ -4865,7 +5049,7 @@ Hours, prices and opening days were read and rechecked on the official sources l
 # Florence in 48 hours without pointless queues
 URL: https://unnivai.com/en/blog/florence-in-48-hours
 Language: en
-Updated: 2026-12-03
+Updated: 2026-12-10
 
 Florence goes wrong in two ways: standing in line in the sun outside a museum, or running back and forth because you never looked at the calendar. In 48 hours you can avoid both if you think about three things: which days are closed, what has to be booked at a fixed time, and what you can leave open. This itinerary puts the Duomo and the Accademia on the first day and the Uffizi on the second.
 
@@ -4928,6 +5112,8 @@ Sudden closures, strikes, rain: a 48-hour plan breaks at the first surprise. UNN
 Read next: If you want the sea on foot after Tuscany: Cinque Terre on foot.
 
 Read next: If after the city you want hills, cypress trees and villages by car: Val d'Orcia road trip: villages, stops and hours.
+
+Read next: Another art city where bookings decide the order of the day, this time in the Veneto: Is one day enough in Verona? Arena, Juliet's House, booking.
 
 Hours, prices and notices were read and checked on the official sites listed on 29 October 2026 and change during the year: check before you go.
 

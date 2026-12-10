@@ -678,5 +678,29 @@
   "url": "https://commons.wikimedia.org/wiki/File:Siracusa,_neapolis,_anfiteatro_romano_01.JPG",
   "w": 1400,
   "h": 1050
+ },
+ "verona-arena": {
+  "file": "File:The Arena, Piazza Bra, Verona (4809401837).jpg",
+  "artist": "Elliott Brown from Birmingham, United Kingdom",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Arena,_Piazza_Bra,_Verona_(4809401837).jpg",
+  "w": 1400,
+  "h": 1050
+ },
+ "verona-castelvecchio": {
+  "file": "File:Castelvecchio and Ponte Scaligero across the Adige, Verona - 2026.jpg",
+  "artist": "NorbertNagel",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Castelvecchio_and_Ponte_Scaligero_across_the_Adige,_Verona_-_2026.jpg",
+  "w": 1400,
+  "h": 808
+ },
+ "verona-lamberti-vista": {
+  "file": "File:Verona - Piazza Erbe as seen from Lamberti tower.jpg",
+  "artist": "High Contrast",
+  "license": "CC BY 3.0 de",
+  "url": "https://commons.wikimedia.org/wiki/File:Verona_-_Piazza_Erbe_as_seen_from_Lamberti_tower.jpg",
+  "w": 900,
+  "h": 776
  }
 }

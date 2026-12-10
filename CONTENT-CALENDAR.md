@@ -28,7 +28,7 @@ Fonti consigliate = punto di partenza, non sostituiscono la verifica: ogni dato 
 | 20 | [x] | Marche | Urbino e Ancona: una Italia che non ti aspetti (`urbino-e-ancona-in-due-giorni`) | Urbino and Ancona in two days | Itinerario | Galleria Nazionale delle Marche, Comuni |
 | 21 | [x] | Toscana | Val d'Orcia in auto: borghi, tappe e orari (`val-d-orcia-in-auto-strade-borghi-e-tappe`) | Val d'Orcia road trip | Itinerario auto | Comuni, Parco artistico |
 | 22 | [x] | Sicilia | Siracusa oltre Ortigia: Neapolis e dintorni (`siracusa-oltre-ortigia-parco-archeologico-neapolis`) | Syracuse beyond Ortigia | Itinerario | Parco archeologico di Siracusa |
-| 23 | [ ] | Veneto | Verona in un giorno: Arena, Giulietta e osterie | One day in Verona | Itinerario | Comune, Arena (sito ufficiale) |
+| 23 | [x] | Veneto | Verona in un giorno: Arena, Casa di Giulietta e prenotazioni (`verona-in-un-giorno`) | One day in Verona | Itinerario | Comune, Arena (sito ufficiale) |
 | 24 | [ ] | Abruzzo | Abruzzo: parchi, borghi e dove mangiare gli arrosticini | Abruzzo: parks, villages and arrosticini | Itinerario + cibo | Parchi, Comuni |
 
 ## Formati da riusare

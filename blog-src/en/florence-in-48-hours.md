@@ -3,7 +3,7 @@ id: firenze-in-48-ore
 title: Florence in 48 hours without pointless queues
 description: Two days in Florence in a sensible order: Duomo and Dome, Accademia, Uffizi. Hours, closing days, prices and bookings read on the official sites.
 date: 2026-10-29
-updated: 2026-12-03
+updated: 2026-12-10
 category: Florence
 cover: Firenze
 tags: Weekend, Bookings, On foot
@@ -91,5 +91,7 @@ Sudden closures, strikes, rain: a 48-hour plan breaks at the first surprise. UNN
 **Read next:** If you want the sea on foot after Tuscany: [Cinque Terre on foot](/blog/cinque-terre-on-foot).
 
 **Read next:** If after the city you want hills, cypress trees and villages by car: [Val d'Orcia road trip: villages, stops and hours](/blog/val-d-orcia-road-trip-villages-stops-and-hours).
+
+**Read next:** Another art city where bookings decide the order of the day, this time in the Veneto: [Is one day enough in Verona? Arena, Juliet's House, booking](/blog/one-day-in-verona).
 
 *Hours, prices and notices were read and checked on the official sites listed on 29 October 2026 and change during the year: check before you go.*

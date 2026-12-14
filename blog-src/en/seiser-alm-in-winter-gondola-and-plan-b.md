@@ -3,7 +3,7 @@ id: alpe-di-siusi-in-inverno-cabinovia-e-piano-b
 title: Seiser Alm in winter without skiing: gondola and plan B
 description: Can you visit Seiser Alm (Alpe di Siusi) in winter without skiing? Gondola dates, hours and prices, car rules, snow walks and what to do if the weather turns.
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-14
 category: Dolomites
 cover: Dolomiti
 tags: Dolomites, Gondola, Plan B
@@ -105,5 +105,7 @@ For an adult the certain part is the gondola: 31 € return. If you drive, remem
 ## If you have another day
 
 For another itinerary where the weather decides the plan, read [One day in Trieste: cafés, Opicina tram and bora plan B](/blog/one-day-in-trieste). For a walking day where hours and closures need checking, there is [Cinque Terre on foot](/blog/cinque-terre-on-foot). And if you want to travel without a car, see [Perugia and Assisi without a car](/blog/perugia-and-assisi-by-train). UNNIVAI is built to rewrite a day like this when the weather, the timetable or your energy changes: if you need it, [join the first users](/?src=blog-alpe-di-siusi-in-inverno-cabinovia-e-piano-b#iscriviti).
+
+**Read next:** Another winter mountain, this time in the Apennines, with a cable car and weather to watch: [Abruzzo in 3 days: national park, castle and arrosticini](/blog/abruzzo-parks-villages-and-arrosticini).
 
 *Hours, prices and notices were read on the official sources listed and checked on 24 November 2026: they change during the year and with the weather, so check again before going up. Where two sources disagree or are ambiguous we said so. We did not verify prices and hours of huts, rentals, sledding, horse-drawn sleighs and ice skating, the length of the Steger trail, the timetable of bus 179 and of the Seiser Alm Express (line 10), any gondola closure rules for bad weather, and which UNESCO area includes Seiser Alm.*

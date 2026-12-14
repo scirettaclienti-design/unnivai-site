@@ -3,7 +3,7 @@ id: urbino-e-ancona-in-due-giorni
 title: Urbino and Ancona in two days: hours, tickets, getting there
 description: Two days in Le Marche: Urbino's Ducal Palace, Ancona's cathedral, archaeological museum and Mole Vanvitelliana, with official hours checked.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-14
 category: Urbino and Ancona
 cover: Urbino
 tags: Le Marche, Renaissance, Car-free
@@ -115,5 +115,7 @@ If it rains, the Ducal Palace and the archaeological museum are the two indoor p
 ## If you have another day
 
 For another day of art with the train as your base, read [Perugia and Assisi without a car: 2 days by train](/blog/perugia-and-assisi-by-train), a similar mix of hill town and city. For another Adriatic city with historic cafés and a plan B there is [One day in Trieste: cafés, Opicina tram and bora plan B](/blog/one-day-in-trieste), and for an art city explored on foot in a day, [Bologna in a day](/blog/bologna-in-a-day). If you want a coastal town without a car, read [Polignano a Mare without a car](/blog/polignano-a-mare-without-a-car). UNNIVAI is built to rewrite a plan like this when hours, weekday or weather change: if you need it, [join the first users](/?src=blog-urbino-e-ancona-in-due-giorni#iscriviti).
+
+**Read next:** Another part of the Apennines with parks and villages, further south: [Abruzzo in 3 days: national park, castle and arrosticini](/blog/abruzzo-parks-villages-and-arrosticini).
 
 *Hours, prices and notices were read on the official sources listed and checked on 30 November 2026: they change during the year, so check before you go. Where two sources disagree we said so. We did not verify the hours of San Ciriaco cathedral, the Diocesan Museum, Raphael's birthplace, the Mole Vanvitelliana and other places in Urbino and Ancona, the temporarily closed rooms of the Ancona archaeological museum, bus and train timetables and journey times, the train fare, or places to eat. Photos from Wikimedia Commons under CC BY, CC BY-SA and CC0 licences.*

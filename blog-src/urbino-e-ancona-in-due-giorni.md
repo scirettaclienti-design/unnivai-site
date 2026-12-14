@@ -2,7 +2,7 @@
 title: Urbino e Ancona in due giorni: orari, biglietti e treno
 description: Due giorni nelle Marche: Palazzo Ducale a Urbino, Duomo, museo archeologico e Mole Vanvitelliana ad Ancona, con orari ufficiali e fonti che discordano.
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-14
 category: Urbino e Ancona
 cover: Urbino
 tags: Marche, Rinascimento, Senza auto
@@ -114,5 +114,7 @@ Se piove, Palazzo Ducale e il museo archeologico sono i due luoghi al coperto di
 ## Se hai un altro giorno
 
 Per un'altra giornata d'arte con il treno come base guarda [Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò](/blog/perugia-e-assisi-in-treno), una combinazione di collina e città simile a questa. Per un'altra città di mare dell'Adriatico, con caffè storici e un piano B, c'è [Trieste in un giorno: caffè storici, Carso e bora](/blog/trieste-in-un-giorno), e per una città d'arte da girare a piedi in una giornata [Bologna in un giorno](/blog/bologna-in-un-giorno). Se ti serve un'altra città costiera da fare senza auto, leggi [Polignano a Mare senza auto](/blog/polignano-a-mare-senza-auto). UNNIVAI è pensata per rifare un programma così quando cambiano orari, giorno o meteo: se ti serve, [entra tra i primi](/?src=blog-urbino-e-ancona-in-due-giorni#iscriviti).
+
+**Leggi anche:** Un'altra zona dell'Appennino tra parchi e borghi, più a sud: [Abruzzo: parchi, borghi e arrosticini, cosa vedere](/blog/abruzzo-parchi-borghi-e-arrosticini).
 
 *Informazioni lette sulle fonti indicate e verificate il 30 novembre 2026: orari e servizi cambiano durante l'anno, quindi controlla prima di partire. Dove le fonti tacciono o discordano lo abbiamo scritto. Non abbiamo verificato gli orari di Duomo di San Ciriaco, Museo diocesano, Casa natale di Raffaello, Mole Vanvitelliana e altri luoghi di Urbino e Ancona, le sale temporaneamente chiuse del museo archeologico di Ancona, orari e durata di treni e bus, il prezzo del treno, né i locali dove mangiare. Foto da Wikimedia Commons con licenze CC BY, CC BY-SA e CC0.*

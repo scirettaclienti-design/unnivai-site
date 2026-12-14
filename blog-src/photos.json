@@ -710,5 +710,29 @@
   "url": "https://commons.wikimedia.org/wiki/File:Tropea_-_Santa_Maria_dell%27Isola_-_1.jpg",
   "w": 1400,
   "h": 934
+ },
+ "campo-imperatore": {
+  "file": "File:Campo Imperatore - Gran Sasso.jpg",
+  "artist": "Bouke ten Cate",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Campo_Imperatore_-_Gran_Sasso.jpg",
+  "w": 1185,
+  "h": 889
+ },
+ "pescasseroli-panorama": {
+  "file": "File:Pescasseroli panoramica.jpg",
+  "artist": "Marica Massaro",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pescasseroli_panoramica.jpg",
+  "w": 1288,
+  "h": 966
+ },
+ "arrosticini-abruzzesi": {
+  "file": "File:Arrosticini abruzzesi 01.jpg",
+  "artist": "Superchilum",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Arrosticini_abruzzesi_01.jpg",
+  "w": 1400,
+  "h": 1050
  }
 }

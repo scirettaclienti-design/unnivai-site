@@ -2,7 +2,7 @@
 title: Alpe di Siusi in inverno: cabinovia, orari e piano B
 description: Alpe di Siusi senza sci in inverno: date e orari della cabinovia, prezzi, accesso in auto, sentieri a piedi e cosa fare se il meteo cambia.
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-14
 category: Dolomiti
 cover: Dolomiti
 tags: Dolomiti, Cabinovia, Piano B
@@ -104,5 +104,7 @@ Per un adulto, la parte certa è la cabinovia: 31 € andata e ritorno. Se vai i
 ## Se hai un altro giorno
 
 Per un altro itinerario in cui il meteo decide il programma, leggi [Trieste in un giorno: caffè storici, Carso e bora](/blog/trieste-in-un-giorno). Per un giorno a piedi con orari e chiusure da controllare, c'è [Cinque Terre a piedi: sentieri, treni e cosa è chiuso](/blog/cinque-terre-a-piedi). E se ti interessa muoverti senza auto, guarda [Perugia e Assisi senza auto: 2 giorni con treno e Minimetrò](/blog/perugia-e-assisi-in-treno). UNNIVAI è pensata per riscrivere una giornata come questa quando cambiano il meteo, gli orari o le tue energie: se ti serve, [entra tra i primi utenti](/?src=blog-alpe-di-siusi-in-inverno-cabinovia-e-piano-b#iscriviti).
+
+**Leggi anche:** Un'altra montagna d'inverno, questa volta sull'Appennino, con funivia e meteo da tenere d'occhio: [Abruzzo: parchi, borghi e arrosticini, cosa vedere](/blog/abruzzo-parchi-borghi-e-arrosticini).
 
 *Orari, prezzi e avvisi sono letti sulle fonti ufficiali indicate e verificati il 24 novembre 2026: cambiano durante l'anno e con il meteo, quindi ricontrolla prima di salire. Dove due fonti discordano o sono ambigue lo abbiamo scritto. Non abbiamo verificato prezzi e orari di rifugi, noleggi, slittino, slitta a cavalli e pattinaggio, la lunghezza del sentiero Steger, gli orari del bus 179 e del Seiser Alm Express (linea 10), eventuali regole di chiusura della cabinovia per maltempo e a quale area UNESCO appartenga l'Alpe di Siusi.*

@@ -3,7 +3,7 @@ id: taormina-e-etna-in-un-giorno
 title: Taormina and Mount Etna in one day: is it doable?
 description: Taormina and Mount Etna in one day: Mazzarò reopening postponed, Etna cable car maintenance and how to adapt your itinerary.
 date: 2026-11-09
-updated: 2026-12-08
+updated: 2026-12-21
 category: Taormina
 cover: Taormina
 tags: Itinerary, Etna, One day
@@ -120,5 +120,7 @@ If the weather, an opening time or a closure changes your plan, the route needs 
 **Read next:** for another on-foot itinerary of steps and opening hours to respect, [how to visit the Sassi of Matera and when to go](/blog/visiting-matera-sassi-and-when-to-go).
 
 **Read next:** Another day among Greek theatre and ancient ruins in Sicily, in Syracuse: [Neapolis Archaeological Park, Syracuse: hours and tickets](/blog/syracuse-neapolis-archaeological-park-hours-and-tickets).
+
+**Read next:** Another corner of Sicily to plan with the opening hours in hand, in Palermo: [Palermo in 2 days: Norman sites, Monreale and hours](/blog/palermo-in-2-days-norman-sites-monreale-and-hours).
 
 *Updated 8 December 2026: we rechecked the notices for both cable cars. We did not confirm the Taormina replacement bus departures or the Etna 4×4 schedule, route or fare. Also check the theatre’s winter hours, the transport to Rifugio Sapienza and current access conditions on Etna. Isola Bella has a separate closure notice from the archaeological park.*

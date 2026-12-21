@@ -2,7 +2,7 @@
 title: Taormina e l'Etna in un giorno: come organizzarla
 description: Taormina e l’Etna in un giorno: riapertura di Mazzarò rinviata, lavori alla funivia dell’Etna e come adattare l’itinerario.
 date: 2026-11-09
-updated: 2026-12-08
+updated: 2026-12-21
 category: Taormina
 cover: Taormina
 tags: Itinerario, Etna, Una giornata
@@ -119,5 +119,7 @@ UNNIVAI è pensata per riscrivere il percorso quando cambiano meteo, orari o chi
 **Leggi anche:** per un altro itinerario a piedi tra scale e orari da rispettare, [Matera: come visitare i Sassi e quando andare](/blog/matera-come-visitare-i-sassi).
 
 **Leggi anche:** Un'altra giornata tra teatro greco e rovine antiche in Sicilia, a Siracusa: [Siracusa oltre Ortigia: Neapolis, orari e biglietti](/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis).
+
+**Leggi anche:** Un altro angolo di Sicilia da vedere con gli orari in mano, a Palermo: [Palermo in due giorni: itinerario arabo-normanno](/blog/palermo-in-due-giorni-itinerario-arabo-normanno).
 
 *Aggiornamento dell’8 dicembre 2026: ricontrollati gli avvisi per le due funivie. Non abbiamo confermato le corse del bus di Taormina né partenze, percorso o tariffe del 4×4 sull’Etna. Restano da verificare l’orario invernale del teatro, il collegamento diretto Taormina–Rifugio Sapienza e le condizioni d’accesso in quota. Per Isola Bella vale l’avviso di chiusura separato del Parco.*

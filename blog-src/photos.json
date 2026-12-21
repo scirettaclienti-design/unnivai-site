@@ -734,5 +734,29 @@
   "url": "https://commons.wikimedia.org/wiki/File:Arrosticini_abruzzesi_01.jpg",
   "w": 1400,
   "h": 1050
+ },
+ "palermo-cappella-palatina": {
+  "file": "File:Cappella Palatina (Palermo) WLM23 003.jpg",
+  "artist": "Mentnafunangann",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cappella_Palatina_(Palermo)_WLM23_003.jpg",
+  "w": 1400,
+  "h": 936
+ },
+ "palermo-palazzo-normanni": {
+  "file": "File:Palazzo dei Normanni.JPG",
+  "artist": "Σπάρτακος",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Palazzo_dei_Normanni.JPG",
+  "w": 1400,
+  "h": 1050
+ },
+ "palermo-monreale-chiostro": {
+  "file": "File:Monreale, Chiostro dei Benedettini (01).jpg",
+  "artist": "Palickap",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Monreale,_Chiostro_dei_Benedettini_(01).jpg",
+  "w": 1400,
+  "h": 1050
  }
 }

@@ -3,7 +3,7 @@ id: verona-in-un-giorno
 title: Is one day enough in Verona? Arena, Juliet's House, booking
 description: One day in Verona: Arena, Piazza delle Erbe, Lamberti Tower, Castelvecchio, Juliet's House booking rules and whether the Verona Card pays off.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-24
 category: Verona
 cover: Verona
 tags: Arena, Juliet's House, Verona Card
@@ -116,5 +116,7 @@ In the rain the indoor stops remain: Castelvecchio and the Archaeological Museum
 ## If you have another day
 
 For another Veneto city to plan around the crowds, read [Venice without the crowds](/blog/venice-without-the-crowds). For another itinerary where bookings decide the order, see [Florence in 48 hours](/blog/florence-in-48-hours); and for another north-eastern day, between historic cafés and wind, there is [One day in Trieste](/blog/one-day-in-trieste). UNNIVAI is built to rewrite a day like this when the time slot, the rain or your energy changes: if you need it, [join the first users](/?src=blog-verona-in-un-giorno#iscriviti).
+
+**Read next:** Another Roman town to walk on foot, in the Aosta Valley, with a combined ticket for the archaeological sites: [What to see in Aosta in one day: Roman sites, ticket, hours](/blog/one-day-in-aosta-roman-sites-and-sant-orso).
 
 *Hours, prices and access rules were read on the official sources listed and checked on 10 December 2026: they change during the year, with performances and events, so check before you go. Where two sources disagree we said so. We did not verify the Arena's hours for December 2026 (the ministry page is from 2022), the Lamberti Tower ticket price, hours and prices of the churches, the Scaliger Tombs and the Castel San Pietro funicular, bus fares, and walking times between individual stops.*

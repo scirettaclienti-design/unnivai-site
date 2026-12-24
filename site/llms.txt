@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Aosta in un giorno: Roma antica, Sant'Orso e biglietto](https://unnivai.com/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto): Un giorno ad Aosta tra Arco di Augusto, Teatro romano, museo e chiostro di Sant'Orso, con il biglietto cumulativo da 10 € e gli orari d'inverno.
 - [Palermo in due giorni: itinerario arabo-normanno](https://unnivai.com/blog/palermo-in-due-giorni-itinerario-arabo-normanno): Due giorni a Palermo tra Palazzo dei Normanni, Cappella Palatina, Cattedrale e Monreale, con orari e prezzi letti su pagine ufficiali e fonti discordanti.
 - [Abruzzo: parchi, borghi e arrosticini, cosa vedere](https://unnivai.com/blog/abruzzo-parchi-borghi-e-arrosticini): Tre giorni in Abruzzo tra Parco Nazionale d'Abruzzo, Rocca Calascio e Campo Imperatore, con orari di dicembre 2026 e cosa sapere sugli arrosticini.
 - [Verona in un giorno: Arena, Casa di Giulietta e prenotazioni](https://unnivai.com/blog/verona-in-un-giorno): Un giorno a Verona tra Arena, Piazza delle Erbe, Torre dei Lamberti e Castelvecchio, con la prenotazione obbligatoria della Casa di Giulietta e la Verona Card.
@@ -36,6 +37,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [What to see in Aosta in one day: Roman sites, ticket, hours](https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso): One day in Aosta: Arch of Augustus, Roman Theatre, Cryptoporticus, museum and Sant'Orso cloister, with the 10 € combined ticket and winter hours.
 - [Palermo in 2 days: Norman sites, Monreale and hours](https://unnivai.com/en/blog/palermo-in-2-days-norman-sites-monreale-and-hours): Two days in Palermo: Norman Palace, Palatine Chapel, Cathedral and Monreale in a workable order, with hours and prices from official pages.
 - [Abruzzo in 3 days: national park, castle and arrosticini](https://unnivai.com/en/blog/abruzzo-parks-villages-and-arrosticini): Three days in inland Abruzzo: the National Park, Rocca Calascio and Campo Imperatore, with December 2026 hours and what to know about arrosticini.
 - [Is one day enough in Verona? Arena, Juliet's House, booking](https://unnivai.com/en/blog/one-day-in-verona): One day in Verona: Arena, Piazza delle Erbe, Lamberti Tower, Castelvecchio, Juliet's House booking rules and whether the Verona Card pays off.

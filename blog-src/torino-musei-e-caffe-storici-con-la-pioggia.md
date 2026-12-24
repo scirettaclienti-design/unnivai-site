@@ -2,7 +2,7 @@
 title: Torino con la pioggia: musei, caffè storici e orari
 description: Una giornata di pioggia a Torino: Museo Egizio, Musei Reali, Mole e caffè storici, con orari, giorni di chiusura e prezzi letti sui siti ufficiali.
 date: 2026-11-06
-updated: 2026-11-19
+updated: 2026-12-24
 category: Torino
 cover: Torino
 tags: Pioggia, Musei, Caffè storici
@@ -119,5 +119,7 @@ Il problema della pioggia non è la pioggia: è dover rifare il programma da zer
 **Leggi anche:** Un altro modo di costruire una giornata sugli orari dei musei, a Roma: [Roma oltre il Colosseo: 5 zone da vedere](/blog/roma-oltre-il-colosseo).
 
 **Leggi anche:** Un altro itinerario fatto di caffè storici e piano B per il maltempo, in Friuli Venezia Giulia: [Trieste in un giorno: caffè storici, Carso e bora](/blog/trieste-in-un-giorno).
+
+**Leggi anche:** Un'altra città del Nord-Ovest, in Valle d'Aosta, con una giornata costruita su orari e biglietto cumulativo: [Aosta in un giorno: Roma antica, Sant'Orso e biglietto](/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto).
 
 *Nota di verifica. Dati letti il 6 novembre 2026 sulle pagine elencate nelle fonti: siti ufficiali del Museo Egizio, del Museo Nazionale del Cinema, dei Musei Reali e di Turismo Torino, la scheda del Caffè Al Bicerin e il portale Musei di Torino. Dove le fonti discordano (prezzo del biglietto dell'Egizio, ore di messa in vendita dei biglietti dell'ascensore della Mole) lo abbiamo scritto. Non abbiamo verificato orari e prezzi dei caffè storici, la distanza a piedi tra i musei, né le condizioni dell'ascensore panoramico con la pioggia. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, quindi controlla sempre le informazioni ufficiali prima di partire.*

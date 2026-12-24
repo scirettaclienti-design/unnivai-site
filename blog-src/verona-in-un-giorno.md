@@ -2,7 +2,7 @@
 title: Verona in un giorno: Arena, Casa di Giulietta e prenotazioni
 description: Un giorno a Verona tra Arena, Piazza delle Erbe, Torre dei Lamberti e Castelvecchio, con la prenotazione obbligatoria della Casa di Giulietta e la Verona Card.
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-24
 category: Verona
 cover: Verona
 tags: Arena, Casa di Giulietta, Verona Card
@@ -115,5 +115,7 @@ Con la pioggia restano le soste al coperto: Castelvecchio e il Museo archeologic
 ## Se hai un altro giorno
 
 Per un'altra città del Veneto da visitare ragionando sulla folla, leggi [Venezia senza folla](/blog/venezia-come-evitare-la-folla). Per un altro itinerario in cui le prenotazioni decidono l'ordine, guarda [Firenze in 48 ore senza code inutili](/blog/firenze-in-48-ore); e per un'altra giornata del Nord-Est, tra caffè storici e vento, c'è [Trieste in un giorno](/blog/trieste-in-un-giorno). UNNIVAI serve proprio a riscrivere un giro così quando cambiano la fascia oraria, la pioggia o la stanchezza: se ti serve, [entra tra i primi](/?src=blog-verona-in-un-giorno#iscriviti).
+
+**Leggi anche:** Un'altra città romana da girare a piedi, in Valle d'Aosta, con un biglietto cumulativo per i siti archeologici: [Aosta in un giorno: Roma antica, Sant'Orso e biglietto](/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto).
 
 *Orari, prezzi e regole di accesso sono letti sulle fonti ufficiali indicate e verificati il 10 dicembre 2026: cambiano durante l'anno, con gli spettacoli e con gli eventi, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari dell'Arena per dicembre 2026 (la scheda ministeriale è del 2022), il prezzo del biglietto della Torre dei Lamberti, orari e prezzi di chiese, Arche Scaligere e funicolare di Castel San Pietro, i prezzi dei bus e il tempo a piedi tra le singole tappe.*

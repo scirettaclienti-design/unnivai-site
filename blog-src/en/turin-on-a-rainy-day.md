@@ -3,7 +3,7 @@ id: torino-musei-e-caffe-storici-con-la-pioggia
 title: What to do in Turin when it rains: museums and cafés
 description: A rainy day in Turin: Egyptian Museum, Royal Museums, the Mole and historic cafés, with opening hours, closing days and prices from official sites.
 date: 2026-11-06
-updated: 2026-11-19
+updated: 2026-12-24
 category: Turin
 cover: Torino
 tags: Rain, Museums, Historic cafés
@@ -120,5 +120,7 @@ The problem with rain is not the rain: it is having to rebuild the programme fro
 **Read next:** Another day built around museum opening hours, in Rome: [what to see in Rome besides the Colosseum](/blog/rome-beyond-the-colosseum).
 
 **Read next:** Another itinerary built around historic cafés and a weather plan B, in Friuli Venezia Giulia: [One day in Trieste: cafés, Opicina tram and bora plan B](/blog/one-day-in-trieste).
+
+**Read next:** Another north-western city, in the Aosta Valley, with a day built on opening hours and a combined ticket: [What to see in Aosta in one day: Roman sites, ticket, hours](/blog/one-day-in-aosta-roman-sites-and-sant-orso).
 
 *Verification note. Data read on 6 November 2026 on the pages listed in the sources: the official websites of the Egyptian Museum, the National Museum of Cinema, the Royal Museums and Turismo Torino, the Caffè Al Bicerin page and the Musei di Torino portal. Where sources disagree (the Egyptian Museum ticket price, the time at which Mole lift tickets are released) we say so. We did not verify opening hours or prices of the historic cafés, walking distances between museums, or how the panoramic lift works in the rain. Prices as indicative averages: hours, closing days and bookings change, so always check official information before you set out.*

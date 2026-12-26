@@ -758,5 +758,29 @@
   "url": "https://commons.wikimedia.org/wiki/File:Monreale,_Chiostro_dei_Benedettini_(01).jpg",
   "w": 1400,
   "h": 1050
+ },
+ "aosta-teatro": {
+  "file": "File:Teatro romano di Aosta 01.jpg",
+  "artist": "Rodelar",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Teatro_romano_di_Aosta_01.jpg",
+  "w": 1288,
+  "h": 970
+ },
+ "aosta-chiostro-sant-orso": {
+  "file": "File:Aosta Collegiata di Sant'Orso Chiostro Romanico 2.jpg",
+  "artist": "Zairon",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aosta_Collegiata_di_Sant%27Orso_Chiostro_Romanico_2.jpg",
+  "w": 1400,
+  "h": 995
+ },
+ "aosta-arco-augusto": {
+  "file": "File:Aosta - Arco di Augusto.jpg",
+  "artist": "Vinpao",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aosta_-_Arco_di_Augusto.jpg",
+  "w": 1400,
+  "h": 933
  }
 }

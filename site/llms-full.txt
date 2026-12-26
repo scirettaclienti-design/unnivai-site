@@ -37,7 +37,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
-- [What to see in Aosta in one day: Roman sites, ticket, hours](https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso): One day in Aosta: Arch of Augustus, Roman Theatre, Cryptoporticus, museum and Sant'Orso cloister, with the 10 € combined ticket and winter hours.
+- [Is one day enough in Aosta? Roman sites, ticket, hours](https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso): One day in Aosta: Arch of Augustus, Roman Theatre, Cryptoporticus, museum and Sant'Orso cloister, with the 10 € combined ticket and winter hours.
 - [Palermo in 2 days: Norman sites, Monreale and hours](https://unnivai.com/en/blog/palermo-in-2-days-norman-sites-monreale-and-hours): Two days in Palermo: Norman Palace, Palatine Chapel, Cathedral and Monreale in a workable order, with hours and prices from official pages.
 - [Abruzzo in 3 days: national park, castle and arrosticini](https://unnivai.com/en/blog/abruzzo-parks-villages-and-arrosticini): Three days in inland Abruzzo: the National Park, Rocca Calascio and Campo Imperatore, with December 2026 hours and what to know about arrosticini.
 - [Is one day enough in Verona? Arena, Juliet's House, booking](https://unnivai.com/en/blog/one-day-in-verona): One day in Verona: Arena, Piazza delle Erbe, Lamberti Tower, Castelvecchio, Juliet's House booking rules and whether the Verona Card pays off.
@@ -82,7 +82,7 @@
 # Aosta in un giorno: Roma antica, Sant'Orso e biglietto
 URL: https://unnivai.com/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto
 Language: it
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 Aosta si visita bene in un giorno perché la città romana è rimasta compatta: arco di trionfo, porta, teatro e foro si trovano dentro un perimetro che si cammina senza mezzi, e Sant'Orso, il pezzo medievale più bello, è a pochi passi. La difficoltà è un'altra: gli orari invernali, la pausa tra le 13 e le 14 e un biglietto cumulativo che non va sprecato. Qui mettiamo in ordine una giornata realistica con i dati letti sulle pagine ufficiali, e scriviamo dove le fonti non coincidono.
 
@@ -108,7 +108,9 @@ Aosta fu conquistata da Roma ai tempi di Augusto e rinominata Augusta Praetoria,
 
 Come ci si arriva e come si gira#
 
-Non abbiamo letto una pagina ufficiale con i collegamenti ferroviari o gli orari dei bus per Aosta, quindi non li riportiamo. Quello che sappiamo è come si cammina: il percorso classico del centro storico romano e medievale, descritto da LoveVda come itinerario a piedi, è di circa 4 km e vale mezza giornata. La stessa pagina ne indica uno più breve di circa 2 km dedicato ai luoghi di culto. Per la nostra giornata non servono mezzi: l'unico sito fuori dal centro è l'Area megalitica, che qui lasciamo come estensione.
+Il dato che cambia di più, a fine dicembre 2026, è il treno. LoveVda scrive che Aosta ha collegamenti diretti, senza cambi, con Torino Porta Nuova e Porta Susa: oltre 20 corse al giorno e meno di 120 minuti di viaggio. Da Milano si arriva in circa 180 minuti con un cambio a Chivasso. La stazione, sempre secondo LoveVda, è vicina al centro storico e alla cabinovia per Pila. C'è però un avviso: per lavori di elettrificazione, fino al 10 gennaio 2027 il servizio ferroviario tra Ivrea e Aosta è sospeso e sostituito da bus. La pagina descrive i tempi del servizio ordinario, quindi con i bus sostitutivi controlla l'orario prima di partire e lascia un margine in più. Non abbiamo letto una pagina con gli orari dei bus di linea né i tempi di viaggio con i sostitutivi, e non li riportiamo.
+
+A piedi, il percorso classico del centro storico romano e medievale, descritto da LoveVda come itinerario, è di circa 4 km e vale mezza giornata. La stessa pagina ne indica uno più breve, di circa 2 km, dedicato ai luoghi di culto. Per la nostra giornata non servono mezzi: l'unico sito fuori dal centro è l'Area megalitica, che qui lasciamo come estensione.
 
 Arco di Augusto, ponte romano e Porta Pretoria#
 
@@ -116,6 +118,7 @@ La prima cosa che si vede entrando in città è l'Arco di Augusto, costruito nel
 
 Da qui, lungo via Sant'Anselmo, si arriva alla Porta Pretoria, giunta integra fino a oggi e costruita negli stessi anni dell'arco. Ha tre aperture, una centrale per i carri e due laterali per i pedoni, ed era formata da due cortine di mura separate da un cortile che serviva da piazza d'armi. Sulla facciata orientale restano tracce delle lastre di marmo del rivestimento. In epoca medievale sulla sommità c'era una cappella dedicata alla Santissima Trinità, demolita nel 1926. Sono soste da quindici minuti ciascuna, all'aperto e senza biglietto.
 
+L'Arco di Augusto di Aosta, costruito nel 25 a.C., oggi su una rotonda all'ingresso del centro Foto: Vinpao, CC BY-SA 4.0, Wikimedia Commons
 Teatro romano: l'unica facciata rimasta#
 
 A pochi passi dalla Porta Pretoria si alza la facciata del Teatro romano, alta 22 metri e alleggerita da tre ordini di arcate e finestre di forme diverse. Il depliant di LoveVda precisa che rimane intatta solo la facciata meridionale, in blocchi di puddinga, lunga in origine più di 60 metri, con lati corti di 38. La cavea, la parte a semicerchio per il pubblico, si riconosce ancora; Italia.it dice che le gradinate potevano ospitare fino a 3 o 4 mila spettatori, ma ne restano solo quelle vicino all'orchestra. Il teatro non è contemporaneo alla fondazione della città: fu costruito alcuni decenni dopo, in età giulio-claudia.
@@ -126,6 +129,12 @@ Criptoportico forense: il mistero sotto la Cattedrale#
 
 Davanti all'ingresso della Cattedrale, in piazza Giovanni XXIII, si entra dal giardino al Criptoportico forense, una struttura semisotterranea costruita tra la fine del I secolo a.C. e l'inizio del I secolo d.C. per delimitare l'area sacra del Foro. La funzione originale è ancora, per Italia.it, un enigma per gli archeologi: si ritiene che sostenesse i porticati dei due templi dedicati al culto imperiale e a Giove, Giunone e Minerva. Qui le fonti discordano sul numero di corridoi: Italia.it parla di tre doppi corridoi con volte a botte, il depliant ufficiale di LoveVda di due gallerie parallele. Noi non lo abbiamo contato: ti basta sapere che è una sosta al coperto, illuminata da finestrelle strombate.
 
+Cattedrale di Santa Maria Assunta: orari e cosa si paga#
+
+La Cattedrale è in piazza Giovanni XXIII, accanto al Criptoportico, e per LoveVda sorge nella parte meridionale dell'antica area sacra del Foro. Gli orari letti sulla pagina di LoveVda sono: lunedì, martedì, giovedì e venerdì dalle 8 alle 12 e dalle 15 alle 19; mercoledì, sabato e domenica dalle 8 alle 19. L'ingresso in chiesa è gratuito. La visita agli affreschi ottoniani, al Museo del Tesoro e al chiostro costa 5 €; il solo Museo del Tesoro 4 €. Le visite guidate a affreschi, tesoro, mosaici e scavi paleocristiani sono indicate dall'11 luglio al 6 settembre 2026, tutti i giorni dalle 15 alle 17:30: in inverno non risultano. Per altri orari la pagina rimanda a una mail della Cattedrale. Non abbiamo trovato la data di aggiornamento di quella pagina, quindi tratta gli orari come indicativi.
+
+Cosa si vede: una facciata composta da un atrio cinquecentesco in terracotta, con statue e affreschi sulla vita della Vergine, e da un fronte neoclassico aggiunto nel 1848; dentro, due mosaici pavimentali del XII e del XIV secolo nel coro, un coro ligneo con due ordini di stalli scolpiti intorno al 1460 e una cripta dell'XI secolo. Il Museo del Tesoro, nel deambulatorio, raccoglie arte valdostana dal XIII al XVIII secolo.
+
 Museo archeologico regionale (MAR): cosa c'è e quando va fatto#
 
 Il MAR è in piazza Roncas 12, in un edificio che nasce da una delle quattro porte della città romana e che nei secoli è stato casa forte, monastero e caserma. La pagina di Valle d'Aosta Heritage ricorda che il museo è stato aperto ufficialmente al pubblico il 15 ottobre 2004. Il percorso è tematico-cronologico con ricostruzioni e supporti multimediali, ci sono due collezioni (numismatica; reperti egiziani e mesopotamici) e nel sottosuolo si vedono importanti resti romani. Travel365 lo colloca a circa 10 minuti a piedi dal pieno centro storico; è un dato non datato, quindi usalo come ordine di grandezza.
@@ -134,19 +143,20 @@ Gli orari, sulla pagina ufficiale della Regione, sono 10-13 e 14-18 da ottobre a
 
 Il biglietto cumulativo: quanto costa e cosa copre#
 
-La pagina della Regione indica un biglietto cumulativo da 10 € intero e 8 € ridotto, con un ingresso a ciascuno dei siti: Teatro romano, Criptoportico forense, chiesa paleocristiana di San Lorenzo, MAR e Area megalitica. La biglietteria regionale lo chiama "Aosta Archeologica", precisa che per San Lorenzo non c'è cassa propria e che mostrando il cumulativo si ha una riduzione al Museo dell'Area megalitica. Una guida turistica locale aggiunge che vale sei mesi dall'emissione.
+La pagina della Regione indica un biglietto cumulativo da 10 € intero e 8 € ridotto, con un ingresso a ciascuno dei siti: Teatro romano, Criptoportico forense, chiesa paleocristiana di San Lorenzo, MAR e Area megalitica. Un dettaglio di nome: la pagina della Regione elenca l'Area megalitica, la guida locale elenca il MegaMuseo (che descrive come Museo archeologico contemporaneo, aperto dalle 10 alle 18 e chiuso il lunedì); noi li trattiamo come lo stesso sito, ma nessuna delle due pagine lo dice in modo esplicito. La biglietteria regionale lo chiama "Aosta Archeologica", precisa che per San Lorenzo non c'è cassa propria e che mostrando il cumulativo si ha una riduzione al Museo dell'Area megalitica. Una guida turistica locale aggiunge che vale sei mesi dall'emissione.
 
-Sulle riduzioni le fonti discordano, e lo scriviamo. La pagina della Regione indica la gratuità da 0 a 25 anni compiuti; la guida locale, i bambini e ragazzi fino a 18 anni, con 3 € per i giovani da 19 a 25. Un vecchio articolo di viaggio dava 7 € per singolo sito: è un'informazione superata. Se hai meno di 26 anni, chiedi alla cassa quale regola si applica oggi.
+Sulle riduzioni le fonti discordano, e lo scriviamo. La pagina della Regione indica la gratuità da 0 a 25 anni compiuti; la guida locale, i bambini e ragazzi fino a 18 anni, con 3 € per i giovani da 19 a 25. Un vecchio articolo di viaggio dava 7 € per singolo sito: è un'informazione superata. Se hai meno di 26 anni, chiedi alla cassa quale regola si applica oggi. Sulla pagina della Regione sono gratuiti anche i possessori dell'Abbonamento Musei; la guida locale parla del circuito Musei Piemonte e Lombardia.
 
 Sant'Orso: collegiata, chiostro e visita guidata#
 
 Sant'Orso è il pezzo medievale della giornata. Il complesso comprende, secondo il Comune di Aosta, la collegiata con il chiostro romanico, il Priorato e la basilica paleocristiana; nel sottotetto della chiesa ci sono affreschi ottoniani. Il chiostro ha quaranta capitelli istoriati, una scelta rara in Italia, con scene dell'Antico e del Nuovo Testamento e anche racconti popolari come la favola della volpe e della cicogna. Sulla datazione le fonti si discostano: LoveVda indica un impianto del 1132, il Comune la metà del XII secolo. Il campanile romanico è alto 46 metri secondo il Comune. Il Priorato, trasformato dal priore Georges de Challant tra il 1470 e il 1500, è in cotto, un materiale insolito in Valle d'Aosta. Davanti al complesso c'è il tiglio di Sant'Orso, piantato tra il 1530 e il 1550 e monumento nazionale dal 1924.
 
-Gli orari li ha letti LoveVda: la collegiata è aperta tutti i giorni dalle 9 alle 18; il chiostro da novembre a febbraio dalle 9 alle 17, a marzo e fino al 2 novembre dalle 9 alle 18, da aprile a settembre fino alle 19. La chiesa è gratis, il chiostro costa 2 € (1 € per i minori). Da novembre a marzo la visita guidata a chiostro, affreschi del sottotetto e cappella del Priorato parte alle 11 e alle 15 e costa 10 € (5 € ridotto): per informazioni c'è l'associazione Mirabilia, indicata sulla stessa pagina. Il complesso è chiuso il 25 dicembre. Sotto la parrocchiale, in via Sant'Orso, si visita anche la chiesa paleocristiana di San Lorenzo, cruciforme e datata alla prima metà del V secolo, con le sepolture dei primi vescovi.
+Il chiostro romanico di Sant'Orso ad Aosta, con il pozzo al centro del giardino Foto: Zairon, CC BY-SA 4.0, Wikimedia Commons
+Gli orari li ha letti LoveVda: la collegiata è aperta tutti i giorni dalle 9 alle 18; il chiostro da novembre a febbraio dalle 9 alle 17, a marzo e fino al 2 novembre dalle 9 alle 18, da aprile a settembre fino alle 19. La chiesa è gratis, il chiostro costa 2 € (1 € per i minori). Dal 3 novembre a marzo la visita guidata a chiostro, affreschi del sottotetto e cappella del Priorato parte alle 11 e alle 15 (da aprile al 2 novembre alle 11 e alle 16) e costa 10 € (5 € ridotto, anche con l'Abbonamento Musei Piemonte Valle d'Aosta o Lombardia Valle d'Aosta; sotto i 6 anni gratis): per informazioni c'è l'associazione Mirabilia, indicata sulla stessa pagina. Il complesso è chiuso il 25 dicembre. Nella chiesa LoveVda segnala anche il coro ligneo quattrocentesco, l'antica cripta e un ciclo di affreschi dell'XI secolo nel sottotetto, visibile con la visita guidata. Sotto la parrocchiale, in via Sant'Orso, si visita anche la chiesa paleocristiana di San Lorenzo, cruciforme e datata alla prima metà del V secolo, con le sepolture dei primi vescovi.
 
 Quanto spendere#
 
-Con il cumulativo da 10 € e il chiostro di Sant'Orso a 2 € la giornata fa circa 12 € di ingressi; con la visita guidata di Sant'Orso al posto del chiostro libero arrivi a circa 20 €. Sono medie indicative, senza pranzo né trasporti.
+Con il cumulativo da 10 € e il chiostro di Sant'Orso a 2 € la giornata fa circa 12 € di ingressi; con la visita guidata di Sant'Orso al posto del chiostro libero arrivi a circa 20 €; se aggiungi affreschi, tesoro e chiostro della Cattedrale (5 €) il totale sale a circa 25 €. Sono medie indicative, senza pranzo né trasporti.
 
 Errori comuni ad Aosta#
 
@@ -155,15 +165,30 @@ Lasciare il Teatro romano o il Criptoportico dopo le 17 d'inverno.
 Pagare ogni sito a parte: con il cumulativo hai un ingresso in ciascuno.
 Contare sul chiostro dopo le 17 da novembre a febbraio.
 Presentarsi il 25 dicembre o il 1° gennaio: i siti archeologici sono chiusi; il MegaMuseo, secondo la guida locale, apre il pomeriggio del 1° gennaio.
+Dare per scontato il treno diretto da Torino: fino al 10 gennaio 2027 tra Ivrea e Aosta ci sono bus sostitutivi.
+Contare sul lunedì senza controllare: la guida locale segnala aperture speciali il 28 dicembre e il 4 gennaio, il MegaMuseo è chiuso il lunedì.
+
+Aosta tra Natale e Capodanno 2026-27: cosa cambia#
+
+Sono le date in cui questo articolo è più utile e le fonti si completano a vicenda. La Regione indica solo la chiusura del MAR il 25 dicembre e il 1° gennaio. La guida locale, nella pagina aggiornata il 23 dicembre 2026, aggiunge che tutti i siti sono chiusi in quei due giorni, con l'eccezione del MegaMuseo, aperto il 1° gennaio dalle 13 alle 18, e che durante le vacanze di Natale 2026-27 i siti archeologici sono aperti anche lunedì 28 dicembre e lunedì 4 gennaio. Sant'Orso è chiuso il 25 dicembre secondo LoveVda. Non abbiamo trovato una pagina ufficiale con il calendario completo delle feste: per un giorno preciso conferma con la Regione o con l'ufficio turistico.
+
+Le domande che ci si fa davvero#
+
+Serve prenotare? Nelle pagine lette non c'è un obbligo di prenotazione per i siti romani: il biglietto si compra alla cassa del primo sito. Per la visita guidata di Sant'Orso LoveVda indica un contatto telefonico dell'associazione Mirabilia, ma non una prenotazione obbligatoria.
+
+Si può fare tutto con un solo biglietto? No: il cumulativo copre i siti archeologici regionali; chiostro e visita guidata di Sant'Orso, e la visita della Cattedrale con affreschi e tesoro, sono a parte.
+
+Meglio di mattina o di pomeriggio? I siti romani chiudono prima del MAR, quindi la mattina serve a loro e il pomeriggio al museo e a Sant'Orso. La pausa delle 13-14 vale per i siti archeologici regionali.
+
+Dove si compra il biglietto? Alla cassa del primo sito; se la biglietteria del MAR è fuori servizio, Valle d'Aosta Heritage indica Criptoportico e Teatro romano.
 
 Piano B se piove o se hai poco tempo#
 
-Con la pioggia metti in testa le soste al coperto: Criptoportico, MAR e San Lorenzo, poi la collegiata. Il Teatro romano ha la facciata all'aperto: lascialo a un momento asciutto. Se hai solo mezza giornata, fai Arco, Porta Pretoria, Teatro e Sant'Orso: sono le soste più riconoscibili. Per un altro itinerario archeologico da pianificare sul biglietto, vedi Siracusa oltre Ortigia.
+Con la pioggia metti in testa le soste al coperto: Criptoportico, MAR e San Lorenzo, poi la collegiata e la Cattedrale. Il Teatro romano ha la facciata all'aperto: lascialo a un momento asciutto. Se hai solo mezza giornata, fai Arco, Porta Pretoria, Teatro e Sant'Orso: sono le soste più riconoscibili. Per un altro itinerario archeologico da pianificare sul biglietto, vedi Siracusa oltre Ortigia.
 
 Cosa lasciare fuori#
 
-L'Area megalitica (MegaMuseo): è inclusa nel cumulativo ma è fuori dal centro; non abbiamo letto una pagina ufficiale con il suo orario.
-La Cattedrale: non abbiamo verificato gli orari di visita.
+L'Area megalitica (MegaMuseo): è inclusa nel cumulativo ma è fuori dal centro; l'orario (10-18, chiuso il lunedì) è della guida locale, non di una pagina ufficiale.
 Ristoranti e locali: non indichiamo nomi perché non li abbiamo verificati.
 Villa romana della Consolata e area funeraria fuori Porta Decumana: Travel365 le indica con orari ridotti o su prenotazione, ma la pagina non è datata.
 
@@ -171,7 +196,7 @@ Se hai un altro giorno#
 
 Per un'altra città del Nord-Ovest da girare tra musei e caffè storici, leggi Torino con la pioggia. UNNIVAI serve a riscrivere una giornata così quando cambiano l'orario, il meteo o l'energia: se ti interessa, entra tra i primi utenti.
 
-Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati il 24 dicembre 2026: cambiano durante l'anno e con le festività, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari della Cattedrale e dell'Area megalitica su pagine ufficiali, i collegamenti ferroviari e dei bus per Aosta, i tempi a piedi tra i singoli siti, locali e ristoranti; le foto dell'articolo non sono state aggiunte in questa edizione.
+Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati il 26 dicembre 2026: cambiano durante l'anno e con le festività, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato: la data di aggiornamento della pagina degli orari della Cattedrale, l'orario dell'Area megalitica su una pagina ufficiale, gli orari dei bus (anche sostitutivi) per Aosta, i tempi a piedi tra i singoli siti, locali e ristoranti. Le foto vengono da Wikimedia Commons con licenza CC BY-SA e sono citate nei crediti.
 
 
 # Palermo in due giorni: itinerario arabo-normanno
@@ -3149,14 +3174,14 @@ Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
 
 
-# What to see in Aosta in one day: Roman sites, ticket, hours
+# Is one day enough in Aosta? Roman sites, ticket, hours
 URL: https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso
 Language: en
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 Aosta works in a single day because the Roman town stayed compact: triumphal arch, gate, theatre and forum sit inside a perimeter you walk without transport, and Sant'Orso, the best medieval piece, is a few steps away. The real difficulty is different: winter hours, the 1 pm to 2 pm break and a combined ticket you should not waste. Here is a realistic day with data read on official pages, and where sources do not agree we say so.
 
-In short. Is one day enough in Aosta? Yes: five stops carry it. The Arch of Augustus and Porta Pretoria (outdoors, free), the Roman Theatre and the Forum Cryptoporticus, the Regional Archaeological Museum and, in the afternoon, Sant'Orso. The "Aosta Archeologica" combined ticket costs 10 € full price and gives one entry to each archaeological site; in winter, finish the Roman sites by 5 pm and leave Sant'Orso for last.
+In short. Is one day enough in Aosta, and what do you need to book or buy? Yes, one day is enough: five stops carry it. The Arch of Augustus and Porta Pretoria (outdoors, free), the Roman Theatre and the Forum Cryptoporticus, the Regional Archaeological Museum and, in the afternoon, Sant'Orso. The "Aosta Archeologica" combined ticket costs 10 € full price and gives one entry to each archaeological site; in winter, finish the Roman sites by 5 pm and leave Sant'Orso for last.
 
 Early morningArch of Augustus and the Roman bridgeOutdoors, no ticket; this is where you enter the town.
 
@@ -3178,7 +3203,9 @@ Aosta was taken by Rome in the time of Augustus and renamed Augusta Praetoria, a
 
 Getting there and getting around#
 
-We did not read an official page with rail connections or bus timetables for Aosta, so we do not quote them. What we do know is how you walk it: the classic walk of the Roman and medieval centre, described by LoveVda as a walking route, is about 4 km and takes half a day. The same page lists a shorter route of about 2 km on places of worship. You need no transport for our day: the only site outside the centre is the Megalithic Area, which we leave as an extension.
+The fact that changes most in late December 2026 is the train. LoveVda says Aosta has direct trains, with no change, to Turin Porta Nuova and Porta Susa: more than 20 trips a day and under 120 minutes. From Milan you arrive in about 180 minutes with a change at Chivasso. The station, according to LoveVda, is close to the old town and to the gondola for Pila. There is a warning, though: because of electrification works, until 10 January 2027 rail service between Ivrea and Aosta is suspended and replaced by buses. The page describes the ordinary timings, so with the replacement buses check the timetable before you leave and allow extra time. We did not read a page with scheduled bus timetables or journey times with the replacement service, so we do not quote them.
+
+On foot, the classic walk of the Roman and medieval centre, described by LoveVda as a walking route, is about 4 km and takes half a day. The same page lists a shorter route of about 2 km on places of worship. You need no transport for our day: the only site outside the centre is the Megalithic Area, which we leave as an extension.
 
 Arch of Augustus, Roman bridge and Porta Pretoria#
 
@@ -3186,6 +3213,7 @@ The first thing you see on entering the town is the Arch of Augustus, built in 2
 
 From here, along via Sant'Anselmo, you reach Porta Pretoria, which has come down intact and was built in the same years as the arch. It has three openings, a central one for carts and two side ones for pedestrians, and was made of two wall curtains separated by a courtyard used as a parade ground. On the eastern face you can still see traces of the marble cladding. In the Middle Ages there was a chapel to the Holy Trinity on top, demolished in 1926. These are fifteen-minute stops, outdoors and without a ticket.
 
+The Arch of Augustus in Aosta, built in 25 BC and now on a roundabout at the entrance to the old town Photo: Vinpao, CC BY-SA 4.0, Wikimedia Commons
 Roman Theatre: the one surviving facade#
 
 A few steps from Porta Pretoria rises the facade of the Roman Theatre, 22 metres high and lightened by three orders of arches and windows of different shapes. The LoveVda leaflet specifies that only the south facade survives intact, in puddingstone blocks, originally over 60 metres long with short sides of 38. The cavea, the semicircle for the audience, is still recognisable; Italia.it says the seating could hold 3,000 to 4,000 spectators, but only the tiers near the orchestra remain. The theatre is not contemporary with the founding of the town: it was built a few decades later, in the Julio-Claudian period.
@@ -3196,6 +3224,12 @@ Forum Cryptoporticus: the mystery under the Cathedral#
 
 Opposite the Cathedral entrance, in piazza Giovanni XXIII, you enter from the garden the Forum Cryptoporticus, a semi-underground structure built between the late first century BC and the early first century AD to bound the sacred area of the Forum. Its original function is still, for Italia.it, a puzzle for archaeologists: it is thought to have supported the porticoes of the two temples, one to the imperial cult and one to Jupiter, Juno and Minerva. Sources disagree here on the number of corridors: Italia.it speaks of three double corridors with barrel vaults, the official LoveVda leaflet of two parallel galleries. We did not count them: all you need to know is that it is an indoor stop, lit by splayed windows.
 
+Santa Maria Assunta Cathedral: hours and what you pay#
+
+The Cathedral is in piazza Giovanni XXIII, next to the Cryptoporticus, and LoveVda places it on the southern part of the old sacred area of the Forum. The hours on the LoveVda page are: Monday, Tuesday, Thursday and Friday 8 am to 12 noon and 3 pm to 7 pm; Wednesday, Saturday and Sunday 8 am to 7 pm. Entering the church is free. The visit to the Ottonian frescoes, the Treasure Museum and the cloister costs 5 €; the Treasure Museum alone 4 €. The guided tours of frescoes, treasure, mosaics and early Christian excavations are listed from 11 July to 6 September 2026, daily from 3 pm to 5:30 pm: they do not appear for winter. For other times the page points to an email address of the Cathedral. We could not find an update date for that page, so treat the hours as indicative.
+
+What you see: a facade made of a sixteenth-century terracotta atrium, with statues and frescoes on the life of the Virgin, and a neo-classical front added in 1848; inside, two floor mosaics from the twelfth and fourteenth centuries in the choir, a wooden choir with two tiers of seats carved around 1460 and an eleventh-century crypt. The Treasure Museum, in the ambulatory, gathers Aosta Valley art from the thirteenth to the eighteenth century.
+
 Regional Archaeological Museum (MAR): what it holds and when to go#
 
 The MAR is at piazza Roncas 12, in a building that began as one of the four gates of the Roman town and has been a fortified house, a monastery and a barracks. The Valle d'Aosta Heritage page says the museum officially opened to the public on 15 October 2004. The route is thematic and chronological with reconstructions and multimedia, there are two collections (coins; Egyptian and Mesopotamian finds) and in the basement you can see important Roman remains. Travel365 places it about 10 minutes on foot from the heart of the old town; the figure is undated, so use it as an order of magnitude.
@@ -3204,19 +3238,20 @@ The hours on the Region's official page are 10 am to 1 pm and 2 pm to 6 pm from 
 
 The combined ticket: price and what it covers#
 
-The Region's page lists a combined ticket at 10 € full price and 8 € reduced, with one entry to each of these sites: Roman Theatre, Forum Cryptoporticus, early Christian church of San Lorenzo, MAR and Megalithic Area. The regional ticket office calls it "Aosta Archeologica", notes that San Lorenzo has no box office of its own and that showing the combined ticket gives a reduction at the Megalithic Area museum. A local tourist guide adds that it is valid for six months from issue.
+The Region's page lists a combined ticket at 10 € full price and 8 € reduced, with one entry to each of these sites: Roman Theatre, Forum Cryptoporticus, early Christian church of San Lorenzo, MAR and Megalithic Area. One detail on names: the Region's page lists the Megalithic Area, the local guide lists the MegaMuseo (which it describes as a contemporary archaeological museum, open 10 am to 6 pm and closed on Mondays); we treat them as the same site, but neither page says so explicitly. The regional ticket office calls it "Aosta Archeologica", notes that San Lorenzo has no box office of its own and that showing the combined ticket gives a reduction at the Megalithic Area museum. A local tourist guide adds that it is valid for six months from issue.
 
-On concessions the sources disagree, and we say so. The Region's page lists free admission from 0 to 25 years; the local guide says children and young people up to 18, with 3 € for ages 19 to 25. An old travel article gave 7 € per site: that information is out of date. If you are under 26, ask at the desk which rule applies today.
+On concessions the sources disagree, and we say so. The Region's page lists free admission from 0 to 25 years; the local guide says children and young people up to 18, with 3 € for ages 19 to 25. An old travel article gave 7 € per site: that information is out of date. If you are under 26, ask at the desk which rule applies today. The Region's page also lists Abbonamento Musei holders as free; the local guide mentions the Musei Piemonte and Lombardia pass.
 
 Sant'Orso: collegiate church, cloister and guided visit#
 
 Sant'Orso is the medieval piece of the day. The complex includes, according to the City of Aosta, the collegiate church with the Romanesque cloister, the Priory and the early Christian basilica; in the church attic there are Ottonian frescoes. The cloister has forty historiated capitals, a rare choice in Italy, with scenes from the Old and New Testaments and also popular tales such as the fable of the fox and the stork. On dating the sources differ: LoveVda gives a layout of 1132, the City the mid-twelfth century. The Romanesque bell tower is 46 metres high according to the City. The Priory, transformed by prior Georges de Challant between 1470 and 1500, is built of terracotta, an unusual material in the Aosta Valley. In front of the complex stands the Sant'Orso lime tree, planted between 1530 and 1550 and a national monument since 1924.
 
-LoveVda gives the hours: the collegiate church is open every day from 9 am to 6 pm; the cloister from November to February 9 am to 5 pm, in March and until 2 November 9 am to 6 pm, from April to September until 7 pm. The church is free, the cloister costs 2 € (1 € for minors). From November to March the guided visit of the cloister, attic frescoes and Priory chapel runs at 11 am and 3 pm and costs 10 € (5 € reduced): for information, the Mirabilia association is listed on the same page. The complex is closed on 25 December. Under the parish church, in via Sant'Orso, you can also visit the early Christian church of San Lorenzo, cruciform and dated to the first half of the fifth century, with the tombs of the first bishops.
+The Romanesque cloister of Sant'Orso in Aosta, with the well in the middle of the garden Photo: Zairon, CC BY-SA 4.0, Wikimedia Commons
+LoveVda gives the hours: the collegiate church is open every day from 9 am to 6 pm; the cloister from November to February 9 am to 5 pm, in March and until 2 November 9 am to 6 pm, from April to September until 7 pm. The church is free, the cloister costs 2 € (1 € for minors). From 3 November to March the guided visit of the cloister, attic frescoes and Priory chapel runs at 11 am and 3 pm (from April to 2 November at 11 am and 4 pm) and costs 10 € (5 € reduced, also with the Abbonamento Musei Piemonte Valle d'Aosta or Lombardia Valle d'Aosta card; free under 6): for information, the Mirabilia association is listed on the same page. The complex is closed on 25 December. In the church LoveVda also points out the fifteenth-century wooden choir, the old crypt and a cycle of eleventh-century frescoes in the attic, seen with the guided visit. Under the parish church, in via Sant'Orso, you can also visit the early Christian church of San Lorenzo, cruciform and dated to the first half of the fifth century, with the tombs of the first bishops.
 
 How much to budget#
 
-With the 10 € combined ticket and the 2 € Sant'Orso cloister the day comes to about 12 € in admissions; with the guided Sant'Orso visit instead of the self-guided cloister you reach about 20 €. These are indicative averages, without lunch or transport.
+With the 10 € combined ticket and the 2 € Sant'Orso cloister the day comes to about 12 € in admissions; with the guided Sant'Orso visit instead of the self-guided cloister you reach about 20 €; add the Cathedral's frescoes, treasure and cloister (5 €) and the total rises to about 25 €. These are indicative averages, without lunch or transport.
 
 Common mistakes in Aosta#
 
@@ -3225,15 +3260,30 @@ Leaving the Roman Theatre or the Cryptoporticus until after 5 pm in winter.
 Paying each site separately: with the combined ticket you have one entry to each.
 Counting on the cloister after 5 pm from November to February.
 Turning up on 25 December or 1 January: the archaeological sites are closed; the MegaMuseo, according to the local guide, opens on the afternoon of 1 January.
+Assuming the direct train from Turin: until 10 January 2027 there are replacement buses between Ivrea and Aosta.
+Counting on a Monday without checking: the local guide lists special openings on 28 December and 4 January, and the MegaMuseo is closed on Mondays.
+
+Aosta between Christmas and New Year 2026-27: what changes#
+
+These are the dates when this article is most useful, and the sources complete each other. The Region lists only the MAR closing on 25 December and 1 January. The local guide, on a page updated on 23 December 2026, adds that all sites are closed on those two days, except the MegaMuseo, open on 1 January from 1 pm to 6 pm, and that over the 2026-27 Christmas holidays the archaeological sites are also open on Monday 28 December and Monday 4 January. Sant'Orso is closed on 25 December according to LoveVda. We found no official page with the full holiday calendar: for a specific day, confirm with the Region or the tourist office.
+
+The questions people actually ask#
+
+Do I need to book? The pages we read give no booking requirement for the Roman sites: you buy the ticket at the first site's desk. For the guided visit of Sant'Orso, LoveVda lists a phone contact for the Mirabilia association but not a compulsory booking.
+
+Does one ticket cover everything? No: the combined ticket covers the regional archaeological sites; the Sant'Orso cloister and guided visit, and the Cathedral's frescoes and treasure, are separate.
+
+Morning or afternoon? The Roman sites close before the MAR, so use the morning for them and the afternoon for the museum and Sant'Orso. The 1 pm to 2 pm break applies to the regional archaeological sites.
+
+Where do I buy the ticket? At the first site's desk; if the MAR box office is out of service, Valle d'Aosta Heritage says to use the Cryptoporticus or the Roman Theatre.
 
 Plan B if it rains or you are short of time#
 
-In rain, put the indoor stops first: the Cryptoporticus, the MAR and San Lorenzo, then the collegiate church. The Roman Theatre has an open-air facade: leave it for a dry moment. With only half a day, do the Arch, Porta Pretoria, the Theatre and Sant'Orso: they are the most recognisable stops. For another archaeology day planned around a ticket, see Syracuse beyond Ortigia.
+In rain, put the indoor stops first: the Cryptoporticus, the MAR and San Lorenzo, then the collegiate church and the Cathedral. The Roman Theatre has an open-air facade: leave it for a dry moment. With only half a day, do the Arch, Porta Pretoria, the Theatre and Sant'Orso: they are the most recognisable stops. For another archaeology day planned around a ticket, see Syracuse beyond Ortigia.
 
 What to leave out#
 
-The Megalithic Area (MegaMuseo): it is included in the combined ticket but is outside the centre; we did not read an official page with its hours.
-The Cathedral: we did not verify visiting hours.
+The Megalithic Area (MegaMuseo): it is included in the combined ticket but is outside the centre; the hours (10 am to 6 pm, closed Monday) come from the local guide, not an official page.
 Restaurants and bars: we name none because we have not verified them.
 The Consolata Roman villa and the burial area outside Porta Decumana: Travel365 lists them with reduced hours or by reservation, but the page is undated.
 
@@ -3241,7 +3291,7 @@ If you have another day#
 
 For another north-western city to walk between museums and historic cafés, read Turin on a rainy day. UNNIVAI is built to rewrite a day like this when the opening hours, the weather or your energy change: if you need it, join the first users.
 
-Hours, prices and access rules were read on the sources listed and checked on 24 December 2026: they change during the year and with holidays, so check before you go. Where two sources disagree we said so. We did not verify the Cathedral's and the Megalithic Area's hours on official pages, rail and bus connections to Aosta, walking times between individual sites, restaurants and bars; photos were not added to this edition.
+Hours, prices and access rules were read on the sources listed and checked on 26 December 2026: they change during the year and with holidays, so check before you go. Where two sources disagree we said so. We did not verify: the update date of the Cathedral hours page, the Megalithic Area's hours on an official page, bus timetables (including the replacement buses) for Aosta, walking times between individual sites, restaurants and bars. The photos come from Wikimedia Commons under CC BY-SA licences and are credited on the page.
 
 
 # Palermo in 2 days: Norman sites, Monreale and hours

@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Valle dei Templi: orari, biglietti e quando andare](https://unnivai.com/blog/valle-dei-templi-agrigento-orari-biglietti-quando-andare): Valle dei Templi di Agrigento: orari e prezzi di fine 2026 letti su pagine aperte, biglietti combinati, Kolymbethra, museo Griffo e dove le fonti discordano.
 - [Aosta in un giorno: Roma antica, Sant'Orso e biglietto](https://unnivai.com/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto): Un giorno ad Aosta tra Arco di Augusto, Teatro romano, museo e chiostro di Sant'Orso, con il biglietto cumulativo da 10 € e gli orari d'inverno.
 - [Palermo in due giorni: itinerario arabo-normanno](https://unnivai.com/blog/palermo-in-due-giorni-itinerario-arabo-normanno): Due giorni a Palermo tra Palazzo dei Normanni, Cappella Palatina, Cattedrale e Monreale, con orari e prezzi letti su pagine ufficiali e fonti discordanti.
 - [Abruzzo: parchi, borghi e arrosticini, cosa vedere](https://unnivai.com/blog/abruzzo-parchi-borghi-e-arrosticini): Tre giorni in Abruzzo tra Parco Nazionale d'Abruzzo, Rocca Calascio e Campo Imperatore, con orari di dicembre 2026 e cosa sapere sugli arrosticini.
@@ -37,6 +38,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Valley of the Temples: hours, tickets, when to go](https://unnivai.com/en/blog/valley-of-the-temples-agrigento-hours-tickets-when-to-go): Valley of the Temples in Agrigento: late-2026 hours and prices read on open pages, combined tickets, Kolymbethra garden, Griffo museum and where sources differ.
 - [Is one day enough in Aosta? Roman sites, ticket, hours](https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso): One day in Aosta: Arch of Augustus, Roman Theatre, Cryptoporticus, museum and Sant'Orso cloister, with the 10 € combined ticket and winter hours.
 - [Palermo in 2 days: Norman sites, Monreale and hours](https://unnivai.com/en/blog/palermo-in-2-days-norman-sites-monreale-and-hours): Two days in Palermo: Norman Palace, Palatine Chapel, Cathedral and Monreale in a workable order, with hours and prices from official pages.
 - [Abruzzo in 3 days: national park, castle and arrosticini](https://unnivai.com/en/blog/abruzzo-parks-villages-and-arrosticini): Three days in inland Abruzzo: the National Park, Rocca Calascio and Campo Imperatore, with December 2026 hours and what to know about arrosticini.
@@ -78,6 +80,102 @@
 - [Sitemap](https://unnivai.com/sitemap.xml)
 
 ---
+
+# Valle dei Templi: orari, biglietti e quando andare
+URL: https://unnivai.com/blog/valle-dei-templi-agrigento-orari-biglietti-quando-andare
+Language: it
+Updated: 2026-12-29
+
+Agrigento si visita soprattutto per i templi greci della Valle. Il problema pratico è un altro: orari e biglietti cambiano da una pagina all'altra, e chi arriva in dicembre con l'orario estivo rischia di sbagliare ora, prezzo e tappe, a cominciare dal giardino. Questa guida mette in ordine ciò che abbiamo letto sulle pagine di UNESCO, CoopCulture, Trenitalia e Italia.it a fine dicembre 2026, e dice con chiarezza dove le fonti non coincidono.
+
+In breve. La Valle dei Templi di Agrigento è aperta tutti i giorni dalle 8:30, con ultimo ingresso alle 19:00 e uscita entro le 20:00. Il biglietto intero costa 14 € (7 € ridotto, gratis la prima domenica del mese); con il Giardino della Kolymbethra si pagano 20 €. In dicembre il giardino chiude alle 16:00: va visto per primo, non a fine giornata.
+
+Mattina, ingressoBiglietteria, Tempio di GiunoneÈ il tempio più a est (Wikivoyage): da qui si procede verso gli altri.
+
+Tarda mattinataTempio della ConcordiaTra i templi dorici meglio conservati, trasformato in chiesa nel VI secolo d.C.
+
+Metà giornataGiardino della KolymbethraIn dicembre ultimo ingresso alle 15:30: non lasciarlo per ultimo.
+
+Primo pomeriggioTempio di Eracle e tomba di TeroneIl più antico dei templi, con la tomba romana poco sotto.
+
+Fine giornataTempio di Zeus Olimpio e DioscuriPoi, se hai tempo, il museo Pietro Griffo per il telamone originale.
+
+ConsiglioIn inverno sbaglia più chi arriva tardi che chi arriva presto. Il parco resta aperto fino a sera, ma il Giardino della Kolymbethra chiude alle 16:00 (ultimo ingresso 15:30) da novembre a dicembre. Mettilo a metà giornata e lascia i templi più lontani al pomeriggio.
+
+Cos'è la Valle dei Templi e perché è un sito UNESCO#
+
+L'UNESCO ha iscritto l'Area archeologica di Agrigento nel 1997, con i criteri (i), (ii), (iii) e (iv). Nella sintesi ufficiale il sito comprende l'antica città-stato greca, dalla Rupe Atenea all'acropoli originaria, la collina sacra con i principali templi dorici e la necropoli fuori le mura. Fondata come colonia greca nel VI secolo a.C., Agrigento divenne una delle principali città del Mediterraneo; gran parte dell'abitato antico, dice sempre l'UNESCO, è ancora intatta sotto campi e frutteti. Italia.it parla di circa 1.300 ettari sopra la città antica di Akragas. In pratica: non è un solo sito da attraversare, è un paesaggio.
+
+Orari: cosa dicono le pagine che abbiamo letto#
+
+CoopCulture, che gestisce la biglietteria online, scrive che il parco è aperto tutti i giorni dalle 8:30 alle 20:00, con ultimo ingresso alle 19:00. La pagina orari del sito La Valle dei Templi dice 8:30-19:00 con uscita entro le 20:00, e non elenca giorni di chiusura. Sono formulazioni diverse della stessa regola: apri alle 8:30, entri fino alle 19:00, esci entro le 20:00.
+
+Nell'estate 2026 CoopCulture indicava aperture serali fino alle 23:00 dal lunedì al venerdì tra il 20 giugno e il 20 settembre (ultimo ingresso alle 22:00) e un orario più lungo nei prefestivi e festivi; la prima domenica di luglio, agosto e settembre l'ingresso era gratuito di giorno e a pagamento dalle 20:00 alle 23:00. Sono orari già passati: per il 2027 non li abbiamo trovati, e vanno riletti sulla pagina CoopCulture prima di partire.
+
+Il Giardino della Kolymbethra ha un orario mensile. Per il 2026 CoopCulture indica: gennaio-febbraio 10:00-16:00 (ultimo ingresso 15:30), marzo-maggio 10:00-18:00, giugno 10:00-19:00, luglio-settembre 10:00-20:00, ottobre 10:00-18:00, novembre-dicembre 10:00-16:00. Wikivoyage riporta ancora 10:00-14:00 in inverno: è un dato più vecchio e non ufficiale.
+
+Biglietti: quanto costa davvero#
+
+Il biglietto intero della Valle dei Templi è 14 €, il ridotto 7 €, secondo CoopCulture e la pagina del parco. Il ridotto spetta ai cittadini UE tra 18 e 25 anni con documento; CoopCulture aggiunge i residenti extra-UE con permesso di soggiorno e gli iscritti al FAI. Sono gratuiti i minori di 18 anni, UE e non UE, e le persone con disabilità con un accompagnatore; ci sono altre gratuità (guide, giornalisti, ICOM, docenti e studenti di materie del patrimonio) con condizioni da verificare. La prima domenica del mese l'ingresso è gratuito fino alle 19:00.
+
+I biglietti combinati. Valle + Giardino della Kolymbethra: 20 € intero, un ingresso al parco e uno al giardino nello stesso giorno; il giardino da solo non si compra. Il ridotto del combinato è dato a 15 € da CoopCulture (fascia 6-17 anni) e a 12 € dal sito La Valle dei Templi: le due pagine non coincidono. Valle + museo Pietro Griffo: 19,60 € intero e 9,60 € ridotto, valido tre giorni consecutivi.
+
+Un dettaglio che cambia a gennaio: CoopCulture indica un supplemento di 3 € per una mostra, su tutti i biglietti non gratuiti, dal 23 luglio al 31 dicembre 2026. Per il 2027 non abbiamo trovato i prezzi: controlla l'importo al momento dell'acquisto. Wikivoyage riporta 10 € e 5 € con cumulativi diversi: sono prezzi vecchi, non usarli.
+
+Un'altra cosa che CoopCulture scrive: il biglietto standard vale per tutta la giornata scelta, a prescindere dall'orario prenotato. L'acquisto online è raccomandato perché l'accesso è contingentato; il call center risponde ogni giorno dalle 9:00 alle 17:00 (09221839996, prenotazioni@coopculture.it).
+
+Come ci si arriva#
+
+Per chi viene in treno, Trenitalia vende un servizio treno+bus: regionale fino ad Agrigento Centrale, poi bus dal piazzale davanti alla stazione fino al parco, gestito da TUA (Trasporti Urbani Agrigento). Costa 1,20 € a tratta in più sul biglietto ferroviario e si compra insieme al biglietto del treno, scegliendo «Agrigento Valle dei Templi» come stazione di partenza o di arrivo. La pagina non riporta periodo di validità, fermate né orari: chiedili a Trenitalia o a TUA prima di contarci.
+
+In auto, Wikivoyage indica due parcheggi vicino alle biglietterie: Porta V (viale Caduti di Marzabotto, parcheggio automatico) ed Est (via panoramica Valle dei Templi); consiglia di usare solo quelli, perché i vigili multano. Porta V è l'ingresso principale, con un sottopasso sotto la strada. Sempre secondo Wikivoyage, le linee 1 e 2 del bus urbano TUA raggiungono la Valle, senza orari. È una pagina non ufficiale: conferma sul posto.
+
+Il parco è indicato come accessibile alle sedie a rotelle. CoopCulture mette a disposizione gratuitamente due sedie elettriche, da prenotare online entro il giorno prima. Non sono ammesse biciclette né monopattini.
+
+I templi, in ordine#
+
+Tempio di Giunone (Hera). Risale a circa il 450 a.C.; secondo CoopCulture restano circa 30 colonne alte oltre 6 metri, 16 con capitello. Wikivoyage lo indica come il tempio più orientale: è il punto da cui partire in discesa.
+
+Tempio della Concordia. Lungo la Via Sacra. Italia.it e CoopCulture lo descrivono come uno dei templi dorici meglio conservati; fu trasformato in chiesa cristiana nel VI secolo d.C. Italia.it scrive che di sera è particolarmente suggestivo.
+
+Tempio di Eracle. Il più antico di Agrigento, della fine del VI secolo a.C. Le fonti non coincidono sulle colonne ricostruite: CoopCulture dice nove delle 38 originarie, Italia.it otto. Subito sotto c'è la cosiddetta tomba di Terone, un monumento di età romana che per errore porta il nome del tiranno.
+
+Tempio di Zeus Olimpio. Uno dei più grandi del mondo greco, oggi in rovina. Tra le rovine giace un telamone, la statua gigante; l'originale è al museo Pietro Griffo.
+
+Tempio dei Dioscuri. Quattro colonne ricostruite, diventate il simbolo di Agrigento.
+
+Tempio di Demetra e Rupe Atenea. Italia.it consiglia di cominciare dalla Rupe Atenea per avere una visione d'insieme: da lì si vede il Tempio di Demetra, in parte inglobato nella chiesa medievale di San Biagio.
+
+Il Giardino della Kolymbethra#
+
+È un giardino dentro il parco, con ingresso a pagamento a parte (combinato da 20 €). Wikivoyage scrive che si può fare un picnic e che esistono visite ai percorsi sotterranei solo in alcuni weekend; sono informazioni non ufficiali e non datate, quindi non ci contare. Quello che è certo, sulle pagine di CoopCulture, è l'orario: da novembre a dicembre 10:00-16:00.
+
+Il museo Pietro Griffo#
+
+Si trova in contrada San Nicola e, secondo la pagina dedicata, ha 18 sale e oltre 5.688 reperti. Nella sala 6 c'è il telamone originale del Tempio di Zeus, con pannelli e modelli sulle ipotesi di collocazione. Orari 9:00-19:00 tutti i giorni. Il prezzo non coincide: 10 € intero e 5 € ridotto sulla pagina orari e biglietti, 8 € e 4 € sulla pagina del museo. Non sappiamo quale sia aggiornata; il biglietto integrato con la Valle (19,60 €) è la cifra più recente che abbiamo letto.
+
+Quando andare#
+
+Wikivoyage consiglia da fine febbraio a inizio giugno, poi settembre e ottobre, e avverte che a luglio e agosto si possono superare i 40 °C con poca ombra. Per l'estate indica la visita serale. Sono consigli non ufficiali, ma coerenti con le aperture serali che CoopCulture ha pubblicato per il 2026. Il terreno è sterrato: scarpe chiuse e acqua, le bottigliette nel parco costano di più (Wikivoyage).
+
+Quanto spendere (medie indicative)#
+
+Parco 14 € intero; con Kolymbethra 20 €; con museo 19,60 €. Per due adulti sono circa 28 €, 40 € o 39 €. Treno+bus: 1,20 € in più per tratta. Pasti, parcheggio e visite guidate non li abbiamo verificati. Sono medie indicative: i prezzi cambiano.
+
+Errori comuni#
+
+Arrivare alla Kolymbethra dopo le 15:30 in inverno e trovarla chiusa.
+Usare l'orario di agosto a dicembre.
+Fidarsi di un prezzo di 10 €: sulle pagine attuali è 14 €.
+Dare per scontato il bus: la pagina Trenitalia non pubblica gli orari.
+Contare sull'ombra a luglio e agosto.
+
+Se hai un altro giorno#
+
+La Sicilia greca continua a Siracusa: leggi Siracusa oltre Ortigia: Neapolis, orari e biglietti per il teatro greco e le latomie. Per un'altra giornata di storia nell'isola c'è Palermo in due giorni: itinerario arabo-normanno, e per il versante orientale Taormina e l'Etna in un giorno. Se vuoi sapere cosa mangiare dopo una giornata a piedi, guarda Cosa mangiare a Catania. UNNIVAI è pensata per rifare il programma quando cambiano orari, giorno o meteo: se ti serve, entra tra i primi.
+
+Nota di verifica. Dati letti a fine dicembre 2026 sulle pagine indicate nelle fonti (UNESCO, CoopCulture, La Valle dei Templi, Trenitalia, Italia.it, Wikivoyage). Dove le fonti discordano (prezzo del museo, ridotto del combinato, colonne del Tempio di Eracle, orari scritti in due modi) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del 2027, orari e validità del bus treno+bus e delle linee urbane, durata consigliata della visita, cosa sia accessibile all'interno dei templi, prezzi di pasti, parcheggi e visite guidate. La pagina del Ministero della Cultura non era raggiungibile. Foto da Wikimedia Commons (Effems, CC BY-SA 4.0); le altre foto non sono state aggiunte perché Commons limitava le richieste. Gli orari cambiano: controlla la pagina CoopCulture prima di partire.
+
 
 # Aosta in un giorno: Roma antica, Sant'Orso e biglietto
 URL: https://unnivai.com/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto
@@ -202,7 +300,7 @@ Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati i
 # Palermo in due giorni: itinerario arabo-normanno
 URL: https://unnivai.com/blog/palermo-in-due-giorni-itinerario-arabo-normanno
 Language: it
-Updated: 2026-12-21
+Updated: 2026-12-29
 
 Palermo ha molte facce, ma quella che l'UNESCO ha messo sotto tutela è una sola: il regno normanno di Sicilia, tra il 1130 e il 1194, quando maestranze bizantine, islamiche e occidentali lavorarono negli stessi cantieri. In due giorni si riesce a vedere il nucleo di questo percorso senza correre, a patto di ragionare sugli orari: alcune chiese chiudono a mezzogiorno, il Duomo di Monreale si ferma per la pausa di pranzo e il Palazzo dei Normanni cambia calendario quasi ogni mese. Qui trovi un ordine di visita che funziona, i prezzi letti sulle pagine ufficiali e i punti dove le fonti non concordano.
 
@@ -276,6 +374,8 @@ Locali e ristoranti: non indichiamo nomi perché non li abbiamo verificati.
 Se hai un altro giorno#
 
 Per restare in Sicilia con un altro angolo di patrimonio, leggi Taormina e l'Etna in un giorno oppure Siracusa oltre Ortigia: Neapolis, orari e biglietti. Se ti interessa lo stesso ritmo, due giorni e un incastro di treni e orari, guarda Perugia e Assisi senza auto in due giorni. UNNIVAI serve proprio a riscrivere un giro così quando cambia un orario o il meteo: se ti serve, entra tra i primi.
+
+Leggi anche: Per un'altra giornata di storia in Sicilia, tra templi greci e orari da verificare: Valle dei Templi di Agrigento: orari, biglietti e quando andare.
 
 Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati il 21 dicembre 2026: cambiano durante l'anno, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari di dicembre dei singoli monumenti oltre al Palazzo (la scheda del Comune è del novembre 2025), il prezzo del chiostro di Monreale e della Cattedrale, gli orari e la durata del bus AST, i trasporti urbani, i tempi a piedi tra le tappe e le condizioni di accessibilità.
 
@@ -461,7 +561,7 @@ Orari, prezzi e regole di accesso sono letti sulle fonti ufficiali indicate e ve
 # Siracusa oltre Ortigia: Neapolis, orari e biglietti
 URL: https://unnivai.com/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis
 Language: it
-Updated: 2026-12-07
+Updated: 2026-12-29
 
 Chi va a Siracusa spesso si ferma a Ortigia: il Duomo, il mercato, il lungomare. Poi si accorge che l'altra metà del sito UNESCO sta sulla terraferma, a un passo dalla città moderna, ed è fatta di un teatro greco scavato nella roccia, di cave di pietra trasformate in giardini e di un anfiteatro romano. È la Neapolis. Questa guida mette in ordine ciò che abbiamo letto sulla pagina ufficiale del Parco e su altre fonti: orari di dicembre 2026, biglietti, cosa si vede davvero, e soprattutto dove le informazioni non coincidono, perché sulla Neapolis girano molti prezzi e orari vecchi.
 
@@ -551,6 +651,8 @@ I ristoranti e le visite guidate a pagamento: non li abbiamo verificati.
 Se hai un altro giorno#
 
 Per la parte di Siracusa da fare a piedi leggi Un giorno a Ortigia: itinerario a piedi, senza correre. Per un'altra giornata sul tema antico in Sicilia, ma tra teatro e vulcano, c'è Taormina e l'Etna in un giorno. Se vuoi capire come mangiare dopo una mattina di pietra, guarda Cosa mangiare a Catania: 10 assaggi in ordine di giornata e la Pescheria di Catania. UNNIVAI è pensata per rifare il programma quando cambiano orari, giorno o meteo: se ti serve, entra tra i primi.
+
+Leggi anche: Un'altra area archeologica greca in Sicilia, con orari mensili e biglietti da confrontare: Valle dei Templi di Agrigento: orari, biglietti e quando andare.
 
 Nota di verifica. Dati letti il 7 dicembre 2026 sulle pagine indicate nelle fonti (pagine ufficiali del Parco archeologico di Siracusa: orari, biglietti e scheda della Neapolis; UNESCO; Ministero della Cultura; Italia.it; Regione Siciliana; ilturista.info; Wikivoyage). Dove le fonti discordano (prezzo del biglietto, orari, stato della Grotta dei Cordari, aree accessibili, indirizzo della sede) lo abbiamo scritto. Non abbiamo verificato il biglietto cumulativo con il museo Orsi, il contenuto del museo, trasporti e parcheggi attuali (le uniche indicazioni sono del 2020), il calendario degli spettacoli al teatro greco, prezzi di pasti e visite guidate. Gli orari sono quelli di dicembre 2026 e cambiano ogni mese: controlla la pagina ufficiale prima di partire. Foto da Wikimedia Commons con licenze CC BY e CC BY-SA.
 
@@ -3174,6 +3276,102 @@ Leggi anche: per salire sull'Etna e vedere il teatro antico in una sola giornata
 Nota di verifica. Dati letti il 29 ottobre 2026 sulle pagine elencate nelle fonti: scheda del Ministero della Cultura per il Castello Ursino, Italia.it, Museionline, Wikipedia, una scheda sul patrimonio UNESCO (sito non ufficiale) e due pagine di clima. Dove le fonti discordano (apertura del Castello Ursino, indirizzo del Teatro Bellini, mese più piovoso) lo abbiamo scritto. Non abbiamo verificato orari e prezzi del Monastero e del Teatro, né l'accessibilità del Castello. Prezzi come medie indicative: orari, giorni di chiusura e prenotazioni cambiano, verifica sempre le informazioni ufficiali prima di muoverti.
 
 
+# Valley of the Temples: hours, tickets, when to go
+URL: https://unnivai.com/en/blog/valley-of-the-temples-agrigento-hours-tickets-when-to-go
+Language: en
+Updated: 2026-12-29
+
+Is the Valley of the Temples in Agrigento worth a visit, and what will you actually pay and see? Yes, if you plan around two things: the hours and the garden. Opening times and tickets differ from page to page, and a visitor who arrives in December with the summer schedule can get the time, the price and the order of stops wrong. This guide sticks to what we read on UNESCO, CoopCulture, Trenitalia and Italia.it in late December 2026 and says plainly where sources disagree.
+
+In breve. Is the Valley of the Temples worth it, and when is it open? The park is open every day from 8:30 am, last admission 7:00 pm, exit by 8:00 pm. A full ticket is 14 € (7 € reduced, free on the first Sunday of the month); with the Kolymbethra Garden it is 20 €. In December the garden closes at 4:00 pm, so visit it first, not at the end of the day.
+
+Morning, entranceTicket office, Temple of JunoThe easternmost temple (Wikivoyage): from here you work towards the others.
+
+Late morningTemple of ConcordiaAmong the best-preserved Doric temples, turned into a church in the 6th century AD.
+
+MiddayKolymbethra GardenIn December last admission is 3:30 pm: do not leave it for last.
+
+Early afternoonTemple of Heracles and the Tomb of TheronThe oldest temple, with the Roman tomb just below.
+
+End of the dayTemple of Olympian Zeus and the DioscuriThen, if you have time, the Pietro Griffo museum for the original telamon.
+
+ConsiglioIn winter, arriving late costs more than arriving early. The park stays open into the evening, but the Kolymbethra Garden closes at 4:00 pm (last admission 3:30 pm) from November to December. Put it in the middle of the day and leave the farthest temples for the afternoon.
+
+What is the Valley of the Temples, and why is it a UNESCO site?#
+
+UNESCO inscribed the Archaeological Area of Agrigento in 1997 under criteria (i), (ii), (iii) and (iv). In its official summary the site includes the ancient Greek city-state, from the Rupe Atenea to the original acropolis, the sacred hill with the main Doric temples and the necropolis outside the walls. Founded as a Greek colony in the 6th century BC, Agrigento became one of the leading cities of the Mediterranean; much of the ancient town, UNESCO says, still lies intact under fields and orchards. Italia.it gives about 1,300 hectares above the ancient city of Akragas. In practice it is not a single monument to walk through but a landscape.
+
+Opening hours: what the pages say#
+
+CoopCulture, which runs the online ticketing, says the park is open every day from 8:30 am to 8:00 pm, with last admission at 7:00 pm. The hours page of the La Valle dei Templi site says 8:30 am-7:00 pm with exit by 8:00 pm, and lists no closing days. These are two wordings of the same rule: opens at 8:30 am, last entry 7:00 pm, out by 8:00 pm.
+
+In summer 2026 CoopCulture listed evening openings until 11:00 pm Monday to Friday between 20 June and 20 September (last admission 10:00 pm) and longer hours on pre-holidays and holidays; on the first Sunday of July, August and September entry was free by day and paid from 8:00 pm to 11:00 pm. Those dates are past: we did not find the 2027 schedule, so reread the CoopCulture page before you go.
+
+The Kolymbethra Garden has monthly hours. For 2026 CoopCulture lists: January-February 10:00 am-4:00 pm (last admission 3:30 pm), March-May 10:00 am-6:00 pm, June 10:00 am-7:00 pm, July-September 10:00 am-8:00 pm, October 10:00 am-6:00 pm, November-December 10:00 am-4:00 pm. Wikivoyage still shows 10:00 am-2:00 pm in winter: it is older and not official.
+
+Tickets: what you really pay#
+
+The full ticket is 14 € and the reduced ticket 7 €, according to CoopCulture and the park's page. The reduced fare is for EU citizens aged 18 to 25 with ID; CoopCulture adds non-EU residents with a qualifying permit and FAI members. Visitors under 18, EU and non-EU, are free, as are people with disabilities plus one companion; other free categories (guides, journalists, ICOM members, teachers and students in heritage subjects) come with conditions to check. On the first Sunday of the month entry is free until 7:00 pm.
+
+Combined tickets. Valley + Kolymbethra Garden: 20 € full price, one park entry and one garden entry on the same day; you cannot buy the garden alone. The reduced combined ticket is 15 € on CoopCulture (ages 6-17) and 12 € on La Valle dei Templi: the two pages do not agree. Valley + Pietro Griffo museum: 19.60 € full and 9.60 € reduced, valid for three consecutive days.
+
+One detail that changes in January: CoopCulture lists a 3 € exhibition supplement on all non-free tickets from 23 July to 31 December 2026. For 2027 we did not find prices, so check the amount when you buy. Wikivoyage shows 10 € and 5 € with different combinations: old prices, do not use them.
+
+CoopCulture also says the standard ticket is valid all day on the date you choose, whatever time you booked. Buying online is recommended because access is restricted; the call centre answers every day from 9:00 am to 5:00 pm (09221839996, prenotazioni@coopculture.it).
+
+Getting there#
+
+By train, Trenitalia sells a train+bus service: a regional train to Agrigento Centrale, then a bus from the station forecourt to the park, run by TUA (Trasporti Urbani Agrigento). It costs 1.20 € per trip on top of the rail fare and is bought with the train ticket, choosing "Agrigento Valle dei Templi" as the departure or arrival station. The page gives no validity period, stops or times: ask Trenitalia or TUA before relying on it.
+
+By car, Wikivoyage lists two car parks near the ticket offices: Porta V (viale Caduti di Marzabotto, automatic car park) and Est (via panoramica Valle dei Templi), and advises using only those because traffic wardens fine. Porta V is the main entrance, reached through an underpass. Wikivoyage also says city bus lines 1 and 2 reach the Valley, with no times. It is an unofficial page: confirm on the spot.
+
+The park is listed as wheelchair accessible. CoopCulture offers two electric wheelchairs free of charge, to be reserved online by the day before. Bicycles and scooters are not allowed.
+
+The temples, in order#
+
+Temple of Juno (Hera). Dated around 450 BC; according to CoopCulture about 30 columns more than 6 metres high survive, 16 with capitals. Wikivoyage calls it the easternmost temple: a natural place to start.
+
+Temple of Concordia. Along the Via Sacra. Italia.it and CoopCulture describe it as one of the best-preserved Doric temples; it was converted into a Christian church in the 6th century AD. Italia.it says it is especially striking at night.
+
+Temple of Heracles. The oldest in Agrigento, late 6th century BC. Sources differ on the reconstructed columns: CoopCulture says nine of the original 38, Italia.it eight. Just below is the so-called Tomb of Theron, a Roman-era monument that wrongly carries the tyrant's name.
+
+Temple of Olympian Zeus. One of the largest temples of the Greek world, now in ruins. A telamon, the giant statue, lies among the ruins; the original is in the Pietro Griffo museum.
+
+Temple of the Dioscuri. Four reconstructed columns, now a symbol of Agrigento.
+
+Temple of Demeter and the Rupe Atenea. Italia.it suggests starting from the Rupe Atenea for an overview: from there you see the Temple of Demeter, partly built into the medieval church of San Biagio.
+
+The Kolymbethra Garden#
+
+A garden inside the park with a separate admission (the 20 € combined ticket). Wikivoyage says picnics are allowed and that visits to the underground paths happen only on some weekends; this is unofficial and undated, so do not count on it. What is certain, on the CoopCulture page, is the schedule: November to December 10:00 am-4:00 pm.
+
+The Pietro Griffo museum#
+
+It is in contrada San Nicola and, according to its page, has 18 rooms and over 5,688 artefacts. Room 6 holds the original telamon from the Temple of Olympian Zeus, with panels and models on how the giant statues may have stood. Hours 9:00 am-7:00 pm every day. The price differs: 10 € full and 5 € reduced on the hours and tickets page, 8 € and 4 € on the museum's page. We do not know which is current; the integrated ticket with the Valley (19.60 €) is the most recent figure we read.
+
+When to go#
+
+Wikivoyage recommends late February to early June, then September and October, and warns that July and August can pass 40 °C with little shade, suggesting an evening visit in summer. These are unofficial tips, but they fit the evening openings CoopCulture published for 2026. The ground is unpaved: closed shoes and water, since bottles cost more inside the park (Wikivoyage).
+
+What to spend (indicative averages)#
+
+Park 14 € full price; with Kolymbethra 20 €; with museum 19.60 €. For two adults that is about 28 €, 40 € or 39 €. Train+bus: 1.20 € extra per trip. Meals, parking and guided tours were not verified. These are indicative averages: prices change.
+
+Common mistakes#
+
+Reaching the Kolymbethra Garden after 3:30 pm in winter and finding it closed.
+Using the August hours in December.
+Trusting a 10 € price: current pages say 14 €.
+Counting on the bus: the Trenitalia page does not publish a timetable.
+Counting on shade in July and August.
+
+If you have another day#
+
+Greek Sicily continues in Syracuse: read Syracuse beyond Ortigia: Neapolis hours and tickets for the Greek theatre and the quarries. For another day of history on the island there is Palermo in two days: Norman sites, Monreale and hours, and for the east coast Taormina and Etna in a day. To know what to eat after a day on foot, see What to eat in Catania. UNNIVAI is built to redo your plan when hours, day or weather change: if you want that, join the waitlist.
+
+Verification note. Data read in late December 2026 on the pages listed in the sources (UNESCO, CoopCulture, La Valle dei Templi, Trenitalia, Italia.it, Wikivoyage). Where sources disagree (museum price, reduced combined ticket, reconstructed columns of the Temple of Heracles, hours worded two ways) we say so. We did not verify 2027 hours and prices, the train+bus and city bus timetables, how long the visit takes, what is accessible inside the temples, or prices of meals, parking and guided tours. The Ministry of Culture page could not be reached. Photo from Wikimedia Commons (Effems, CC BY-SA 4.0); further photos were not added because Commons was rate-limiting requests. Hours change: check the CoopCulture page before you go.
+
+
 # Is one day enough in Aosta? Roman sites, ticket, hours
 URL: https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso
 Language: en
@@ -3297,7 +3495,7 @@ Hours, prices and access rules were read on the sources listed and checked on 26
 # Palermo in 2 days: Norman sites, Monreale and hours
 URL: https://unnivai.com/en/blog/palermo-in-2-days-norman-sites-monreale-and-hours
 Language: en
-Updated: 2026-12-21
+Updated: 2026-12-29
 
 Palermo has many faces, but the one UNESCO protects is a single moment: the Norman kingdom of Sicily, between 1130 and 1194, when Byzantine, Islamic and Western craftsmen worked on the same building sites. Two days are enough to see the core of that route without rushing, provided you plan around the clock: some churches close at midday, Monreale Cathedral stops for lunch and the Norman Palace changes its calendar almost every month. Here is an order of visit that works, the prices read on official pages and the points where sources do not agree.
 
@@ -3371,6 +3569,8 @@ Restaurants and bars: we give no names because we have not verified them.
 If you have another day#
 
 To stay in Sicily with another piece of heritage, read Taormina and Etna in a day or Syracuse beyond Ortigia: Neapolis hours and tickets. If you like the same rhythm, two days and a puzzle of trains and opening hours, see Perugia and Assisi without a car in two days. UNNIVAI is built to rewrite a day like this when an opening hour or the weather changes: if you need it, join the first users.
+
+Read next: For another day of history in Sicily, among Greek temples and hours to check: Valley of the Temples in Agrigento: hours, tickets, when to go.
 
 Hours, prices and access rules were read on the sources listed and checked on 21 December 2026: they change during the year, so check before you go. Where two sources disagree we said so. We did not verify December hours for the individual monuments other than the Palace (the City's sheet is from November 2025), the price of the Monreale cloister and of the Cathedral, the AST bus timetable and journey time, city transport, walking times between stops and accessibility.
 
@@ -3556,7 +3756,7 @@ Hours, prices and access rules were read on the official sources listed and chec
 # Neapolis Archaeological Park, Syracuse: hours and tickets
 URL: https://unnivai.com/en/blog/syracuse-neapolis-archaeological-park-hours-and-tickets
 Language: en
-Updated: 2026-12-07
+Updated: 2026-12-29
 
 Is it worth leaving Ortigia for the Neapolis Archaeological Park in Syracuse, and what will you actually be able to enter? Yes, if you pick the right day: the Greek theatre, the old stone quarries and the Roman amphitheatre are the other half of Syracuse's UNESCO site, and they are a different kind of visit from the island. But opening times are monthly and prices differ from source to source, so this guide sticks to what the park's official page says for December 2026 and tells you where other pages disagree.
 
@@ -3646,6 +3846,8 @@ Restaurants and paid guided tours: we did not check them.
 If you have another day#
 
 For the part of Syracuse you do on foot, read One day in Ortigia: a walking itinerary, without rushing. For another day on the ancient theme in Sicily, between a theatre and a volcano, there is Taormina and Etna in a day. To work out how to eat after a morning of stone, see What to eat in Catania and the Catania fish market. Once you have this schedule, UNNIVAI can redo the plan when hours, the day or the weather change: join the first users.
+
+Read next: Another Greek archaeological area in Sicily, with its own hours and tickets to compare: Valley of the Temples in Agrigento: hours, tickets, when to go.
 
 Verification note. Information read on 7 December 2026 on the pages listed in the sources (the official pages of the Syracuse Archaeological Park: hours, tickets and the Neapolis page; UNESCO; the Ministry of Culture; Italia.it; the Sicilian Region; ilturista.info; Wikivoyage). Where sources disagree (ticket price, hours, the state of the Cordari Cave, accessible areas, headquarters address) we said so. We did not verify the combined ticket with the Orsi museum, the museum's contents, current transport and parking (the only details are from 2020), the Greek theatre's performance calendar, or the price of meals and guided tours. Hours are those of December 2026 and change every month: check the official page before you go. Photos from Wikimedia Commons under CC BY and CC BY-SA licences.
 

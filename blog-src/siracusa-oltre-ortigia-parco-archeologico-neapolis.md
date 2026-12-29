@@ -2,7 +2,7 @@
 title: Siracusa oltre Ortigia: Neapolis, orari e biglietti
 description: Il Parco archeologico della Neapolis di Siracusa: orari di dicembre 2026 dalla pagina ufficiale, biglietti, cosa si vede davvero e dove le fonti non coincidono.
 date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-29
 category: Siracusa
 cover: Siracusa
 tags: Sicilia, Siracusa, Archeologia
@@ -122,5 +122,7 @@ La Neapolis è un parco all'aperto: dove non c'è ombra non ce n'è. Con la piog
 ## Se hai un altro giorno
 
 Per la parte di Siracusa da fare a piedi leggi [Un giorno a Ortigia: itinerario a piedi, senza correre](/blog/un-giorno-a-ortigia). Per un'altra giornata sul tema antico in Sicilia, ma tra teatro e vulcano, c'è [Taormina e l'Etna in un giorno](/blog/taormina-e-etna-in-un-giorno). Se vuoi capire come mangiare dopo una mattina di pietra, guarda [Cosa mangiare a Catania: 10 assaggi in ordine di giornata](/blog/cosa-mangiare-a-catania) e [la Pescheria di Catania](/blog/pescheria-di-catania-orari-e-consigli). UNNIVAI è pensata per rifare il programma quando cambiano orari, giorno o meteo: se ti serve, [entra tra i primi](/?src=blog-siracusa-oltre-ortigia-parco-archeologico-neapolis#iscriviti).
+
+**Leggi anche:** Un'altra area archeologica greca in Sicilia, con orari mensili e biglietti da confrontare: [Valle dei Templi di Agrigento: orari, biglietti e quando andare](/blog/valle-dei-templi-agrigento-orari-biglietti-quando-andare).
 
 *Nota di verifica. Dati letti il 7 dicembre 2026 sulle pagine indicate nelle fonti (pagine ufficiali del Parco archeologico di Siracusa: orari, biglietti e scheda della Neapolis; UNESCO; Ministero della Cultura; Italia.it; Regione Siciliana; ilturista.info; Wikivoyage). Dove le fonti discordano (prezzo del biglietto, orari, stato della Grotta dei Cordari, aree accessibili, indirizzo della sede) lo abbiamo scritto. Non abbiamo verificato il biglietto cumulativo con il museo Orsi, il contenuto del museo, trasporti e parcheggi attuali (le uniche indicazioni sono del 2020), il calendario degli spettacoli al teatro greco, prezzi di pasti e visite guidate. Gli orari sono quelli di dicembre 2026 e cambiano ogni mese: controlla la pagina ufficiale prima di partire. Foto da Wikimedia Commons con licenze CC BY e CC BY-SA.*

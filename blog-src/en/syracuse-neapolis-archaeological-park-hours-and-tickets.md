@@ -3,7 +3,7 @@ id: siracusa-oltre-ortigia-parco-archeologico-neapolis
 title: Neapolis Archaeological Park, Syracuse: hours and tickets
 description: Is Syracuse's Neapolis park worth it beyond Ortigia? December 2026 hours from the official page, tickets, what you can enter and where sources differ.
 date: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-29
 category: Syracuse
 cover: Syracuse
 tags: Sicily, Syracuse, Archaeology
@@ -123,5 +123,7 @@ The Neapolis is an open-air park: where there is no shade, there is none. In the
 ## If you have another day
 
 For the part of Syracuse you do on foot, read [One day in Ortigia: a walking itinerary, without rushing](/blog/one-day-in-ortigia). For another day on the ancient theme in Sicily, between a theatre and a volcano, there is [Taormina and Etna in a day](/blog/taormina-and-etna-in-a-day). To work out how to eat after a morning of stone, see [What to eat in Catania](/blog/what-to-eat-in-catania) and the [Catania fish market](/blog/catania-fish-market-hours-and-tips). Once you have this schedule, UNNIVAI can redo the plan when hours, the day or the weather change: [join the first users](/?src=blog-siracusa-oltre-ortigia-parco-archeologico-neapolis#iscriviti).
+
+**Read next:** Another Greek archaeological area in Sicily, with its own hours and tickets to compare: [Valley of the Temples in Agrigento: hours, tickets, when to go](/blog/valley-of-the-temples-agrigento-hours-tickets-when-to-go).
 
 *Verification note. Information read on 7 December 2026 on the pages listed in the sources (the official pages of the Syracuse Archaeological Park: hours, tickets and the Neapolis page; UNESCO; the Ministry of Culture; Italia.it; the Sicilian Region; ilturista.info; Wikivoyage). Where sources disagree (ticket price, hours, the state of the Cordari Cave, accessible areas, headquarters address) we said so. We did not verify the combined ticket with the Orsi museum, the museum's contents, current transport and parking (the only details are from 2020), the Greek theatre's performance calendar, or the price of meals and guided tours. Hours are those of December 2026 and change every month: check the official page before you go. Photos from Wikimedia Commons under CC BY and CC BY-SA licences.*

@@ -2,7 +2,7 @@
 title: Palermo in due giorni: itinerario arabo-normanno
 description: Due giorni a Palermo tra Palazzo dei Normanni, Cappella Palatina, Cattedrale e Monreale, con orari e prezzi letti su pagine ufficiali e fonti discordanti.
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-29
 category: Palermo
 cover: Palermo
 tags: UNESCO, Normanni, Monreale
@@ -106,5 +106,7 @@ Quasi tutto il percorso è al coperto. Con la pioggia restano Cappella Palatina,
 ## Se hai un altro giorno
 
 Per restare in Sicilia con un altro angolo di patrimonio, leggi [Taormina e l'Etna in un giorno](/blog/taormina-e-etna-in-un-giorno) oppure [Siracusa oltre Ortigia: Neapolis, orari e biglietti](/blog/siracusa-oltre-ortigia-parco-archeologico-neapolis). Se ti interessa lo stesso ritmo, due giorni e un incastro di treni e orari, guarda [Perugia e Assisi senza auto in due giorni](/blog/perugia-e-assisi-in-treno). UNNIVAI serve proprio a riscrivere un giro così quando cambia un orario o il meteo: se ti serve, [entra tra i primi](/?src=blog-palermo-in-due-giorni-itinerario-arabo-normanno#iscriviti).
+
+**Leggi anche:** Per un'altra giornata di storia in Sicilia, tra templi greci e orari da verificare: [Valle dei Templi di Agrigento: orari, biglietti e quando andare](/blog/valle-dei-templi-agrigento-orari-biglietti-quando-andare).
 
 *Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati il 21 dicembre 2026: cambiano durante l'anno, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari di dicembre dei singoli monumenti oltre al Palazzo (la scheda del Comune è del novembre 2025), il prezzo del chiostro di Monreale e della Cattedrale, gli orari e la durata del bus AST, i trasporti urbani, i tempi a piedi tra le tappe e le condizioni di accessibilità.*

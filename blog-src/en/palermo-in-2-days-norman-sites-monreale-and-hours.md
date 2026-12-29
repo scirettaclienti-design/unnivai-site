@@ -3,7 +3,7 @@ id: palermo-in-due-giorni-itinerario-arabo-normanno
 title: Palermo in 2 days: Norman sites, Monreale and hours
 description: Two days in Palermo: Norman Palace, Palatine Chapel, Cathedral and Monreale in a workable order, with hours and prices from official pages.
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-29
 category: Palermo
 cover: Palermo
 tags: UNESCO, Normans, Monreale
@@ -107,5 +107,7 @@ Almost the whole route is indoors. In the rain you still have the Palatine Chape
 ## If you have another day
 
 To stay in Sicily with another piece of heritage, read [Taormina and Etna in a day](/blog/taormina-and-etna-in-a-day) or [Syracuse beyond Ortigia: Neapolis hours and tickets](/blog/syracuse-neapolis-archaeological-park-hours-and-tickets). If you like the same rhythm, two days and a puzzle of trains and opening hours, see [Perugia and Assisi without a car in two days](/blog/perugia-and-assisi-by-train). UNNIVAI is built to rewrite a day like this when an opening hour or the weather changes: if you need it, [join the first users](/?src=blog-palermo-in-due-giorni-itinerario-arabo-normanno#iscriviti).
+
+**Read next:** For another day of history in Sicily, among Greek temples and hours to check: [Valley of the Temples in Agrigento: hours, tickets, when to go](/blog/valley-of-the-temples-agrigento-hours-tickets-when-to-go).
 
 *Hours, prices and access rules were read on the sources listed and checked on 21 December 2026: they change during the year, so check before you go. Where two sources disagree we said so. We did not verify December hours for the individual monuments other than the Palace (the City's sheet is from November 2025), the price of the Monreale cloister and of the Cathedral, the AST bus timetable and journey time, city transport, walking times between stops and accessibility.*

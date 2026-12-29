@@ -39,7 +39,7 @@ Fonti consigliate = punto di partenza, non sostituiscono la verifica: ogni dato 
 | 25 | [ ] | Sicilia | Cosa fare a Catania in un giorno, senza auto | One day in Catania without a car | Itinerario a piedi | Comune di Catania, musei civici |
 | 26 | [ ] | Sicilia | Etna da Catania: crateri, rifugi e come salire | Etna from Catania: craters, huts and how to go up | Logistica | Parco dell'Etna, guide alpine ufficiali |
 | 27 | [x] | Sicilia | Palermo in due giorni: Normanni, mercati, Monreale (`palermo-in-due-giorni-itinerario-arabo-normanno`) | Palermo in two days | Itinerario | Comune, Palazzo dei Normanni, UNESCO |
-| 28 | [ ] | Sicilia | Valle dei Templi di Agrigento: orari, biglietti, quando andare | Valley of the Temples: hours, tickets, when to go | Logistica | Parco Archeologico Valle dei Templi |
+| 28 | [x] | Sicilia | Valle dei Templi di Agrigento: orari, biglietti, quando andare (`valle-dei-templi-agrigento-orari-biglietti-quando-andare`) | Valley of the Temples: hours, tickets, when to go | Logistica | Parco Archeologico Valle dei Templi |
 | 29 | [ ] | Sicilia | Noto e il barocco del Val di Noto in un giorno | Noto and the Val di Noto baroque in a day | Itinerario | Comuni, UNESCO |
 | 30 | [ ] | Sicilia | Sicilia in 7 giorni senza stress: tappe e treni | Sicily in 7 days by train and bus | Logistica | Trenitalia, bus regionali |
 | 31 | [x] | Valle d'Aosta | Aosta in un giorno: Roma antica, Sant'Orso e biglietto (`aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto`) | One day in Aosta (Roman sites, ticket, hours) | Itinerario a piedi | Regione VdA (MAR), LoveVda, Comune di Aosta |

@@ -2,7 +2,7 @@
 title: Abruzzo: parchi, borghi e arrosticini, cosa vedere
 description: Tre giorni in Abruzzo tra Parco Nazionale d'Abruzzo, Rocca Calascio e Campo Imperatore, con orari di dicembre 2026 e cosa sapere sugli arrosticini.
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-31
 category: Abruzzo
 cover: Abruzzo
 tags: Parco Nazionale d'Abruzzo, Rocca Calascio, arrosticini
@@ -112,5 +112,7 @@ Se la neve o la nebbia rendono inutile la rocca o Campo Imperatore, restano i pa
 ## Se hai un altro giorno
 
 Per un'altra tappa dell'Appennino con le Marche alle spalle, leggi [Urbino e Ancona in due giorni](/blog/urbino-e-ancona-in-due-giorni). Per un weekend sull'Appennino senza auto, con treno e Minimetrò, guarda [Perugia e Assisi senza auto](/blog/perugia-e-assisi-in-treno). Se arrivi o riparti da Roma, la guida [Roma oltre il Colosseo](/blog/roma-oltre-il-colosseo) mette in fila cinque zone con orari. E se ti interessa il cibo di strada del Sud, c'è [Palermo street food](/blog/palermo-street-food-mercati-orari-cosa-ordinare). UNNIVAI serve proprio a riscrivere un giro così quando cambiano il meteo, un orario o la stanchezza: se ti serve, [entra tra i primi](/?src=blog-abruzzo-parchi-borghi-e-arrosticini#iscriviti).
+
+**Leggi anche:** Poco più a sud, sulla costa del Molise, un borgo di pescatori con i trabucchi: [Termoli in un giorno: borgo, trabucchi e Sotterranea](/blog/termoli-in-un-giorno-borgo-castello-e-trabucchi).
 
 *Orari, prezzi e regole di accesso sono letti sulle fonti indicate e verificati il 14 dicembre 2026: cambiano durante l'anno e con il meteo, quindi controlla prima di partire. Dove due fonti discordano lo abbiamo scritto. Non abbiamo verificato gli orari invernali della funivia del Gran Sasso (l'unica pagina trovata è del 2018) e lo stato della strada per Campo Imperatore, la riapertura del museo del Centro Visita, gli orari dei musei di Opi, Civitella Alfedena e Villavallelonga, le corse e i prezzi dei bus TUA (tabella del 2025), il servizio navetta per Rocca Calascio, i prezzi dei pasti e i locali aperti d'inverno, né i tempi di viaggio tra Pescasseroli e Calascio.*

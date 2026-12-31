@@ -3,7 +3,7 @@ id: abruzzo-parchi-borghi-e-arrosticini
 title: Abruzzo in 3 days: national park, castle and arrosticini
 description: Three days in inland Abruzzo: the National Park, Rocca Calascio and Campo Imperatore, with December 2026 hours and what to know about arrosticini.
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-31
 category: Abruzzo
 cover: Abruzzo
 tags: Abruzzo National Park, Rocca Calascio, arrosticini
@@ -113,5 +113,7 @@ If snow or fog make the fortress or Campo Imperatore pointless, there are the Pa
 ## If you have another day
 
 For another stop in the Apennines with the Marche behind it, read [Urbino and Ancona in two days](/blog/urbino-and-ancona-in-two-days). For an Apennine weekend without a car, with train and Minimetrò, see [Perugia and Assisi by train](/blog/perugia-and-assisi-by-train). If you arrive from or return to Rome, [Rome beyond the Colosseum](/blog/rome-beyond-the-colosseum) lines up five areas with hours. And if you like southern street food, there is the [Palermo street food guide](/blog/palermo-street-food-guide). UNNIVAI is built to rewrite a trip like this when the weather, an opening time or your energy changes: if that helps, [join the first group](/?src=blog-abruzzo-parchi-borghi-e-arrosticini#iscriviti).
+
+**Read next:** A little further south, on Molise's coast, a fishing village with trabucchi: [Is one day enough in Termoli? Old town and trabucchi](/blog/one-day-in-termoli-old-town-castle-and-trabucchi).
 
 *Hours, prices and access rules were read on the sources listed and checked on 14 December 2026: they change during the year and with the weather, so check before you go. Where two sources disagree we said so. We did not verify the winter hours of the Gran Sasso cable car (the only page found is from 2018) or the state of the road to Campo Imperatore, the reopening of the Visitor Centre museum, the hours of the museums at Opi, Civitella Alfedena and Villavallelonga, the runs and prices of the TUA buses (2025 timetable), the shuttle to Rocca Calascio, meal prices and venues open in winter, nor the travel time between Pescasseroli and Calascio.*

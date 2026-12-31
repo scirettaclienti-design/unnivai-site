@@ -43,5 +43,6 @@ Fonti consigliate = punto di partenza, non sostituiscono la verifica: ogni dato 
 | 29 | [ ] | Sicilia | Noto e il barocco del Val di Noto in un giorno | Noto and the Val di Noto baroque in a day | Itinerario | Comuni, UNESCO |
 | 30 | [ ] | Sicilia | Sicilia in 7 giorni senza stress: tappe e treni | Sicily in 7 days by train and bus | Logistica | Trenitalia, bus regionali |
 | 31 | [x] | Valle d'Aosta | Aosta in un giorno: Roma antica, Sant'Orso e biglietto (`aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto`) | One day in Aosta (Roman sites, ticket, hours) | Itinerario a piedi | Regione VdA (MAR), LoveVda, Comune di Aosta |
+| 32 | [x] | Molise | Termoli in un giorno: borgo, trabucchi e Sotterranea (`termoli-in-un-giorno-borgo-castello-e-trabucchi`) | One day in Termoli: old town, castle and trabucchi | Itinerario a piedi | Comune di Termoli, MiC, Molise WOW |
 
 > Nota 2026-11-04: le righe 25-30 sono un cluster Sicilia (long-tail dove UNNIVAI ha già 4 articoli: Catania x3, Ortigia, Palermo). Sono in coda dopo la 24 per rispettare la regola "mai due consecutivi sulla stessa regione"; spostarle in testa è una decisione di Ivano.

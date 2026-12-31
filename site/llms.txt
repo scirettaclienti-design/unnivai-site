@@ -3,6 +3,7 @@
 > UNNIVAI is a travel app that builds routes through real places and rewrites them when your day changes. Born in Sicily, for all of Italy. The blog publishes verified guides and itineraries in Italian and English. / UNNIVAI è un'app di turismo che costruisce percorsi con luoghi veri e li riscrive quando cambia la giornata.
 
 ## Blog (italiano)
+- [Termoli in un giorno: borgo, trabucchi e Sotterranea](https://unnivai.com/blog/termoli-in-un-giorno-borgo-castello-e-trabucchi): Un giorno a Termoli, Molise: borgo antico, castello, cattedrale, Termoli Sotterranea a 8 €, passeggiata dei trabucchi e cosa sapere su ZTL e Tremiti.
 - [Valle dei Templi: orari, biglietti e quando andare](https://unnivai.com/blog/valle-dei-templi-agrigento-orari-biglietti-quando-andare): Valle dei Templi di Agrigento: orari e prezzi di fine 2026 letti su pagine aperte, biglietti combinati, Kolymbethra, museo Griffo e dove le fonti discordano.
 - [Aosta in un giorno: Roma antica, Sant'Orso e biglietto](https://unnivai.com/blog/aosta-in-un-giorno-roma-antica-sant-orso-e-biglietto): Un giorno ad Aosta tra Arco di Augusto, Teatro romano, museo e chiostro di Sant'Orso, con il biglietto cumulativo da 10 € e gli orari d'inverno.
 - [Palermo in due giorni: itinerario arabo-normanno](https://unnivai.com/blog/palermo-in-due-giorni-itinerario-arabo-normanno): Due giorni a Palermo tra Palazzo dei Normanni, Cappella Palatina, Cattedrale e Monreale, con orari e prezzi letti su pagine ufficiali e fonti discordanti.
@@ -38,6 +39,7 @@
 - [Cosa fare a Catania quando piove: 7 idee al coperto](https://unnivai.com/blog/cosa-fare-a-catania-quando-piove): Pioggia a Catania? Sette posti al coperto, un ordine sensato per vederli e come riscrivere la giornata senza buttare il pomeriggio.
 
 ## Blog (English)
+- [Is one day enough in Termoli? Old town and trabucchi](https://unnivai.com/en/blog/one-day-in-termoli-old-town-castle-and-trabucchi): One day in Termoli, Molise: old town, castle, cathedral, the 8 € Termoli Sotterranea tour, the trabucchi walk, plus car restrictions and the Tremiti ferry.
 - [Valley of the Temples: hours, tickets, when to go](https://unnivai.com/en/blog/valley-of-the-temples-agrigento-hours-tickets-when-to-go): Valley of the Temples in Agrigento: late-2026 hours and prices read on open pages, combined tickets, Kolymbethra garden, Griffo museum and where sources differ.
 - [Is one day enough in Aosta? Roman sites, ticket, hours](https://unnivai.com/en/blog/one-day-in-aosta-roman-sites-and-sant-orso): One day in Aosta: Arch of Augustus, Roman Theatre, Cryptoporticus, museum and Sant'Orso cloister, with the 10 € combined ticket and winter hours.
 - [Palermo in 2 days: Norman sites, Monreale and hours](https://unnivai.com/en/blog/palermo-in-2-days-norman-sites-monreale-and-hours): Two days in Palermo: Norman Palace, Palatine Chapel, Cathedral and Monreale in a workable order, with hours and prices from official pages.

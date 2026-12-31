@@ -3,7 +3,7 @@ id: polignano-a-mare-senza-auto
 title: Polignano a Mare without a car: train, on foot, what to see
 description: How to visit Polignano a Mare without a car: train from Bari, old town, Lama Monachile, the Pascali museum and the coastal walk to San Vito, with sources.
 date: 2026-11-02
-updated: 2026-11-12
+updated: 2026-12-31
 category: Polignano a Mare
 cover: Polignano
 tags: No car, Half day, Coast
@@ -118,5 +118,7 @@ UNNIVAI is built to rewrite the route when the weather, train time or tiredness 
 **Read next:** Another coastal walking itinerary, in Liguria: [Cinque Terre on foot](/blog/cinque-terre-on-foot).
 
 **Read next:** Another car-free itinerary, in Umbria, with train and Minimetrò: [Perugia and Assisi without a car in two days](/blog/perugia-and-assisi-by-train).
+
+**Read next:** Another Adriatic seaside town to walk from the station, in Molise: [Is one day enough in Termoli? Old town and trabucchi](/blog/one-day-in-termoli-old-town-castle-and-trabucchi).
 
 *Hours, prices and opening days were read on the sources listed and checked on 2 November 2026; they change during the year: check before you go. Where sources were not official or disagreed we said so; we could not verify the station-to-centre distance, whether there are traffic-restricted zones or shuttles, official train timetables, or how to see the caves from the sea.*
